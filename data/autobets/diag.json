@@ -1,42 +1,6 @@
 {
-"updated": "2026-11-28T17:59:55+00:00",
+"updated": "2026-11-29T00:14:46+00:00",
 "fixtures": {
-"1000024632": {
-"league": "Liga Profesional (Argentina)",
-"game": "Vélez Sarsfield x Independiente",
-"ts": 1795906800,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Vélez Sarsfield",
-2.0,
-0.4161,
--0.1677
-],
-"matched": [
-"football-data: Velez Sarsfield x Independiente"
-]
-},
-"1000024638": {
-"league": "Liga Profesional (Argentina)",
-"game": "Instituto x River Plate",
-"ts": 1795914000,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória River Plate",
-2.15,
-0.4271,
--0.0818
-],
-"matched": [
-"football-data: Instituto x River Plate"
-]
-},
 "1000024633": {
 "league": "Liga Profesional (Argentina)",
 "game": "Rosario Central x Barracas Central",
@@ -82,8 +46,8 @@
 "best": [
 "Vitória Liverpool",
 1.75,
-0.5955,
-0.0422
+0.6001,
+0.0502
 ],
 "matched": [
 "football-data: Everton x Liverpool",
@@ -101,8 +65,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.5,
-0.384,
--0.04
+0.3816,
+-0.046
 ],
 "matched": [
 "football-data: Brighton x Newcastle"
@@ -119,8 +83,8 @@
 "best": [
 "Vitória Crystal Palace",
 1.9,
-0.5429,
-0.0315
+0.5431,
+0.0318
 ],
 "matched": [
 "football-data: Crystal Palace x Hull"
@@ -137,8 +101,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5568,
-0.0022
+0.5573,
+0.0031
 ],
 "matched": [
 "football-data: Fulham x Bournemouth"
@@ -155,8 +119,8 @@
 "best": [
 "Menos de 2,5 gols",
 1.8,
-0.536,
--0.0352
+0.5366,
+-0.0341
 ],
 "matched": [
 "football-data: Sunderland x Tottenham"
@@ -174,8 +138,8 @@
 "best": [
 "Arsenal menos de 4,5 escanteios",
 2.2,
-0.4559,
-0.0029
+0.4622,
+0.0167
 ],
 "matched": [
 "football-data: Arsenal x Man City",
@@ -194,8 +158,8 @@
 "best": [
 "Cardiff mais de 1,5",
 2.2,
-0.4606,
-0.0133
+0.4599,
+0.0117
 ],
 "matched": [
 "football-data: Swansea x Cardiff",
@@ -213,8 +177,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.0,
-0.5335,
-0.067
+0.532,
+0.064
 ],
 "matched": [
 "football-data: Atromitos x Panathinaikos"
@@ -231,8 +195,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.15,
-0.4408,
--0.0522
+0.4398,
+-0.0545
 ],
 "matched": [
 "football-data: OFI Crete x Levadeiakos"
@@ -249,8 +213,8 @@
 "best": [
 "Vitória Olympiacos",
 1.76,
-0.5956,
-0.0483
+0.5975,
+0.0515
 ],
 "matched": [
 "football-data: Aris x Olympiakos"
@@ -276,8 +240,8 @@
 "best": [
 "Vitória V-Varen Nagasaki",
 2.5,
-0.3798,
--0.0505
+0.3801,
+-0.0497
 ],
 "matched": [
 "football-data: Mito x V-Varen Nagasaki"
@@ -313,8 +277,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.5,
-0.401,
-0.0024
+0.4014,
+0.0036
 ],
 "matched": [
 "football-data: Kawasaki Frontale x Gamba Osaka",
@@ -332,8 +296,8 @@
 "best": [
 "Vitória Nagoya Grampus",
 1.79,
-0.5138,
--0.0804
+0.5137,
+-0.0805
 ],
 "matched": [
 "football-data: Nagoya Grampus x Avispa Fukuoka"
@@ -363,8 +327,8 @@
 "best": [
 "Vitória Fredrikstad",
 1.95,
-0.4165,
--0.1878
+0.4166,
+-0.1877
 ],
 "matched": [
 "football-data: Fredrikstad x Aalesund"
@@ -383,7 +347,7 @@
 "Mais de 3,5 gols",
 1.8,
 0.5646,
-0.0162
+0.0163
 ],
 "matched": [
 "football-data: Brann x Kristiansund",
@@ -401,8 +365,8 @@
 "best": [
 "Vitória Sandefjord",
 2.4,
-0.3379,
--0.1891
+0.337,
+-0.1913
 ],
 "matched": [
 "football-data: Sandefjord x Tromso"
@@ -420,8 +384,8 @@
 "best": [
 "Vitória Sarpsborg 08",
 2.5,
-0.427,
-0.0676
+0.4308,
+0.077
 ],
 "matched": [
 "football-data: Start x Sarpsborg 08",
@@ -441,22 +405,22 @@
 "football-data: Viking x Valerenga"
 ]
 },
-"5804057": {
-"league": "Ekstraklasa (Polônia)",
-"game": "Wisła Kraków x Motor Lublin",
-"ts": 1795893300,
+"5105064": {
+"league": "Eliteserien (Noruega)",
+"game": "Lillestrøm x HamKam",
+"ts": 1796061600,
 "sources": [
 "football-data"
 ],
 "markets_with_odds": 3,
 "best": [
-"Vitória Wisła Kraków",
-1.8,
-0.5087,
--0.0844
+"Vitória Lillestrøm",
+1.6,
+0.5845,
+-0.0649
 ],
 "matched": [
-"football-data: Wisla x Motor Lublin"
+"football-data: Lillestrom x HamKam"
 ]
 },
 "5804052": {
@@ -483,8 +447,8 @@
 "best": [
 "Vitória Legia Warszawa",
 1.6,
-0.6158,
--0.0147
+0.6154,
+-0.0154
 ],
 "matched": [
 "football-data: Legia x Wieczysta Krakow"
@@ -501,29 +465,29 @@
 "best": [
 "Vitória Jagiellonia Białystok",
 1.6,
-0.5421,
--0.1327
+0.5476,
+-0.1239
 ],
 "matched": [
 "football-data: Jagiellonia x Radomiak Radom"
 ]
 },
-"5804306": {
-"league": "Super League (Suíça)",
-"game": "Servette x Lausanne",
-"ts": 1795894200,
+"5804051": {
+"league": "Ekstraklasa (Polônia)",
+"game": "Korona Kielce x Cracovia",
+"ts": 1796061600,
 "sources": [
 "football-data"
 ],
 "markets_with_odds": 3,
 "best": [
-"Vitória Servette",
-1.96,
-0.4977,
--0.0245
+"Vitória Korona Kielce",
+2.1,
+0.3704,
+-0.2221
 ],
 "matched": [
-"football-data: Servette x Lausanne"
+"football-data: Korona Kielce x Cracovia"
 ]
 },
 "5804305": {
@@ -537,8 +501,8 @@
 "best": [
 "Vitória Lugano",
 2.2,
-0.4085,
--0.1013
+0.4096,
+-0.0989
 ],
 "matched": [
 "football-data: Luzern x Lugano"
@@ -555,8 +519,8 @@
 "best": [
 "Vitória Young Boys",
 2.45,
-0.3322,
--0.1861
+0.3369,
+-0.1746
 ],
 "matched": [
 "football-data: Sion x Young Boys"
@@ -573,29 +537,11 @@
 "best": [
 "Vitória St. Gallen",
 1.96,
-0.4526,
--0.1129
+0.4533,
+-0.1116
 ],
 "matched": [
 "football-data: Thun x St. Gallen"
-]
-},
-"5749764": {
-"league": "Serie A (Itália)",
-"game": "Inter x Genoa",
-"ts": 1795895100,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Menos de 2,5 gols",
-2.38,
-0.353,
--0.1598
-],
-"matched": [
-"football-data: Inter x Genoa"
 ]
 },
 "5749768": {
@@ -610,8 +556,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.73,
-0.5988,
-0.036
+0.5969,
+0.0326
 ],
 "matched": [
 "football-data: Udinese x Fiorentina",
@@ -629,8 +575,8 @@
 "best": [
 "Vitória Napoli",
 1.67,
-0.6316,
-0.0548
+0.6313,
+0.0542
 ],
 "matched": [
 "football-data: Sassuolo x Napoli"
@@ -660,8 +606,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.0,
-0.4847,
--0.0307
+0.4855,
+-0.029
 ],
 "matched": [
 "football-data: Como x Juventus"
@@ -679,30 +625,30 @@
 "best": [
 "Mais de 3,5 gols",
 2.45,
-0.4248,
-0.0408
+0.4263,
+0.0445
 ],
 "matched": [
 "football-data: Lecce x Atalanta",
 "oddspapi: US Lecce x Atalanta BC"
 ]
 },
-"5887689": {
-"league": "Liga Portugal",
-"game": "Vitória de Guimarães x Estrela da Amadora",
-"ts": 1795897800,
+"5749761": {
+"league": "Serie A (Itália)",
+"game": "Cagliari x Milan",
+"ts": 1796067900,
 "sources": [
-"oddspapi"
+"football-data"
 ],
-"markets_with_odds": 138,
+"markets_with_odds": 5,
 "best": [
-"Vitória de Guimarães mais de 6,5 escanteios",
-2.3,
-0.4377,
-0.0068
+"Mais de 2,5 gols",
+1.91,
+0.5732,
+0.0948
 ],
 "matched": [
-"oddspapi: Vitoria SC Guimaraes x Estrela Amadora"
+"football-data: Cagliari x Milan"
 ]
 },
 "5887684": {
@@ -717,8 +663,8 @@
 "best": [
 "Estoril gols menos de 0,5",
 2.5,
-0.3982,
--0.0045
+0.3963,
+-0.0093
 ],
 "matched": [
 "football-data: Gil Vicente x Estoril",
@@ -736,60 +682,42 @@
 "best": [
 "Menos de 2,5 gols",
 1.95,
-0.5268,
-0.0272
+0.5262,
+0.026
 ],
 "matched": [
 "football-data: Porto x Sp Lisbon"
 ]
 },
-"6580843": {
-"league": "MLS (EUA)",
-"game": "Houston x San Jose",
-"ts": 1795894200,
+"5887688": {
+"league": "Liga Portugal",
+"game": "Benfica x Famalicão",
+"ts": 1796069700,
 "sources": [
 "football-data"
 ],
-"markets_with_odds": 3,
-"best": [
-"Vitória Houston",
-1.96,
-0.3968,
--0.2222
-],
-"matched": [
-"football-data: Houston Dynamo x San Jose Earthquakes"
-]
-},
-"6580845": {
-"league": "MLS (EUA)",
-"game": "Philadelphia x New England",
-"ts": 1795901400,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
+"markets_with_odds": 5,
 "best": null,
 "matched": [
-"football-data: Philadelphia Union x New England Revolution"
+"football-data: Benfica x Famalicao"
 ]
 },
-"6665009": {
-"league": "MLS (EUA)",
-"game": "Cincinnati x Nashville SC",
-"ts": 1795908600,
+"5887683": {
+"league": "Liga Portugal",
+"game": "Casa Pia AC x Braga",
+"ts": 1796069700,
 "sources": [
 "football-data"
 ],
-"markets_with_odds": 3,
+"markets_with_odds": 5,
 "best": [
-"Vitória Nashville SC",
-2.0,
-0.4799,
--0.0402
+"Menos de 2,5 gols",
+1.85,
+0.5385,
+-0.0038
 ],
 "matched": [
-"football-data: FC Cincinnati x Nashville SC"
+"football-data: Casa Pia x Sp Braga"
 ]
 },
 "6580844": {
@@ -816,24 +744,11 @@
 "best": [
 "Vitória Portland",
 2.05,
-0.4367,
--0.1048
+0.4384,
+-0.1012
 ],
 "matched": [
 "football-data: Portland Timbers x FC Dallas"
-]
-},
-"1000022858": {
-"league": "Liga MX (México)",
-"game": "Atlas x Toluca",
-"ts": 1795914000,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": null,
-"matched": [
-"football-data: Atlas x Toluca"
 ]
 },
 "1000022857": {
@@ -860,10 +775,19 @@
 "league": "Liga MX (México)",
 "game": "Chivas x Pachuca",
 "ts": 1796000820,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 3,
+"best": [
+"Vitória Pachuca",
+2.15,
+0.3127,
+-0.3277
+],
+"matched": [
+"football-data: Atlas x Toluca"
+]
 },
 "1000022856": {
 "league": "Liga MX (México)",
@@ -873,24 +797,6 @@
 "markets_with_odds": 0,
 "best": null,
 "matched": []
-},
-"5103725": {
-"league": "Brasileirão Série A",
-"game": "Botafogo x Bahia",
-"ts": 1795910400,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Botafogo",
-2.0,
-0.4553,
--0.0894
-],
-"matched": [
-"football-data: Botafogo RJ x Bahia"
-]
 },
 "5103731": {
 "league": "Brasileirão Série A",
@@ -916,8 +822,8 @@
 "best": [
 "Vitória Santos",
 2.2,
-0.3729,
--0.1797
+0.395,
+-0.1311
 ],
 "matched": [
 "football-data: Vitoria x Santos"
@@ -934,8 +840,8 @@
 "best": [
 "Vitória Corinthians",
 1.61,
-0.5935,
--0.0445
+0.5921,
+-0.0467
 ],
 "matched": [
 "football-data: Corinthians x Gremio"
@@ -971,7 +877,7 @@
 "Vitória Mirassol",
 2.0,
 0.4704,
--0.0592
+-0.0593
 ],
 "matched": [
 "football-data: Mirassol x Athletico-PR"
@@ -990,80 +896,6 @@
 "football-data: Atletico-MG x Vasco"
 ]
 },
-"5803003": {
-"league": "Ligue 1",
-"game": "Le Havre x Strasbourg",
-"ts": 1795895100,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-1.73,
-0.5563,
--0.0376
-],
-"matched": [
-"football-data: Le Havre x Strasbourg"
-]
-},
-"5803004": {
-"league": "Ligue 1",
-"game": "Le Mans x Lille",
-"ts": 1795895100,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Vitória Lille",
-2.05,
-0.4668,
--0.043
-],
-"matched": [
-"football-data: Le Mans x Lille"
-]
-},
-"5803006": {
-"league": "Ligue 1",
-"game": "Nice x Troyes",
-"ts": 1795895100,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-1.67,
-0.5927,
--0.0101
-],
-"matched": [
-"football-data: Nice x Troyes"
-]
-},
-"5803007": {
-"league": "Ligue 1",
-"game": "PSG x Lorient",
-"ts": 1795895100,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 149,
-"best": [
-"PSG mais de 7,5 escanteios",
-2.25,
-0.4378,
--0.0149
-],
-"matched": [
-"football-data: Paris SG x Lorient",
-"oddspapi: Paris Saint-Germain x FC Lorient"
-]
-},
 "5803001": {
 "league": "Ligue 1",
 "game": "Auxerre x Marseille",
@@ -1075,8 +907,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.62,
-0.6206,
-0.0054
+0.619,
+0.0028
 ],
 "matched": [
 "football-data: Auxerre x Marseille"
@@ -1093,8 +925,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.73,
-0.6036,
-0.0443
+0.6009,
+0.0395
 ],
 "matched": [
 "football-data: Toulouse x Rennes"
@@ -1111,8 +943,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5331,
-0.0183
+0.5302,
+0.0128
 ],
 "matched": [
 "football-data: Lyon x Monaco"
@@ -1129,8 +961,8 @@
 "best": [
 "Vitória RB Leipzig",
 2.38,
-0.4286,
-0.02
+0.4328,
+0.0301
 ],
 "matched": [
 "football-data: Freiburg x RB Leipzig"
@@ -1148,8 +980,8 @@
 "best": [
 "Vitória Hoffenheim",
 1.73,
-0.5603,
--0.0307
+0.5599,
+-0.0313
 ],
 "matched": [
 "football-data: Hoffenheim x Augsburg",
@@ -1167,8 +999,8 @@
 "best": [
 "Vitória Dortmund",
 2.1,
-0.4701,
--0.0128
+0.4676,
+-0.018
 ],
 "matched": [
 "football-data: Dortmund x Leverkusen"
@@ -1185,29 +1017,11 @@
 "best": [
 "Vitória Celtic",
 1.85,
-0.5419,
-0.0026
+0.5428,
+0.0042
 ],
 "matched": [
 "football-data: Hearts x Celtic"
-]
-},
-"5781819": {
-"league": "Eredivisie",
-"game": "Cambuur x Sparta Rotterdam",
-"ts": 1795896000,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Vitória Cambuur",
-2.15,
-0.3906,
--0.1602
-],
-"matched": [
-"football-data: Cambuur x Sparta Rotterdam"
 ]
 },
 "5781821": {
@@ -1221,8 +1035,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.6,
-0.5934,
--0.0506
+0.5961,
+-0.0463
 ],
 "matched": [
 "football-data: Den Haag x Utrecht"
@@ -1236,12 +1050,7 @@
 "football-data"
 ],
 "markets_with_odds": 5,
-"best": [
-"Vitória Feyenoord",
-2.15,
-0.5024,
-0.0802
-],
+"best": null,
 "matched": [
 "football-data: Feyenoord x Ajax"
 ]
@@ -1257,8 +1066,8 @@
 "best": [
 "Vitória SC Heerenveen",
 1.91,
-0.5309,
-0.014
+0.531,
+0.0142
 ],
 "matched": [
 "football-data: For Sittard x Heerenveen"
@@ -1290,42 +1099,6 @@
 "football-data: Nijmegen x Twente"
 ]
 },
-"5811822": {
-"league": "Pro League (Bélgica)",
-"game": "Lommel x Zulte Waregem",
-"ts": 1795895100,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Menos de 2,5 gols",
-2.35,
-0.3875,
--0.0893
-],
-"matched": [
-"football-data: Lommel SK x Waregem"
-]
-},
-"5811820": {
-"league": "Pro League (Bélgica)",
-"game": "Sporting Charleroi x SK Beveren",
-"ts": 1795895100,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-1.62,
-0.6161,
--0.0019
-],
-"matched": [
-"football-data: Charleroi x Beveren"
-]
-},
 "5811825": {
 "league": "Pro League (Bélgica)",
 "game": "St.Truiden x Genk",
@@ -1338,8 +1111,8 @@
 "best": [
 "Genk menos de 4,5 escanteios",
 2.1,
-0.4888,
-0.0266
+0.4891,
+0.0271
 ],
 "matched": [
 "football-data: St Truiden x Genk",
@@ -1357,8 +1130,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.62,
-0.6317,
-0.0234
+0.629,
+0.0189
 ],
 "matched": [
 "football-data: Antwerp x Anderlecht"
@@ -1388,8 +1161,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.08,
-0.4645,
--0.0339
+0.4646,
+-0.0335
 ],
 "matched": [
 "football-data: St. Gilloise x Gent"
@@ -1408,7 +1181,7 @@
 "Viborg menos de 4,5 escanteios",
 2.1,
 0.4804,
-0.0088
+0.0089
 ],
 "matched": [
 "football-data: Lyngby x Viborg",
@@ -1444,8 +1217,8 @@
 "best": [
 "Vitória FC København",
 2.05,
-0.4975,
-0.02
+0.4976,
+0.0201
 ],
 "matched": [
 "football-data: FC Copenhagen x Midtjylland"
@@ -1469,10 +1242,10 @@
 "football-data: Silkeborg x Aarhus"
 ]
 },
-"1000022609": {
-"league": "Brasileirão Série B",
-"game": "Fortaleza x Criciúma",
-"ts": 1795906800,
+"5739554": {
+"league": "Superliga (Dinamarca)",
+"game": "OB x Nordsjælland",
+"ts": 1796061600,
 "sources": [],
 "markets_with_odds": 0,
 "best": null,
@@ -1526,7 +1299,7 @@
 "Vitória Elfsborg",
 1.9,
 0.4628,
--0.1206
+-0.1207
 ],
 "matched": [
 "football-data: Elfsborg x GAIS"
@@ -1556,8 +1329,8 @@
 "best": [
 "Vitória Sirius",
 1.66,
-0.568,
--0.0572
+0.5682,
+-0.0568
 ],
 "matched": [
 "football-data: Goteborg x Sirius"
@@ -1607,24 +1380,6 @@
 "football-data: Vasteras SK x Hammarby"
 ]
 },
-"5881743": {
-"league": "2. Bundesliga",
-"game": "VfL Osnabrück x Hannover 96",
-"ts": 1795894200,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-1.65,
-0.6114,
-0.0089
-],
-"matched": [
-"football-data: Osnabruck x Hannover"
-]
-},
 "5881736": {
 "league": "2. Bundesliga",
 "game": "Eintracht Braunschweig x Wolfsburg",
@@ -1636,8 +1391,8 @@
 "best": [
 "Vitória Wolfsburg",
 1.8,
-0.4457,
--0.1977
+0.4448,
+-0.1993
 ],
 "matched": [
 "football-data: Braunschweig x Wolfsburg"
@@ -1654,8 +1409,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.08,
-0.4696,
--0.0232
+0.4718,
+-0.0186
 ],
 "matched": [
 "football-data: Greuther Furth x Bielefeld"
@@ -1673,8 +1428,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.2,
-0.4472,
--0.0161
+0.4508,
+-0.0083
 ],
 "matched": [
 "football-data: Magdeburg x Cottbus",
@@ -1692,8 +1447,8 @@
 "best": [
 "Vitória Ried",
 2.15,
-0.4984,
-0.0715
+0.5,
+0.0751
 ],
 "matched": [
 "football-data: Ried x Hartberg"
@@ -1736,8 +1491,8 @@
 "best": [
 "Menos de 2,5 gols",
 1.85,
-0.5477,
-0.0132
+0.5456,
+0.0094
 ],
 "matched": [
 "football-data: Corum x Kocaelispor"
@@ -1754,8 +1509,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.35,
-0.404,
--0.0505
+0.4015,
+-0.0564
 ],
 "matched": [
 "football-data: Eyupspor x Buyuksehyr"
@@ -1772,8 +1527,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.35,
-0.3649,
--0.1426
+0.3704,
+-0.1295
 ],
 "matched": [
 "football-data: Fenerbahce x Erzurumspor"
@@ -1790,31 +1545,29 @@
 "best": [
 "Mais de 2,5 gols",
 1.6,
-0.6258,
-0.0012
+0.6247,
+-0.0005
 ],
 "matched": [
 "football-data: Goztep x Trabzonspor"
 ]
 },
-"5868148": {
-"league": "La Liga",
-"game": "Real Madrid x Deportivo Alavés",
-"ts": 1795896000,
+"5904819": {
+"league": "Süper Lig (Turquia)",
+"game": "Beşiktaş x Galatasaray",
+"ts": 1796061600,
 "sources": [
-"football-data",
-"oddspapi"
+"football-data"
 ],
-"markets_with_odds": 151,
+"markets_with_odds": 5,
 "best": [
-"Real Madrid gols menos de 2,5",
-2.25,
-0.46,
-0.035
+"Vitória Beşiktaş",
+2.0,
+0.4493,
+-0.1014
 ],
 "matched": [
-"football-data: Real Madrid x Alaves",
-"oddspapi: Real Madrid x Deportivo Alaves"
+"football-data: Besiktas x Galatasaray"
 ]
 },
 "5868150": {
@@ -1828,8 +1581,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.2,
-0.4746,
-0.0441
+0.4782,
+0.0521
 ],
 "matched": [
 "football-data: Valencia x Osasuna"
@@ -1859,8 +1612,8 @@
 "best": [
 "Vitória Villarreal",
 2.5,
-0.4174,
-0.0435
+0.4171,
+0.0427
 ],
 "matched": [
 "football-data: Celta x Villarreal"
@@ -1877,11 +1630,29 @@
 "best": [
 "Vitória Real Sociedad",
 2.1,
-0.5,
-0.05
+0.4978,
+0.0454
 ],
 "matched": [
 "football-data: Sociedad x Sevilla"
+]
+},
+"5868145": {
+"league": "La Liga",
+"game": "Espanyol x Getafe",
+"ts": 1796068800,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Vitória Espanyol",
+2.05,
+0.5123,
+0.0502
+],
+"matched": [
+"football-data: Espanol x Getafe"
 ]
 }
 }
