@@ -1,38 +1,14 @@
 {
-"updated": "2026-11-29T18:20:27+00:00",
+"updated": "2026-11-30T00:48:38+00:00",
 "fixtures": {
-"1000024633": {
-"league": "Liga Profesional (Argentina)",
-"game": "Rosario Central x Barracas Central",
-"ts": 1795982400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 139,
-"best": [
-"Barracas Central ou empate",
-2.5,
-0.4217,
-0.0542
-],
-"matched": [
-"football-data: Rosario Central x Barracas Central",
-"oddspapi: CA Rosario Central x CA Barracas Central"
-]
-},
-"1000024766": {
-"league": "Liga Profesional (Argentina)",
-"game": "Boca Juniors x Gimnasia LP",
-"ts": 1795995000,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
+"5795539": {
+"league": "Premier League",
+"game": "Coventry x Ipswich",
+"ts": 1796155200,
+"sources": [],
+"markets_with_odds": 0,
 "best": null,
-"matched": [
-"football-data: Boca Juniors x Gimnasia L.P."
-]
+"matched": []
 },
 "5105064": {
 "league": "Eliteserien (Noruega)",
@@ -45,8 +21,8 @@
 "best": [
 "Vitória Lillestrøm",
 1.6,
-0.5911,
--0.0542
+0.5905,
+-0.0552
 ],
 "matched": [
 "football-data: Lillestrom x HamKam"
@@ -63,29 +39,11 @@
 "best": [
 "Vitória Korona Kielce",
 2.1,
-0.3697,
--0.2237
+0.3888,
+-0.1835
 ],
 "matched": [
 "football-data: Korona Kielce x Cracovia"
-]
-},
-"5749762": {
-"league": "Serie A (Itália)",
-"game": "Como x Juventus",
-"ts": 1795981500,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Menos de 2,5 gols",
-2.0,
-0.4841,
--0.0317
-],
-"matched": [
-"football-data: Como x Juventus"
 ]
 },
 "5749765": {
@@ -100,8 +58,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.45,
-0.4261,
-0.0439
+0.4236,
+0.0378
 ],
 "matched": [
 "football-data: Lecce x Atalanta",
@@ -119,29 +77,11 @@
 "best": [
 "Vitória Milan",
 1.7,
-0.6171,
-0.049
+0.6175,
+0.0497
 ],
 "matched": [
 "football-data: Cagliari x Milan"
-]
-},
-"5887687": {
-"league": "Liga Portugal",
-"game": "FC Porto x Sporting CP",
-"ts": 1795984200,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Menos de 2,5 gols",
-1.95,
-0.526,
-0.0257
-],
-"matched": [
-"football-data: Porto x Sp Lisbon"
 ]
 },
 "5887688": {
@@ -168,29 +108,11 @@
 "best": [
 "Menos de 2,5 gols",
 1.85,
-0.5388,
--0.0032
+0.5395,
+-0.0019
 ],
 "matched": [
 "football-data: Casa Pia x Sp Braga"
-]
-},
-"1000022855": {
-"league": "Liga MX (México)",
-"game": "Chivas x Pachuca",
-"ts": 1796000820,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Pachuca",
-2.15,
-0.3128,
--0.3274
-],
-"matched": [
-"football-data: Atlas x Toluca"
 ]
 },
 "1000022856": {
@@ -202,90 +124,23 @@
 "best": null,
 "matched": []
 },
-"5103727": {
-"league": "Brasileirão Série A",
-"game": "Corinthians x Grêmio",
-"ts": 1795987800,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Corinthians",
-1.61,
-0.5921,
--0.0466
-],
-"matched": [
-"football-data: Corinthians x Gremio"
-]
-},
-"5103730": {
-"league": "Brasileirão Série A",
-"game": "Internacional x RB Bragantino",
-"ts": 1795987800,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Internacional",
-1.9,
-0.4928,
--0.0636
-],
-"matched": [
-"football-data: Internacional x Bragantino"
-]
-},
-"5103728": {
-"league": "Brasileirão Série A",
-"game": "Mirassol x Athletico Paranaense",
-"ts": 1795987800,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Mirassol",
-2.0,
-0.4568,
--0.0864
-],
-"matched": [
-"football-data: Mirassol x Athletico-PR"
-]
-},
-"5103729": {
-"league": "Brasileirão Série A",
-"game": "Atlético-MG x Vasco da Gama",
-"ts": 1795991400,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
+"1000022860": {
+"league": "Liga MX (México)",
+"game": "4th ranked x 1st ranked",
+"ts": 1796169600,
+"sources": [],
+"markets_with_odds": 0,
 "best": null,
-"matched": [
-"football-data: Atletico-MG x Vasco"
-]
+"matched": []
 },
-"5803005": {
-"league": "Ligue 1",
-"game": "Lyon x Monaco",
-"ts": 1795981500,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Vitória Lyon",
-2.3,
-0.4392,
-0.0103
-],
-"matched": [
-"football-data: Lyon x Monaco"
-]
+"1000022861": {
+"league": "Liga MX (México)",
+"game": "4th ranked x 1st ranked",
+"ts": 1796169600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "5739554": {
 "league": "Superliga (Dinamarca)",
@@ -307,8 +162,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.6,
-0.6054,
--0.0313
+0.6055,
+-0.0312
 ],
 "matched": [
 "football-data: Goztep x Trabzonspor"
@@ -325,29 +180,11 @@
 "best": [
 "Vitória Beşiktaş",
 2.0,
-0.4857,
--0.0286
+0.4853,
+-0.0295
 ],
 "matched": [
 "football-data: Besiktas x Galatasaray"
-]
-},
-"5868149": {
-"league": "La Liga",
-"game": "Real Sociedad x Sevilla",
-"ts": 1795982400,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Vitória Real Sociedad",
-2.1,
-0.4967,
-0.043
-],
-"matched": [
-"football-data: Sociedad x Sevilla"
 ]
 },
 "5868145": {
@@ -361,8 +198,8 @@
 "best": [
 "Vitória Espanyol",
 2.05,
-0.513,
-0.0517
+0.5108,
+0.0471
 ],
 "matched": [
 "football-data: Espanol x Getafe"
