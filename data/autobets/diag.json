@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T00:48:38+00:00",
+"updated": "2026-11-30T09:07:48+00:00",
 "fixtures": {
 "5795539": {
 "league": "Premier League",
@@ -39,8 +39,8 @@
 "best": [
 "Vitória Korona Kielce",
 2.1,
-0.3888,
--0.1835
+0.3881,
+-0.185
 ],
 "matched": [
 "football-data: Korona Kielce x Cracovia"
@@ -108,25 +108,16 @@
 "best": [
 "Menos de 2,5 gols",
 1.85,
-0.5395,
--0.0019
+0.5383,
+-0.0041
 ],
 "matched": [
 "football-data: Casa Pia x Sp Braga"
 ]
 },
-"1000022856": {
-"league": "Liga MX (México)",
-"game": "Cruz Azul x León",
-"ts": 1796007600,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
-},
 "1000022860": {
 "league": "Liga MX (México)",
-"game": "4th ranked x 1st ranked",
+"game": "Monterrey x Chivas",
 "ts": 1796169600,
 "sources": [],
 "markets_with_odds": 0,
@@ -135,7 +126,7 @@
 },
 "1000022861": {
 "league": "Liga MX (México)",
-"game": "4th ranked x 1st ranked",
+"game": "Toluca x Cruz Azul",
 "ts": 1796169600,
 "sources": [],
 "markets_with_odds": 0,
@@ -162,8 +153,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.6,
-0.6055,
--0.0312
+0.6057,
+-0.0309
 ],
 "matched": [
 "football-data: Goztep x Trabzonspor"
