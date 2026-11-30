@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T09:07:48+00:00",
+"updated": "2026-11-30T23:07:45+00:00",
 "fixtures": {
 "5795539": {
 "league": "Premier League",
@@ -10,191 +10,158 @@
 "best": null,
 "matched": []
 },
-"5105064": {
-"league": "Eliteserien (Noruega)",
-"game": "Lillestrøm x HamKam",
-"ts": 1796061600,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Lillestrøm",
-1.6,
-0.5905,
--0.0552
-],
-"matched": [
-"football-data: Lillestrom x HamKam"
-]
+"5795538": {
+"league": "Premier League",
+"game": "Chelsea x Crystal Palace",
+"ts": 1796239800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
-"5804051": {
-"league": "Ekstraklasa (Polônia)",
-"game": "Korona Kielce x Cracovia",
-"ts": 1796061600,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Korona Kielce",
-2.1,
-0.3881,
--0.185
-],
-"matched": [
-"football-data: Korona Kielce x Cracovia"
-]
+"5795540": {
+"league": "Premier League",
+"game": "Hull x Nottm Forest",
+"ts": 1796239800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
-"5749765": {
-"league": "Serie A (Itália)",
-"game": "Lecce x Atalanta",
-"ts": 1796059800,
+"5795541": {
+"league": "Premier League",
+"game": "Liverpool x Sunderland",
+"ts": 1796239800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5795542": {
+"league": "Premier League",
+"game": "Man City x Leeds",
+"ts": 1796239800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5795535": {
+"league": "Premier League",
+"game": "Bournemouth x Brighton",
+"ts": 1796242500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5795536": {
+"league": "Premier League",
+"game": "Aston Villa x Everton",
+"ts": 1796242500,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 146,
-"best": [
-"Mais de 3,5 gols",
-2.45,
-0.4236,
-0.0378
-],
-"matched": [
-"football-data: Lecce x Atalanta",
-"oddspapi: US Lecce x Atalanta BC"
-]
-},
-"5749761": {
-"league": "Serie A (Itália)",
-"game": "Cagliari x Milan",
-"ts": 1796067900,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Vitória Milan",
-1.7,
-0.6175,
-0.0497
-],
-"matched": [
-"football-data: Cagliari x Milan"
-]
-},
-"5887688": {
-"league": "Liga Portugal",
-"game": "Benfica x Famalicão",
-"ts": 1796069700,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": null,
-"matched": [
-"football-data: Benfica x Famalicao"
-]
-},
-"5887683": {
-"league": "Liga Portugal",
-"game": "Casa Pia AC x Braga",
-"ts": 1796069700,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Menos de 2,5 gols",
-1.85,
-0.5383,
--0.0041
-],
-"matched": [
-"football-data: Casa Pia x Sp Braga"
-]
-},
-"1000022860": {
-"league": "Liga MX (México)",
-"game": "Monterrey x Chivas",
-"ts": 1796169600,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
-},
-"1000022861": {
-"league": "Liga MX (México)",
-"game": "Toluca x Cruz Azul",
-"ts": 1796169600,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
-},
-"5739554": {
-"league": "Superliga (Dinamarca)",
-"game": "OB x Nordsjælland",
-"ts": 1796061600,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
-},
-"5904816": {
-"league": "Süper Lig (Turquia)",
-"game": "Göztepe x Trabzonspor",
-"ts": 1796054400,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
+"markets_with_odds": 148,
 "best": [
 "Mais de 2,5 gols",
-1.6,
-0.6057,
--0.0309
+1.68,
+0.5732,
+-0.037
 ],
 "matched": [
-"football-data: Goztep x Trabzonspor"
+"oddspapi: Aston Villa x Everton FC"
 ]
 },
-"5904819": {
-"league": "Süper Lig (Turquia)",
-"game": "Beşiktaş x Galatasaray",
-"ts": 1796061600,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Vitória Beşiktaş",
-2.0,
-0.4853,
--0.0295
-],
-"matched": [
-"football-data: Besiktas x Galatasaray"
-]
+"5795537": {
+"league": "Premier League",
+"game": "Brentford x Arsenal",
+"ts": 1796242500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
-"5868145": {
+"5795543": {
+"league": "Premier League",
+"game": "Newcastle x Man United",
+"ts": 1796242500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5793988": {
+"league": "Premiership (Escócia)",
+"game": "Dundee FC x Celtic",
+"ts": 1796240700,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5793989": {
+"league": "Premiership (Escócia)",
+"game": "Falkirk x Motherwell",
+"ts": 1796240700,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5793990": {
+"league": "Premiership (Escócia)",
+"game": "Hearts x Aberdeen",
+"ts": 1796240700,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5793991": {
+"league": "Premiership (Escócia)",
+"game": "Kilmarnock x Hibernian",
+"ts": 1796240700,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5793992": {
+"league": "Premiership (Escócia)",
+"game": "Rangers x Dundee United",
+"ts": 1796240700,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5793993": {
+"league": "Premiership (Escócia)",
+"game": "St. Johnstone x St. Mirren",
+"ts": 1796240700,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5868239": {
 "league": "La Liga",
-"game": "Espanyol x Getafe",
-"ts": 1796068800,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Vitória Espanyol",
-2.05,
-0.5108,
-0.0471
-],
-"matched": [
-"football-data: Espanol x Getafe"
-]
+"game": "Real Sociedad x Real Madrid",
+"ts": 1796234400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"5868237": {
+"league": "La Liga",
+"game": "Barcelona x Atlético Madrid",
+"ts": 1796243400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 }
 }
 }
