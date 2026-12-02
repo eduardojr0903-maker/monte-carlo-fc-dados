@@ -1,37 +1,24 @@
 {
-"updated": "2026-12-01T17:17:02+00:00",
+"updated": "2026-12-02T16:00:41+00:00",
 "fixtures": {
-"5795539": {
-"league": "Premier League",
-"game": "Coventry x Ipswich",
-"ts": 1796155200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 144,
-"best": [
-"Vitória Coventry",
-2.5,
-0.4137,
-0.0343
-],
-"matched": [
-"football-data: Coventry x Ipswich",
-"oddspapi: Coventry City x Ipswich Town"
-]
-},
 "5795538": {
 "league": "Premier League",
 "game": "Chelsea x Crystal Palace",
 "ts": 1796239800,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
-"best": null,
+"markets_with_odds": 141,
+"best": [
+"Crystal Palace ou empate",
+2.25,
+0.481,
+0.0823
+],
 "matched": [
-"football-data: Chelsea x Crystal Palace"
+"football-data: Chelsea x Crystal Palace",
+"oddspapi: Chelsea FC x Crystal Palace"
 ]
 },
 "5795540": {
@@ -39,17 +26,19 @@
 "game": "Hull x Nottm Forest",
 "ts": 1796239800,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 138,
 "best": [
-"Menos de 2,5 gols",
-1.91,
-0.5098,
--0.0263
+"Ambas marcam: sim",
+1.87,
+0.5288,
+-0.0111
 ],
 "matched": [
-"football-data: Hull x Nott'm Forest"
+"football-data: Hull x Nott'm Forest",
+"oddspapi: Hull City x Nottingham Forest"
 ]
 },
 "5795541": {
@@ -57,17 +46,19 @@
 "game": "Liverpool x Sunderland",
 "ts": 1796239800,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 149,
 "best": [
-"Menos de 2,5 gols",
-2.38,
-0.3914,
--0.0684
+"Ambas marcam: sim",
+1.97,
+0.5195,
+0.0234
 ],
 "matched": [
-"football-data: Liverpool x Sunderland"
+"football-data: Liverpool x Sunderland",
+"oddspapi: Liverpool FC x Sunderland AFC"
 ]
 },
 "5795542": {
@@ -75,17 +66,19 @@
 "game": "Man City x Leeds",
 "ts": 1796239800,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 143,
 "best": [
-"Menos de 2,5 gols",
-2.38,
-0.4205,
-0.0007
+"Leeds ou empate",
+2.2,
+0.4618,
+0.0159
 ],
 "matched": [
-"football-data: Man City x Leeds"
+"football-data: Man City x Leeds",
+"oddspapi: Manchester City x Leeds United"
 ]
 },
 "5795535": {
@@ -93,9 +86,10 @@
 "game": "Bournemouth x Brighton",
 "ts": 1796242500,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 146,
 "best": [
 "Mais de 2,5 gols",
 1.73,
@@ -103,7 +97,8 @@
 0.032
 ],
 "matched": [
-"football-data: Bournemouth x Brighton"
+"football-data: Bournemouth x Brighton",
+"oddspapi: AFC Bournemouth x Brighton & Hove Albion"
 ]
 },
 "5795536": {
@@ -111,9 +106,10 @@
 "game": "Aston Villa x Everton",
 "ts": 1796242500,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 148,
 "best": [
 "Mais de 2,5 gols",
 1.73,
@@ -121,7 +117,8 @@
 -0.0092
 ],
 "matched": [
-"football-data: Aston Villa x Everton"
+"football-data: Aston Villa x Everton",
+"oddspapi: Aston Villa x Everton FC"
 ]
 },
 "5795537": {
@@ -149,9 +146,10 @@
 "game": "Newcastle x Man United",
 "ts": 1796242500,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 37,
 "best": [
 "Vitória Newcastle",
 2.25,
@@ -159,7 +157,46 @@
 0.0064
 ],
 "matched": [
-"football-data: Newcastle x Man United"
+"football-data: Newcastle x Man United",
+"oddspapi: Newcastle United x Manchester United"
+]
+},
+"5795544": {
+"league": "Premier League",
+"game": "Tottenham x Fulham",
+"ts": 1796328000,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Menos de 2,5 gols",
+2.1,
+0.4834,
+0.0152
+],
+"matched": [
+"football-data: Tottenham x Fulham",
+"oddspapi: Tottenham Hotspur x Fulham FC"
+]
+},
+"5803685": {
+"league": "J1 League (Japão)",
+"game": "FC Tokyo x Kawasaki Frontale",
+"ts": 1796376600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 142,
+"best": [
+"Menos de 2,5 gols",
+2.4,
+0.4303,
+0.0328
+],
+"matched": [
+"oddspapi: FC Tokyo x Kawasaki Frontale"
 ]
 },
 "6833996": {
@@ -167,9 +204,10 @@
 "game": "New England x Philadelphia",
 "ts": 1796256000,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 3,
+"markets_with_odds": 143,
 "best": [
 "Vitória Philadelphia",
 2.33,
@@ -177,7 +215,8 @@
 0.0651
 ],
 "matched": [
-"football-data: New England Revolution x Philadelphia Union"
+"football-data: New England Revolution x Philadelphia Union",
+"oddspapi: New England Revolution x Philadelphia Union"
 ]
 },
 "6833997": {
@@ -185,9 +224,10 @@
 "game": "St. Louis City x LAFC",
 "ts": 1796261400,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 3,
+"markets_with_odds": 35,
 "best": [
 "Vitória LAFC",
 2.5,
@@ -195,7 +235,8 @@
 -0.0291
 ],
 "matched": [
-"football-data: St. Louis City x Los Angeles FC"
+"football-data: St. Louis City x Los Angeles FC",
+"oddspapi: Saint Louis City SC x Los Angeles FC"
 ]
 },
 "6833998": {
@@ -203,9 +244,10 @@
 "game": "San Jose x Houston",
 "ts": 1796266800,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 3,
+"markets_with_odds": 35,
 "best": [
 "Vitória San Jose",
 1.96,
@@ -213,7 +255,8 @@
 -0.0066
 ],
 "matched": [
-"football-data: San Jose Earthquakes x Houston Dynamo"
+"football-data: San Jose Earthquakes x Houston Dynamo",
+"oddspapi: San Jose Earthquakes x Houston Dynamo"
 ]
 },
 "1000022861": {
@@ -236,17 +279,44 @@
 "oddspapi: Deportivo Toluca FC x CF Cruz Azul"
 ]
 },
+"1000022860": {
+"league": "Liga MX (México)",
+"game": "Monterrey x Chivas",
+"ts": 1796353200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Chivas (empate anula)",
+2.1,
+0.5038,
+0.0579
+],
+"matched": [
+"football-data: Monterrey x Guadalajara Chivas",
+"oddspapi: CF Monterrey x CD Guadalajara"
+]
+},
 "5103741": {
 "league": "Brasileirão Série A",
 "game": "Athletico Paranaense x São Paulo",
 "ts": 1796257800,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 3,
-"best": null,
+"markets_with_odds": 35,
+"best": [
+"Ambas marcam: sim",
+2.1,
+0.5032,
+0.0567
+],
 "matched": [
-"football-data: Athletico-PR x Sao Paulo"
+"football-data: Athletico-PR x Sao Paulo",
+"oddspapi: CA Paranaense PR x Sao Paulo FC SP"
 ]
 },
 "5103742": {
@@ -257,7 +327,7 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 148,
+"markets_with_odds": 150,
 "best": [
 "Total menos de 10,5 escanteios",
 2.37,
@@ -274,15 +344,14 @@
 "game": "Cruzeiro x Internacional",
 "ts": 1796257800,
 "sources": [
-"football-data",
-"oddspapi"
+"football-data"
 ],
-"markets_with_odds": 152,
+"markets_with_odds": 3,
 "best": [
-"Internacional menos de 4,5 escanteios",
-2.25,
-0.491,
-0.1047
+"Vitória Internacional",
+2.4,
+0.3216,
+-0.2282
 ],
 "matched": [
 "football-data: Cruzeiro x Internacional",
@@ -299,10 +368,10 @@
 ],
 "markets_with_odds": 146,
 "best": [
-"Menos de 3,5 gols",
-2.32,
-0.4743,
-0.1003
+"Flamengo gols menos de 3,5",
+1.77,
+0.5699,
+0.0087
 ],
 "matched": [
 "football-data: Flamengo RJ x Chapecoense-SC",
@@ -319,10 +388,10 @@
 ],
 "markets_with_odds": 148,
 "best": [
-"Grêmio menos de 5,5 escanteios",
-2.37,
-0.4728,
-0.1205
+"Grêmio menos de 6,5 escanteios",
+1.77,
+0.6024,
+0.0662
 ],
 "matched": [
 "football-data: Gremio x Mirassol",
@@ -334,17 +403,19 @@
 "game": "Palmeiras x Coritiba",
 "ts": 1796257800,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 3,
+"markets_with_odds": 148,
 "best": [
-"Vitória Coritiba",
-2.33,
-0.2394,
--0.4423
+"Palmeiras (empate anula)",
+2.1,
+0.6779,
+0.4236
 ],
 "matched": [
-"football-data: Palmeiras x Coritiba"
+"football-data: Palmeiras x Coritiba",
+"oddspapi: SE Palmeiras SP x Coritiba FC PR"
 ]
 },
 "5103738": {
@@ -352,15 +423,14 @@
 "game": "RB Bragantino x Fluminense",
 "ts": 1796257800,
 "sources": [
-"football-data",
-"oddspapi"
+"football-data"
 ],
-"markets_with_odds": 148,
+"markets_with_odds": 3,
 "best": [
-"RB Bragantino gols menos de 1,5",
-1.97,
-0.5399,
-0.0636
+"Vitória RB Bragantino",
+1.76,
+0.4598,
+-0.1908
 ],
 "matched": [
 "football-data: Bragantino x Fluminense",
@@ -375,12 +445,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 143,
+"markets_with_odds": 146,
 "best": [
-"Corinthians menos de 5,5 escanteios",
-1.8,
-0.6057,
-0.0903
+"Remo mais de 4,5 escanteios",
+1.87,
+0.5622,
+0.0513
 ],
 "matched": [
 "football-data: Remo x Corinthians",
@@ -395,7 +465,7 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 46,
+"markets_with_odds": 60,
 "best": [
 "Menos de 2,5 gols",
 2.35,
@@ -432,12 +502,19 @@
 "game": "Dundee FC x Celtic",
 "ts": 1796240700,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
-"best": null,
+"markets_with_odds": 151,
+"best": [
+"Dundee FC gols menos de 0,5",
+2.25,
+0.4898,
+0.102
+],
 "matched": [
-"football-data: Dundee x Celtic"
+"football-data: Dundee x Celtic",
+"oddspapi: Dundee FC x Celtic Glasgow"
 ]
 },
 "5793989": {
@@ -455,7 +532,8 @@
 -0.031
 ],
 "matched": [
-"football-data: Falkirk x Motherwell"
+"football-data: Falkirk x Motherwell",
+"oddspapi: Falkirk FC x Motherwell FC"
 ]
 },
 "5793990": {
@@ -463,17 +541,19 @@
 "game": "Hearts x Aberdeen",
 "ts": 1796240700,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 37,
 "best": [
-"Menos de 2,5 gols",
-2.38,
-0.3544,
--0.1565
+"Ambas marcam: não",
+2.25,
+0.4247,
+-0.0444
 ],
 "matched": [
-"football-data: Hearts x Aberdeen"
+"football-data: Hearts x Aberdeen",
+"oddspapi: Heart of Midlothian FC x Aberdeen FC"
 ]
 },
 "5793991": {
@@ -481,17 +561,19 @@
 "game": "Kilmarnock x Hibernian",
 "ts": 1796240700,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 35,
 "best": [
-"Menos de 2,5 gols",
-2.3,
-0.4147,
--0.0461
+"Kilmarnock (empate anula)",
+2.25,
+0.4462,
+0.0038
 ],
 "matched": [
-"football-data: Kilmarnock x Hibernian"
+"football-data: Kilmarnock x Hibernian",
+"oddspapi: Kilmarnock FC x Hibernian FC"
 ]
 },
 "5793992": {
@@ -499,12 +581,19 @@
 "game": "Rangers x Dundee United",
 "ts": 1796240700,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
-"best": null,
+"markets_with_odds": 37,
+"best": [
+"Ambas marcam: não",
+2.2,
+0.4367,
+-0.0394
+],
 "matched": [
-"football-data: Rangers x Dundee United"
+"football-data: Rangers x Dundee United",
+"oddspapi: Glasgow Rangers x Dundee United"
 ]
 },
 "5793993": {
@@ -512,9 +601,10 @@
 "game": "St. Johnstone x St. Mirren",
 "ts": 1796240700,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
+"markets_with_odds": 35,
 "best": [
 "Mais de 2,5 gols",
 1.67,
@@ -522,7 +612,8 @@
 0.0573
 ],
 "matched": [
-"football-data: St Johnstone x St Mirren"
+"football-data: St Johnstone x St Mirren",
+"oddspapi: St. Johnstone FC x St Mirren FC"
 ]
 },
 "5868239": {
@@ -530,12 +621,19 @@
 "game": "Real Sociedad x Real Madrid",
 "ts": 1796234400,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
-"best": null,
+"markets_with_odds": 150,
+"best": [
+"Real Sociedad mais de 4,5 escanteios",
+2.25,
+0.4632,
+0.0422
+],
 "matched": [
-"football-data: Sociedad x Real Madrid"
+"football-data: Sociedad x Real Madrid",
+"oddspapi: Real Sociedad San Sebastian x Real Madrid"
 ]
 },
 "5868237": {
@@ -543,12 +641,19 @@
 "game": "Barcelona x Atlético Madrid",
 "ts": 1796243400,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 5,
-"best": null,
+"markets_with_odds": 155,
+"best": [
+"Barcelona gols menos de 2,5",
+1.87,
+0.5268,
+-0.0148
+],
 "matched": [
-"football-data: Barcelona x Ath Madrid"
+"football-data: Barcelona x Ath Madrid",
+"oddspapi: FC Barcelona x Atletico Madrid"
 ]
 }
 }
