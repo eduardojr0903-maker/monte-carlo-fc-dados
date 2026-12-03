@@ -1,166 +1,6 @@
 {
-"updated": "2026-12-02T16:00:41+00:00",
+"updated": "2026-12-03T18:12:19+00:00",
 "fixtures": {
-"5795538": {
-"league": "Premier League",
-"game": "Chelsea x Crystal Palace",
-"ts": 1796239800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 141,
-"best": [
-"Crystal Palace ou empate",
-2.25,
-0.481,
-0.0823
-],
-"matched": [
-"football-data: Chelsea x Crystal Palace",
-"oddspapi: Chelsea FC x Crystal Palace"
-]
-},
-"5795540": {
-"league": "Premier League",
-"game": "Hull x Nottm Forest",
-"ts": 1796239800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 138,
-"best": [
-"Ambas marcam: sim",
-1.87,
-0.5288,
--0.0111
-],
-"matched": [
-"football-data: Hull x Nott'm Forest",
-"oddspapi: Hull City x Nottingham Forest"
-]
-},
-"5795541": {
-"league": "Premier League",
-"game": "Liverpool x Sunderland",
-"ts": 1796239800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 149,
-"best": [
-"Ambas marcam: sim",
-1.97,
-0.5195,
-0.0234
-],
-"matched": [
-"football-data: Liverpool x Sunderland",
-"oddspapi: Liverpool FC x Sunderland AFC"
-]
-},
-"5795542": {
-"league": "Premier League",
-"game": "Man City x Leeds",
-"ts": 1796239800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 143,
-"best": [
-"Leeds ou empate",
-2.2,
-0.4618,
-0.0159
-],
-"matched": [
-"football-data: Man City x Leeds",
-"oddspapi: Manchester City x Leeds United"
-]
-},
-"5795535": {
-"league": "Premier League",
-"game": "Bournemouth x Brighton",
-"ts": 1796242500,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 146,
-"best": [
-"Mais de 2,5 gols",
-1.73,
-0.5965,
-0.032
-],
-"matched": [
-"football-data: Bournemouth x Brighton",
-"oddspapi: AFC Bournemouth x Brighton & Hove Albion"
-]
-},
-"5795536": {
-"league": "Premier League",
-"game": "Aston Villa x Everton",
-"ts": 1796242500,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 148,
-"best": [
-"Mais de 2,5 gols",
-1.73,
-0.5727,
--0.0092
-],
-"matched": [
-"football-data: Aston Villa x Everton",
-"oddspapi: Aston Villa x Everton FC"
-]
-},
-"5795537": {
-"league": "Premier League",
-"game": "Brentford x Arsenal",
-"ts": 1796242500,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 144,
-"best": [
-"Brentford menos de 3,5 escanteios",
-2.2,
-0.4641,
-0.021
-],
-"matched": [
-"football-data: Brentford x Arsenal",
-"oddspapi: Brentford FC x Arsenal FC"
-]
-},
-"5795543": {
-"league": "Premier League",
-"game": "Newcastle x Man United",
-"ts": 1796242500,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 37,
-"best": [
-"Vitória Newcastle",
-2.25,
-0.4473,
-0.0064
-],
-"matched": [
-"football-data: Newcastle x Man United",
-"oddspapi: Newcastle United x Manchester United"
-]
-},
 "5795544": {
 "league": "Premier League",
 "game": "Tottenham x Fulham",
@@ -169,17 +9,332 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 35,
+"markets_with_odds": 146,
 "best": [
-"Menos de 2,5 gols",
-2.1,
-0.4834,
-0.0152
+"Tottenham menos de 5,5 escanteios",
+2.25,
+0.4685,
+0.0541
 ],
 "matched": [
 "football-data: Tottenham x Fulham",
 "oddspapi: Tottenham Hotspur x Fulham FC"
 ]
+},
+"5795548": {
+"league": "Premier League",
+"game": "Chelsea x Liverpool",
+"ts": 1796473800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Vitória Liverpool",
+1.97,
+0.5153,
+0.0152
+],
+"matched": [
+"oddspapi: Chelsea FC x Liverpool FC"
+]
+},
+"5795545": {
+"league": "Premier League",
+"game": "Bournemouth x Hull",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Ambas marcam: não",
+1.92,
+0.4861,
+-0.0667
+],
+"matched": [
+"oddspapi: AFC Bournemouth x Hull City"
+]
+},
+"5795546": {
+"league": "Premier League",
+"game": "Aston Villa x Crystal Palace",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 149,
+"best": [
+"Aston Villa menos de 5,5 escanteios",
+2.2,
+0.4623,
+0.0171
+],
+"matched": [
+"oddspapi: Aston Villa x Crystal Palace"
+]
+},
+"5795550": {
+"league": "Premier League",
+"game": "Leeds x Ipswich",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Mais de 2,5 gols",
+1.68,
+0.5927,
+-0.0043
+],
+"matched": [
+"oddspapi: Leeds United x Ipswich Town"
+]
+},
+"5795551": {
+"league": "Premier League",
+"game": "Man United x Coventry",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 149,
+"best": [
+"Coventry mais de 3,5 escanteios",
+2.25,
+0.4562,
+0.0264
+],
+"matched": [
+"oddspapi: Manchester United x Coventry City"
+]
+},
+"5795553": {
+"league": "Premier League",
+"game": "Nottm Forest x Brighton",
+"ts": 1796491800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 56,
+"best": [
+"Vitória Brighton",
+2.5,
+0.4249,
+0.0622
+],
+"matched": [
+"oddspapi: Nottingham Forest x Brighton & Hove Albion"
+]
+},
+"5836978": {
+"league": "Championship",
+"game": "Sheff Utd x West Ham",
+"ts": 1796414400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 146,
+"best": [
+"Total mais de 11,5 escanteios",
+2.5,
+0.3921,
+-0.0198
+],
+"matched": [
+"oddspapi: Sheffield United x West Ham United"
+]
+},
+"5836970": {
+"league": "Championship",
+"game": "Bolton x Blackburn",
+"ts": 1796473800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 145,
+"best": [
+"Bolton mais de 1,5",
+2.25,
+0.4618,
+0.0389
+],
+"matched": [
+"oddspapi: Bolton Wanderers x Blackburn Rovers"
+]
+},
+"5836971": {
+"league": "Championship",
+"game": "Bristol City x Swansea",
+"ts": 1796473800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Bristol City (empate anula)",
+1.8,
+0.5567,
+0.0021
+],
+"matched": [
+"oddspapi: Bristol City x Swansea City"
+]
+},
+"5836975": {
+"league": "Championship",
+"game": "Middlesbrough x Derby",
+"ts": 1796473800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Menos de 3,5 gols",
+1.68,
+0.5592,
+-0.0605
+],
+"matched": [
+"oddspapi: Middlesbrough FC x Derby County"
+]
+},
+"5836980": {
+"league": "Championship",
+"game": "Watford x Millwall",
+"ts": 1796473800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 148,
+"best": [
+"Vitória Millwall",
+2.35,
+0.4648,
+0.0924
+],
+"matched": [
+"oddspapi: Watford FC x Millwall FC"
+]
+},
+"5836973": {
+"league": "Championship",
+"game": "Cardiff x Lincoln",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Menos de 3,5 gols",
+1.62,
+0.6028,
+-0.0235
+],
+"matched": [
+"oddspapi: Cardiff City x Lincoln City"
+]
+},
+"5836974": {
+"league": "Championship",
+"game": "Charlton x Birmingham",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Mais de 2,5 gols",
+1.86,
+0.5165,
+-0.0393
+],
+"matched": [
+"oddspapi: Charlton Athletic x Birmingham City"
+]
+},
+"5836976": {
+"league": "Championship",
+"game": "Norwich x Wrexham",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Menos de 2,5 gols",
+1.96,
+0.4786,
+-0.0619
+],
+"matched": [
+"oddspapi: Norwich City x Wrexham AFC"
+]
+},
+"5836977": {
+"league": "Championship",
+"game": "Portsmouth x West Brom",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Vitória West Brom",
+2.3,
+0.4513,
+0.0381
+],
+"matched": [
+"oddspapi: Portsmouth FC x West Bromwich Albion"
+]
+},
+"5836979": {
+"league": "Championship",
+"game": "Stoke x QPR",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"QPR (empate anula)",
+1.97,
+0.5172,
+0.0188
+],
+"matched": [
+"oddspapi: Stoke City x Queens Park Rangers"
+]
+},
+"5836981": {
+"league": "Championship",
+"game": "Wolves x Southampton",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 145,
+"best": [
+"Wolves mais de 5,5 escanteios",
+1.8,
+0.6084,
+0.0952
+],
+"matched": [
+"oddspapi: Wolverhampton Wanderers x Southampton FC"
+]
+},
+"5943312": {
+"league": "Super League (Grécia)",
+"game": "Olympiacos x AEK Athens",
+"ts": 1796493600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "5803685": {
 "league": "J1 League (Japão)",
@@ -199,84 +354,364 @@
 "oddspapi: FC Tokyo x Kawasaki Frontale"
 ]
 },
-"6833996": {
-"league": "MLS (EUA)",
-"game": "New England x Philadelphia",
-"ts": 1796256000,
+"5803687": {
+"league": "J1 League (Japão)",
+"game": "JEF United Chiba x Kashima Antlers",
+"ts": 1796443200,
 "sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 143,
-"best": [
-"Vitória Philadelphia",
-2.33,
-0.4571,
-0.0651
-],
-"matched": [
-"football-data: New England Revolution x Philadelphia Union",
-"oddspapi: New England Revolution x Philadelphia Union"
-]
-},
-"6833997": {
-"league": "MLS (EUA)",
-"game": "St. Louis City x LAFC",
-"ts": 1796261400,
-"sources": [
-"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 35,
 "best": [
-"Vitória LAFC",
+"Menos de 2,5 gols",
+1.97,
+0.4876,
+-0.0395
+],
+"matched": [
+"oddspapi: JEF United Chiba x Kashima Antlers"
+]
+},
+"5803693": {
+"league": "J1 League (Japão)",
+"game": "Tokyo Verdy x Kyoto Sanga FC",
+"ts": 1796446800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 29,
+"best": [
+"Ambas marcam: sim",
+1.92,
+0.4958,
+-0.0481
+],
+"matched": [
+"oddspapi: Tokyo Verdy x Kyoto Sanga FC"
+]
+},
+"5803692": {
+"league": "J1 League (Japão)",
+"game": "Urawa Red Diamonds x Nagoya Grampus",
+"ts": 1796446800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Menos de 2,5 gols",
+2.15,
+0.4512,
+-0.0298
+],
+"matched": [
+"oddspapi: Urawa Red Diamonds x Nagoya Grampus"
+]
+},
+"5803686": {
+"league": "J1 League (Japão)",
+"game": "Cerezo Osaka x Mito Hollyhock",
+"ts": 1796450400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 31,
+"best": [
+"Menos de 2,5 gols",
+2.04,
+0.4977,
+0.0154
+],
+"matched": [
+"oddspapi: Cerezo Osaka x Mito Hollyhock"
+]
+},
+"5803694": {
+"league": "J1 League (Japão)",
+"game": "V-Varen Nagasaki x Shimizu S-Pulse",
+"ts": 1796450400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"V-Varen Nagasaki (empate anula)",
+1.8,
+0.5527,
+-0.0051
+],
+"matched": [
+"oddspapi: V-Varen Nagasaki x Shimizu S-Pulse"
+]
+},
+"5105067": {
+"league": "Eliteserien (Noruega)",
+"game": "Molde x Viking",
+"ts": 1796407200,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Menos de 3,5 gols",
+2.25,
+0.4582,
+0.031
+],
+"matched": [
+"oddspapi: Molde FK x Viking FK"
+]
+},
+"5105066": {
+"league": "Eliteserien (Noruega)",
+"game": "Aalesund x Bodø/Glimt",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Menos de 4,5 gols",
+1.69,
+0.559,
+-0.0552
+],
+"matched": [
+"oddspapi: Aalesunds FK x Bodoe/Glimt"
+]
+},
+"5105068": {
+"league": "Eliteserien (Noruega)",
+"game": "Vålerenga x Rosenborg",
+"ts": 1796490000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Menos de 3,5 gols",
+1.97,
+0.4819,
+-0.0507
+],
+"matched": [
+"oddspapi: Vaalerenga IF x Rosenborg BK"
+]
+},
+"5804064": {
+"league": "Ekstraklasa (Polônia)",
+"game": "Wieczysta Kraków x Korona Kielce",
+"ts": 1796403600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"Mais de 3,5 gols",
 2.5,
-0.3883,
--0.0291
+0.4283,
+0.0708
 ],
 "matched": [
-"football-data: St. Louis City x Los Angeles FC",
-"oddspapi: Saint Louis City SC x Los Angeles FC"
+"oddspapi: Wieczysta Krakow x Korona Kielce"
 ]
 },
-"6833998": {
-"league": "MLS (EUA)",
-"game": "San Jose x Houston",
-"ts": 1796266800,
+"5804066": {
+"league": "Ekstraklasa (Polônia)",
+"game": "Zagłębie Lubin x Wisła Kraków",
+"ts": 1796412600,
 "sources": [
-"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 35,
 "best": [
-"Vitória San Jose",
-1.96,
-0.5068,
--0.0066
+"Mais de 2,5 gols",
+1.92,
+0.5244,
+0.0068
 ],
 "matched": [
-"football-data: San Jose Earthquakes x Houston Dynamo",
-"oddspapi: San Jose Earthquakes x Houston Dynamo"
+"oddspapi: Zaglebie Lubin x Wisla Krakow"
 ]
 },
-"1000022861": {
-"league": "Liga MX (México)",
-"game": "Toluca x Cruz Azul",
-"ts": 1796263200,
+"5804058": {
+"league": "Ekstraklasa (Polônia)",
+"game": "Cracovia x Widzew Łódź",
+"ts": 1796478300,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 150,
+"markets_with_odds": 35,
 "best": [
-"Total menos de 10,5 escanteios",
+"Vitória Cracovia",
 2.2,
-0.4877,
-0.0728
+0.4932,
+0.0851
 ],
 "matched": [
-"football-data: Toluca x Cruz Azul",
-"oddspapi: Deportivo Toluca FC x CF Cruz Azul"
+"oddspapi: KS Cracovia Krakow x Widzew Lodz"
+]
+},
+"5804060": {
+"league": "Ekstraklasa (Polônia)",
+"game": "Motor Lublin x Lech Poznań",
+"ts": 1796488200,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Vitória Lech Poznań",
+2.25,
+0.4515,
+0.0159
+],
+"matched": [
+"oddspapi: LKP Motor Lublin x KKS Lech Poznan"
+]
+},
+"5804314": {
+"league": "Super League (Suíça)",
+"game": "FC Vaduz x Young Boys",
+"ts": 1796490000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 144,
+"best": [
+"FC Vaduz ou empate",
+2.3,
+0.4719,
+0.0854
+],
+"matched": [
+"oddspapi: FC Vaduz x Young Boys Bern"
+]
+},
+"5804313": {
+"league": "Super League (Suíça)",
+"game": "Thun x Luzern",
+"ts": 1796490000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Mais de 3,5 gols",
+1.77,
+0.5338,
+-0.0551
+],
+"matched": [
+"oddspapi: FC Thun x FC Luzern"
+]
+},
+"5749771": {
+"league": "Serie A (Itália)",
+"game": "Bologna x Roma",
+"ts": 1796413500,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 146,
+"best": [
+"Roma menos de 4,5 escanteios",
+1.97,
+0.5364,
+0.0567
+],
+"matched": [
+"oddspapi: Bologna FC x AS Roma"
+]
+},
+"5749777": {
+"league": "Serie A (Itália)",
+"game": "Monza x Como",
+"ts": 1796479200,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Menos de 3,5 gols",
+1.62,
+0.6143,
+-0.0048
+],
+"matched": [
+"oddspapi: AC Monza x Como 1907"
+]
+},
+"5749773": {
+"league": "Serie A (Itália)",
+"game": "Frosinone x Inter",
+"ts": 1796490000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Mais de 4,5 gols",
+2.45,
+0.4024,
+-0.0142
+],
+"matched": [
+"oddspapi: Frosinone Calcio x Inter Milano"
+]
+},
+"5887698": {
+"league": "Liga Portugal",
+"game": "Sporting CP x Marítimo",
+"ts": 1796415300,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 144,
+"best": [
+"Sporting CP gols menos de 2,5",
+1.97,
+0.5455,
+0.0747
+],
+"matched": [
+"oddspapi: Sporting CP x Maritimo Madeira"
+]
+},
+"5887695": {
+"league": "Liga Portugal",
+"game": "Nacional x Benfica",
+"ts": 1796484600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Menos de 3,5 gols",
+1.8,
+0.5745,
+0.0341
+],
+"matched": [
+"oddspapi: Nacional da Madeira x SL Benfica"
+]
+},
+"5887697": {
+"league": "Liga Portugal",
+"game": "Santa Clara x FC Porto",
+"ts": 1796493600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 140,
+"best": [
+"FC Porto gols menos de 1,5",
+2.2,
+0.4824,
+0.0614
+],
+"matched": [
+"oddspapi: Santa Clara Azores x FC Porto"
 ]
 },
 "1000022860": {
@@ -289,371 +724,608 @@
 ],
 "markets_with_odds": 33,
 "best": [
-"Chivas (empate anula)",
-2.1,
-0.5038,
-0.0579
+"Mais de 2,5 gols",
+2.04,
+0.4692,
+-0.0429
 ],
 "matched": [
 "football-data: Monterrey x Guadalajara Chivas",
 "oddspapi: CF Monterrey x CD Guadalajara"
 ]
 },
-"5103741": {
-"league": "Brasileirão Série A",
-"game": "Athletico Paranaense x São Paulo",
-"ts": 1796257800,
+"5803016": {
+"league": "Ligue 1",
+"game": "Toulouse x PSG",
+"ts": 1796413500,
 "sources": [
-"football-data",
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Menos de 3,5 gols",
+1.68,
+0.5738,
+-0.0361
+],
+"matched": [
+"oddspapi: Toulouse FC x Paris Saint-Germain"
+]
+},
+"5803010": {
+"league": "Ligue 1",
+"game": "Lille x Auxerre",
+"ts": 1796487300,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 140,
+"best": [
+"Lille menos de 5,5 escanteios",
+2.25,
+0.4612,
+0.0377
+],
+"matched": [
+"oddspapi: Lille OSC x AJ Auxerre"
+]
+},
+"5881244": {
+"league": "Bundesliga",
+"game": "Bayern München x Paderborn",
+"ts": 1796412600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Ambas marcam: não",
+2.2,
+0.4648,
+0.0225
+],
+"matched": [
+"oddspapi: Bayern Munich x SC Paderborn 07"
+]
+},
+"5881242": {
+"league": "Bundesliga",
+"game": "Augsburg x Köln",
+"ts": 1796481000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Mais de 3,5 gols",
+2.05,
+0.542,
+0.111
+],
+"matched": [
+"oddspapi: FC Augsburg x 1. FC Cologne"
+]
+},
+"5881243": {
+"league": "Bundesliga",
+"game": "Leverkusen x M'gladbach",
+"ts": 1796481000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 39,
+"best": [
+"Mais de 3,5 gols",
+1.76,
+0.5513,
+-0.0298
+],
+"matched": [
+"oddspapi: Bayer Leverkusen x Borussia Monchengladbach"
+]
+},
+"5881247": {
+"league": "Bundesliga",
+"game": "Freiburg x Hoffenheim",
+"ts": 1796481000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 148,
+"best": [
+"Freiburg gols menos de 1,5",
+2.2,
+0.4424,
+-0.0268
+],
+"matched": [
+"oddspapi: SC Freiburg x TSG Hoffenheim"
+]
+},
+"5881248": {
+"league": "Bundesliga",
+"game": "RB Leipzig x Mainz",
+"ts": 1796481000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 146,
+"best": [
+"RB Leipzig mais de 2,5",
+1.97,
+0.5224,
+0.0292
+],
+"matched": [
+"oddspapi: RB Leipzig x FSV Mainz"
+]
+},
+"5881250": {
+"league": "Bundesliga",
+"game": "Union Berlin x Hamburger SV",
+"ts": 1796481000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 138,
+"best": [
+"Hamburger SV menos de 3,5 escanteios",
+2.5,
+0.4242,
+0.0604
+],
+"matched": [
+"oddspapi: Union Berlin x Hamburger SV"
+]
+},
+"5881245": {
+"league": "Bundesliga",
+"game": "Frankfurt x Werder Bremen",
+"ts": 1796491800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Vitória Frankfurt",
+2.0,
+0.515,
+0.03
+],
+"matched": [
+"oddspapi: Eintracht Frankfurt x Werder Bremen"
+]
+},
+"5793994": {
+"league": "Premiership (Escócia)",
+"game": "Aberdeen x Dundee United",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Dundee United (empate anula)",
+2.1,
+0.4794,
+0.0067
+],
+"matched": [
+"oddspapi: Aberdeen FC x Dundee United"
+]
+},
+"5793995": {
+"league": "Premiership (Escócia)",
+"game": "Celtic x St. Johnstone",
+"ts": 1796482800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Ambas marcam: não",
+1.97,
+0.4889,
+-0.0368
+],
+"matched": [
+"oddspapi: Celtic Glasgow x St. Johnstone FC"
+]
+},
+"5793996": {
+"league": "Premiership (Escócia)",
+"game": "Dundee FC x Falkirk",
+"ts": 1796482800,
+"sources": [
 "oddspapi"
 ],
 "markets_with_odds": 35,
 "best": [
-"Ambas marcam: sim",
-2.1,
-0.5032,
-0.0567
+"Dundee FC (empate anula)",
+2.25,
+0.438,
+-0.0145
 ],
 "matched": [
-"football-data: Athletico-PR x Sao Paulo",
-"oddspapi: CA Paranaense PR x Sao Paulo FC SP"
+"oddspapi: Dundee FC x Falkirk FC"
 ]
 },
-"5103742": {
-"league": "Brasileirão Série A",
-"game": "Bahia x Atlético-MG",
-"ts": 1796257800,
+"5793998": {
+"league": "Premiership (Escócia)",
+"game": "Motherwell x Kilmarnock",
+"ts": 1796482800,
 "sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 150,
-"best": [
-"Total menos de 10,5 escanteios",
-2.37,
-0.4361,
-0.0335
-],
-"matched": [
-"football-data: Bahia x Atletico-MG",
-"oddspapi: EC Bahia BA x Atletico Mineiro MG"
-]
-},
-"5103739": {
-"league": "Brasileirão Série A",
-"game": "Cruzeiro x Internacional",
-"ts": 1796257800,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória Internacional",
-2.4,
-0.3216,
--0.2282
-],
-"matched": [
-"football-data: Cruzeiro x Internacional",
-"oddspapi: Cruzeiro EC MG x SC Internacional RS"
-]
-},
-"5103734": {
-"league": "Brasileirão Série A",
-"game": "Flamengo x Chapecoense",
-"ts": 1796257800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 146,
-"best": [
-"Flamengo gols menos de 3,5",
-1.77,
-0.5699,
-0.0087
-],
-"matched": [
-"football-data: Flamengo RJ x Chapecoense-SC",
-"oddspapi: CR Flamengo RJ x Chapecoense SC"
-]
-},
-"5103740": {
-"league": "Brasileirão Série A",
-"game": "Grêmio x Mirassol",
-"ts": 1796257800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 148,
-"best": [
-"Grêmio menos de 6,5 escanteios",
-1.77,
-0.6024,
-0.0662
-],
-"matched": [
-"football-data: Gremio x Mirassol",
-"oddspapi: Gremio FB Porto Alegrense RS x Mirassol FC SP"
-]
-},
-"5103737": {
-"league": "Brasileirão Série A",
-"game": "Palmeiras x Coritiba",
-"ts": 1796257800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 148,
-"best": [
-"Palmeiras (empate anula)",
-2.1,
-0.6779,
-0.4236
-],
-"matched": [
-"football-data: Palmeiras x Coritiba",
-"oddspapi: SE Palmeiras SP x Coritiba FC PR"
-]
-},
-"5103738": {
-"league": "Brasileirão Série A",
-"game": "RB Bragantino x Fluminense",
-"ts": 1796257800,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": [
-"Vitória RB Bragantino",
-1.76,
-0.4598,
--0.1908
-],
-"matched": [
-"football-data: Bragantino x Fluminense",
-"oddspapi: Red Bull Bragantino SP x Fluminense FC RJ"
-]
-},
-"5103743": {
-"league": "Brasileirão Série A",
-"game": "Remo x Corinthians",
-"ts": 1796257800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 146,
-"best": [
-"Remo mais de 4,5 escanteios",
-1.87,
-0.5622,
-0.0513
-],
-"matched": [
-"football-data: Remo x Corinthians",
-"oddspapi: Clube do Remo PA x SC Corinthians SP"
-]
-},
-"5103736": {
-"league": "Brasileirão Série A",
-"game": "Santos x Botafogo",
-"ts": 1796257800,
-"sources": [
-"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 60,
 "best": [
+"Kilmarnock ou empate",
+2.15,
+0.4897,
+0.0529
+],
+"matched": [
+"oddspapi: Motherwell FC x Kilmarnock FC"
+]
+},
+"5793999": {
+"league": "Premiership (Escócia)",
+"game": "St. Mirren x Hearts",
+"ts": 1796491800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Vitória Hearts",
+1.62,
+0.6083,
+-0.0145
+],
+"matched": [
+"oddspapi: St Mirren FC x Heart of Midlothian FC"
+]
+},
+"5781826": {
+"league": "Eredivisie",
+"game": "Telstar x FC Groningen",
+"ts": 1796410800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 145,
+"best": [
+"Mais de 3,5 gols",
+2.1,
+0.4946,
+0.0387
+],
+"matched": [
+"oddspapi: SC Telstar x FC Groningen"
+]
+},
+"5781823": {
+"league": "Eredivisie",
+"game": "Willem II x Feyenoord",
+"ts": 1796484600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Menos de 3,5 gols",
+1.87,
+0.5301,
+-0.0086
+],
+"matched": [
+"oddspapi: Willem II Tilburg x Feyenoord Rotterdam"
+]
+},
+"5781830": {
+"league": "Eredivisie",
+"game": "Sparta Rotterdam x NEC Nijmegen",
+"ts": 1796492700,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 78,
+"best": [
+"Mais de 3,5 gols",
+1.97,
+0.4815,
+-0.0515
+],
+"matched": [
+"oddspapi: Sparta Rotterdam x NEC Nijmegen"
+]
+},
+"5739563": {
+"league": "Superliga (Dinamarca)",
+"game": "AGF x Randers FC",
+"ts": 1796486400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 76,
+"best": [
 "Menos de 2,5 gols",
 2.35,
-0.4548,
-0.0689
+0.4206,
+-0.0117
 ],
 "matched": [
-"football-data: Santos x Botafogo RJ",
-"oddspapi: Santos FC SP x Botafogo FR RJ"
+"oddspapi: AGF Aarhus x Randers FC"
 ]
 },
-"5103735": {
-"league": "Brasileirão Série A",
-"game": "Vasco da Gama x Vitória",
-"ts": 1796257800,
+"5881744": {
+"league": "2. Bundesliga",
+"game": "Arminia Bielefeld x Dynamo Dresden",
+"ts": 1796405400,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 146,
+"markets_with_odds": 143,
 "best": [
-"1º tempo menos de 4,5 escanteios",
-2.25,
-0.4419,
--0.0058
+"Vitória Arminia Bielefeld",
+1.8,
+0.5445,
+-0.0199
 ],
 "matched": [
-"football-data: Vasco x Vitoria",
-"oddspapi: CR Vasco da Gama RJ x EC Vitoria BA"
+"oddspapi: Arminia Bielefeld x Dynamo Dresden"
 ]
 },
-"5793988": {
-"league": "Premiership (Escócia)",
-"game": "Dundee FC x Celtic",
-"ts": 1796240700,
+"5881745": {
+"league": "2. Bundesliga",
+"game": "Energie Cottbus x VfL Osnabrück",
+"ts": 1796405400,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 151,
+"markets_with_odds": 144,
 "best": [
-"Dundee FC gols menos de 0,5",
-2.25,
-0.4898,
-0.102
+"VfL Osnabrück menos de 4,5 escanteios",
+2.1,
+0.4944,
+0.0383
 ],
 "matched": [
-"football-data: Dundee x Celtic",
-"oddspapi: Dundee FC x Celtic Glasgow"
+"oddspapi: Energie Cottbus x VfL 1899 Osnabruck"
 ]
 },
-"5793989": {
-"league": "Premiership (Escócia)",
-"game": "Falkirk x Motherwell",
-"ts": 1796240700,
+"5881748": {
+"league": "2. Bundesliga",
+"game": "Kaiserslautern x Greuther Fürth",
+"ts": 1796472000,
 "sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-1.67,
-0.5803,
--0.031
-],
-"matched": [
-"football-data: Falkirk x Motherwell",
-"oddspapi: Falkirk FC x Motherwell FC"
-]
-},
-"5793990": {
-"league": "Premiership (Escócia)",
-"game": "Hearts x Aberdeen",
-"ts": 1796240700,
-"sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 37,
+"markets_with_odds": 31,
 "best": [
-"Ambas marcam: não",
-2.25,
-0.4247,
--0.0444
+"Menos de 2,5 gols",
+2.1,
+0.4468,
+-0.0618
 ],
 "matched": [
-"football-data: Hearts x Aberdeen",
-"oddspapi: Heart of Midlothian FC x Aberdeen FC"
+"oddspapi: 1 FC Kaiserslautern x Greuther Furth"
 ]
 },
-"5793991": {
-"league": "Premiership (Escócia)",
-"game": "Kilmarnock x Hibernian",
-"ts": 1796240700,
+"5881749": {
+"league": "2. Bundesliga",
+"game": "Karlsruher SC x Holstein Kiel",
+"ts": 1796472000,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 35,
+"markets_with_odds": 145,
 "best": [
-"Kilmarnock (empate anula)",
-2.25,
-0.4462,
-0.0038
+"Vitória Holstein Kiel",
+2.45,
+0.4096,
+0.0034
 ],
 "matched": [
-"football-data: Kilmarnock x Hibernian",
-"oddspapi: Kilmarnock FC x Hibernian FC"
+"oddspapi: Karlsruher SC x Holstein Kiel"
 ]
 },
-"5793992": {
-"league": "Premiership (Escócia)",
-"game": "Rangers x Dundee United",
-"ts": 1796240700,
+"5881750": {
+"league": "2. Bundesliga",
+"game": "1. FC Nürnberg x Bochum",
+"ts": 1796472000,
 "sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 37,
-"best": [
-"Ambas marcam: não",
-2.2,
-0.4367,
--0.0394
-],
-"matched": [
-"football-data: Rangers x Dundee United",
-"oddspapi: Glasgow Rangers x Dundee United"
-]
-},
-"5793993": {
-"league": "Premiership (Escócia)",
-"game": "St. Johnstone x St. Mirren",
-"ts": 1796240700,
-"sources": [
-"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 35,
 "best": [
 "Mais de 2,5 gols",
-1.67,
-0.6331,
-0.0573
+1.63,
+0.6112,
+-0.0038
 ],
 "matched": [
-"football-data: St Johnstone x St Mirren",
-"oddspapi: St. Johnstone FC x St Mirren FC"
+"oddspapi: 1 FC Nuremberg x VfL Bochum"
 ]
 },
-"5868239": {
-"league": "La Liga",
-"game": "Real Sociedad x Real Madrid",
-"ts": 1796234400,
+"5846035": {
+"league": "Bundesliga (Áustria)",
+"game": "Altach x Salzburg",
+"ts": 1796409000,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 150,
+"markets_with_odds": 35,
 "best": [
-"Real Sociedad mais de 4,5 escanteios",
-2.25,
-0.4632,
-0.0422
+"Vitória Salzburg",
+1.75,
+0.5779,
+0.0114
 ],
 "matched": [
-"football-data: Sociedad x Real Madrid",
-"oddspapi: Real Sociedad San Sebastian x Real Madrid"
+"oddspapi: SCR Altach x FC Salzburg"
 ]
 },
-"5868237": {
-"league": "La Liga",
-"game": "Barcelona x Atlético Madrid",
-"ts": 1796243400,
+"5846036": {
+"league": "Bundesliga (Áustria)",
+"game": "Hartberg x Grazer AK",
+"ts": 1796486400,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 155,
+"markets_with_odds": 35,
 "best": [
-"Barcelona gols menos de 2,5",
-1.87,
-0.5268,
--0.0148
+"Vitória Hartberg",
+1.85,
+0.5375,
+-0.0057
 ],
 "matched": [
-"football-data: Barcelona x Ath Madrid",
-"oddspapi: FC Barcelona x Atletico Madrid"
+"oddspapi: TSV Hartberg x Grazer AK 1902"
+]
+},
+"5904827": {
+"league": "Süper Lig (Turquia)",
+"game": "Galatasaray x Rizespor",
+"ts": 1796403600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Menos de 3,5 gols",
+1.8,
+0.5775,
+0.0395
+],
+"matched": [
+"oddspapi: Galatasaray Istanbul x Caykur Rizespor"
+]
+},
+"5904826": {
+"league": "Süper Lig (Turquia)",
+"game": "Konyaspor x Gaziantep FK",
+"ts": 1796466600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Menos de 2,5 gols",
+1.97,
+0.4832,
+-0.0481
+],
+"matched": [
+"oddspapi: Konyaspor x Gaziantep FK"
+]
+},
+"5904824": {
+"league": "Süper Lig (Turquia)",
+"game": "Amed Sportif x Alanyaspor",
+"ts": 1796475600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 35,
+"best": [
+"Mais de 2,5 gols",
+1.77,
+0.5569,
+-0.0143
+],
+"matched": [
+"oddspapi: Amed Sportif Faaliyetler x Alanyaspor"
+]
+},
+"5904823": {
+"league": "Süper Lig (Turquia)",
+"game": "Başakşehir x Fenerbahçe",
+"ts": 1796486400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Vitória Fenerbahçe",
+1.82,
+0.5391,
+-0.0189
+],
+"matched": [
+"oddspapi: Istanbul Basaksehir x Fenerbahce Istanbul"
+]
+},
+"5868151": {
+"league": "La Liga",
+"game": "Deportivo Alavés x Espanyol",
+"ts": 1796414400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 33,
+"best": [
+"Vitória Deportivo Alavés",
+1.92,
+0.5746,
+0.1032
+],
+"matched": [
+"oddspapi: Deportivo Alaves x Espanyol Barcelona"
+]
+},
+"5868157": {
+"league": "La Liga",
+"game": "Racing Santander x Deportivo A Coruña",
+"ts": 1796475600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"Deportivo A Coruña (empate anula)",
+2.1,
+0.4834,
+0.0151
+],
+"matched": [
+"oddspapi: Racing Santander x RC Deportivo de A Coruna"
+]
+},
+"5868158": {
+"league": "La Liga",
+"game": "Rayo Vallecano x Levante",
+"ts": 1796483700,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 147,
+"best": [
+"Vitória Rayo Vallecano",
+1.72,
+0.5983,
+0.029
+],
+"matched": [
+"oddspapi: Rayo Vallecano x Levante UD"
+]
+},
+"5868160": {
+"league": "La Liga",
+"game": "Villarreal x Real Sociedad",
+"ts": 1796491800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 37,
+"best": [
+"Vitória Villarreal",
+1.69,
+0.6008,
+0.0154
+],
+"matched": [
+"oddspapi: Villarreal CF x Real Sociedad San Sebastian"
 ]
 }
 }
