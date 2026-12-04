@@ -2,7 +2,11 @@ name: Coletar dados
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # a cada 3 horas
+    # O GitHub atrasa ou pula horários agendados; vários horários de reserva garantem pelo menos uma
+    # coleta a cada poucas horas. Execuções sobrepostas ficam na fila (concurrency) e as excedentes são descartadas.
+    # As odds da OddsPapi continuam sendo buscadas uma vez por dia (a partir das 6h de Brasília).
+    - cron: "17 * * * *"
+    - cron: "47 * * * *"
   workflow_dispatch:
   push:
     paths:
