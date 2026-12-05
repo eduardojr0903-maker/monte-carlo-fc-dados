@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T00:06:28+00:00",
+"updated": "2026-12-05T05:15:10+00:00",
 "fixtures": {
 "1000024895": {
 "league": "Liga Profesional (Argentina)",
@@ -552,106 +552,6 @@
 ],
 "matched": [
 "oddspapi: PAOK Thessaloniki x Volos NPS"
-]
-},
-"5803687": {
-"league": "J1 League (Japão)",
-"game": "JEF United Chiba x Kashima Antlers",
-"ts": 1796443200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"JEF United Chiba mais de 3,5 escanteios",
-1.83,
-0.5489,
-0.0045
-],
-"matched": [
-"football-data: Chiba x Kashima Antlers",
-"oddspapi: JEF United Chiba x Kashima Antlers"
-]
-},
-"5803693": {
-"league": "J1 League (Japão)",
-"game": "Tokyo Verdy x Kyoto Sanga FC",
-"ts": 1796446800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 110,
-"best": [
-"Kyoto Sanga FC (empate anula)",
-1.8,
-0.5721,
-0.0298
-],
-"matched": [
-"football-data: Verdy x Kyoto",
-"oddspapi: Tokyo Verdy x Kyoto Sanga FC"
-]
-},
-"5803692": {
-"league": "J1 League (Japão)",
-"game": "Urawa Red Diamonds x Nagoya Grampus",
-"ts": 1796446800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"Menos de 2,5 gols",
-2.15,
-0.453,
--0.026
-],
-"matched": [
-"football-data: Urawa Reds x Nagoya Grampus",
-"oddspapi: Urawa Red Diamonds x Nagoya Grampus"
-]
-},
-"5803686": {
-"league": "J1 League (Japão)",
-"game": "Cerezo Osaka x Mito Hollyhock",
-"ts": 1796450400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"Menos de 2,5 gols",
-2.07,
-0.498,
-0.0309
-],
-"matched": [
-"football-data: Cerezo Osaka x Mito",
-"oddspapi: Cerezo Osaka x Mito Hollyhock"
-]
-},
-"5803694": {
-"league": "J1 League (Japão)",
-"game": "V-Varen Nagasaki x Shimizu S-Pulse",
-"ts": 1796450400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 110,
-"best": [
-"V-Varen Nagasaki (empate anula)",
-1.83,
-0.5527,
-0.0115
-],
-"matched": [
-"football-data: V-Varen Nagasaki x Shimizu S-Pulse",
-"oddspapi: V-Varen Nagasaki x Shimizu S-Pulse"
 ]
 },
 "5803691": {
@@ -1480,6 +1380,15 @@
 "football-data: Cruz Azul x Toluca",
 "oddspapi: CF Cruz Azul x Deportivo Toluca FC"
 ]
+},
+"1000022862": {
+"league": "Liga MX (México)",
+"game": "Chivas x Monterrey",
+"ts": 1796609220,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "5803010": {
 "league": "Ligue 1",
