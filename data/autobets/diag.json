@@ -1,32 +1,6 @@
 {
-"updated": "2026-12-05T22:55:47+00:00",
+"updated": "2026-12-05T23:50:00+00:00",
 "fixtures": {
-"1000024895": {
-"league": "Liga Profesional (Argentina)",
-"game": "River Plate x Independiente",
-"ts": 1796515200,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": null,
-"matched": [
-"football-data: River Plate x Independiente"
-]
-},
-"1000024917": {
-"league": "Liga Profesional (Argentina)",
-"game": "Rosario Central x Boca Juniors",
-"ts": 1796515200,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 3,
-"best": null,
-"matched": [
-"football-data: Rosario Central x Boca Juniors"
-]
-},
 "5795549": {
 "league": "Premier League",
 "game": "Everton x Fulham",
