@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T04:26:23+00:00",
+"updated": "2026-12-06T05:19:58+00:00",
 "fixtures": {
 "5795549": {
 "league": "Premier League",
@@ -197,26 +197,6 @@
 "matched": [
 "football-data: Panetolikos x Atromitos",
 "oddspapi: Panaitolikos Agrinio x Atromitos Athinon"
-]
-},
-"5803688": {
-"league": "J1 League (Japão)",
-"game": "Gamba Osaka x Yokohama F.Marinos",
-"ts": 1796536800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 112,
-"best": [
-"Yokohama F.Marinos menos de 4,5 escanteios",
-1.83,
-0.5641,
-0.0323
-],
-"matched": [
-"football-data: Gamba Osaka x Yokohama F. Marinos",
-"oddspapi: Gamba Osaka x Yokohama F Marinos"
 ]
 },
 "5803689": {
