@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T13:34:09+00:00",
+"updated": "2026-12-06T14:27:34+00:00",
 "fixtures": {
 "5795554": {
 "league": "Premier League",
@@ -9,7 +9,7 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 149,
+"markets_with_odds": 151,
 "best": [
 "Menos de 2,5 gols",
 1.91,
@@ -127,12 +127,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 120,
+"markets_with_odds": 118,
 "best": [
-"Vitória Lillestrøm",
-2.5,
-0.4219,
-0.0547
+"Lillestrøm (empate anula)",
+2.0,
+0.535,
+0.0701
 ],
 "matched": [
 "football-data: Kristiansund x Lillestrom",
@@ -428,9 +428,9 @@
 "markets_with_odds": 110,
 "best": [
 "Ambas marcam: sim",
-1.9,
-0.5133,
--0.0248
+1.95,
+0.5053,
+-0.0147
 ],
 "matched": [
 "football-data: Alverca x Moreirense",
@@ -534,10 +534,10 @@
 ],
 "markets_with_odds": 114,
 "best": [
-"Mais de 3,5 gols",
+"Brest mais de 1,5",
 2.37,
-0.464,
-0.0996
+0.4605,
+0.0914
 ],
 "matched": [
 "football-data: Rennes x Brest",
@@ -575,9 +575,9 @@
 "markets_with_odds": 156,
 "best": [
 "Elversberg gols menos de 1,5",
-1.72,
-0.5756,
--0.01
+1.8,
+0.5659,
+0.0187
 ],
 "matched": [
 "football-data: Elversberg x Stuttgart",
@@ -614,32 +614,14 @@
 ],
 "markets_with_odds": 28,
 "best": [
-"Excelsior (empate anula)",
-2.1,
-0.4644,
--0.0249
+"Mais de 2,5 gols",
+1.67,
+0.5743,
+-0.0409
 ],
 "matched": [
 "football-data: Den Haag x Excelsior",
 "oddspapi: ADO Den Haag x Excelsior Rotterdam"
-]
-},
-"5739561": {
-"league": "Superliga (Dinamarca)",
-"game": "Brøndby IF x OB",
-"ts": 1796569200,
-"sources": [
-"oddspapi"
-],
-"markets_with_odds": 116,
-"best": [
-"1º tempo mais de 5,5 escanteios",
-2.37,
-0.4146,
--0.0175
-],
-"matched": [
-"oddspapi: Broendby IF x Odense Boldklub"
 ]
 },
 "5739565": {
@@ -734,24 +716,6 @@
 "matched": [
 "football-data: Kasimpasa x Goztep",
 "oddspapi: Kasimpasa Istanbul x Goztepe Izmir"
-]
-},
-"5868152": {
-"league": "La Liga",
-"game": "Athletic Club x Real Madrid",
-"ts": 1796570100,
-"sources": [
-"oddspapi"
-],
-"markets_with_odds": 116,
-"best": [
-"Athletic Club mais de 4,5 escanteios",
-2.2,
-0.4866,
-0.0705
-],
-"matched": [
-"oddspapi: Athletic Bilbao x Real Madrid"
 ]
 },
 "5868155": {
