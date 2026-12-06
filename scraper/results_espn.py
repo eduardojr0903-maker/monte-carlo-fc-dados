@@ -40,7 +40,7 @@ CODES = {
 }
 STOP = {"fc", "cf", "sc", "ac", "afc", "cd", "ec", "se", "ca", "club", "de", "da", "do", "and", "the", "fk", "sk", "if",
         "bk", "aik", "ss", "us", "as", "rc", "1"}
-ALIAS = {"mg": "mineiro", "pr": "paranaense", "go": "goianiense", "nottm": "nottingham", "utd": "united", "man": "manchester"}
+ALIAS = {"mg": "mineiro", "pr": "paranaense", "go": "goianiense", "nottm": "nottingham", "utd": "united", "man": "manchester", "wolves": "wolverhampton", "spurs": "tottenham"}
 
 
 def norm(s):
@@ -137,7 +137,7 @@ def main():
         c = t = None
         if "home" in teams and "away" in teams:
             ch, ca = stat(teams["home"], "wonCorners"), stat(teams["away"], "wonCorners")
-            if ch is not None and ca is not None:
+            if ch is not None and ca is not None and ch + ca > 0:  # 0-0 corners on ESPN usually means "no data"
                 c = [ch, ca, -1, -1]
             sh = [stat(teams[s], "totalShots") for s in ("home", "away")]
             so = [stat(teams[s], "shotsOnTarget") for s in ("home", "away")]
