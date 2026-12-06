@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T23:50:00+00:00",
+"updated": "2026-12-06T04:26:23+00:00",
 "fixtures": {
 "5795549": {
 "league": "Premier League",
@@ -197,26 +197,6 @@
 "matched": [
 "football-data: Panetolikos x Atromitos",
 "oddspapi: Panaitolikos Agrinio x Atromitos Athinon"
-]
-},
-"5803691": {
-"league": "J1 League (Japão)",
-"game": "Sanfrecce Hiroshima x Vissel Kobe",
-"ts": 1796533200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"Vitória Sanfrecce Hiroshima",
-1.86,
-0.5389,
-0.0024
-],
-"matched": [
-"football-data: Sanfrecce Hiroshima x Vissel Kobe",
-"oddspapi: Sanfrecce Hiroshima x Vissel Kobe"
 ]
 },
 "5803688": {
@@ -449,10 +429,10 @@
 ],
 "markets_with_odds": 116,
 "best": [
-"Mais de 3,5 gols",
-2.5,
-0.4384,
-0.0959
+"Total menos de 9,5 escanteios",
+2.37,
+0.4421,
+0.0478
 ],
 "matched": [
 "football-data: Wisla Plock x Slask Wroclaw",
@@ -804,26 +784,6 @@
 "best": null,
 "matched": [
 "football-data: Vancouver Whitecaps x San Jose Earthquakes"
-]
-},
-"1000022863": {
-"league": "Liga MX (México)",
-"game": "Cruz Azul x Toluca",
-"ts": 1796526000,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"Toluca ou empate",
-2.3,
-0.5001,
-0.1503
-],
-"matched": [
-"football-data: Cruz Azul x Toluca",
-"oddspapi: CF Cruz Azul x Deportivo Toluca FC"
 ]
 },
 "1000022862": {
