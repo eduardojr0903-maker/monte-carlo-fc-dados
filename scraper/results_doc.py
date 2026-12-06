@@ -42,6 +42,12 @@ def main():
             shots = [[int(t[0][0]), int(t[0][1])], [int(t[1][0]), int(t[1][1])]] if t else None
             pl = [[str(p[0]), p[2], int(p[6]), int(p[7]), int(p[9])] for p in r.get("p") or []]
             m[mid] = [ts, r["h"], r["a"], r["hg"], r["ag"], corners.get(mid), shots, pl]
+    # backup results from ESPN (results_espn.py) for matches FotMob did not deliver
+    ep = os.path.join(ROOT, "data", "cache", "espn_results.json")
+    if os.path.exists(ep):
+        for mid, r in json.load(open(ep)).items():
+            if mid not in m and r.get("ts", 0) >= now - DAYS * 86400:
+                m[mid] = [r["ts"], r["h"], r["a"], r["hg"], r["ag"], r.get("c"), r.get("t"), []]
     close = {}
     bp = os.path.join(ROOT, "data", "autobets", "bets.json")
     if os.path.exists(bp):

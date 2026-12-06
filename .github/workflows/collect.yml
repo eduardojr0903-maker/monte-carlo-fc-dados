@@ -65,6 +65,9 @@ jobs:
       - name: Robô de apostas · filtrar VE ≥ 8% e registrar
         continue-on-error: true
         run: python scraper/autobets.py
+      - name: Resultados de reserva (ESPN) para as apostas
+        continue-on-error: true
+        run: python scraper/results_espn.py
       - name: Resultados para liquidar as apostas no app
         continue-on-error: true
         run: python scraper/results_doc.py

@@ -141,6 +141,8 @@ def get(url, as_json=True, tries=5, **kw):
             last = f"HTTP {r.status_code}"
             if r.status_code == 404:
                 return None
+            if r.status_code in (401, 403):  # access refused (FotMob since 2026-12-02): retrying only wastes time
+                break
         except Exception as e:  # noqa: BLE001
             last = str(e)[:120]
         time.sleep(4 + 8 * i + random.random() * 3)
