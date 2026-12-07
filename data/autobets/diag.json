@@ -1,23 +1,41 @@
 {
-"updated": "2026-12-07T03:28:26+00:00",
+"updated": "2026-12-07T14:18:21+00:00",
 "fixtures": {
 "5836983": {
 "league": "Championship",
 "game": "Blackburn x Norwich",
 "ts": 1796759100,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 116,
+"best": [
+"Blackburn (empate anula)",
+2.37,
+0.4765,
+0.1293
+],
+"matched": [
+"oddspapi: Blackburn Rovers x Norwich City"
+]
 },
 "5836984": {
 "league": "Championship",
 "game": "Millwall x Sheff Utd",
 "ts": 1796759100,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 114,
+"best": [
+"Vitória Millwall",
+2.5,
+0.3981,
+-0.0047
+],
+"matched": [
+"oddspapi: Millwall FC x Sheffield United"
+]
 },
 "5836985": {
 "league": "Championship",
@@ -32,46 +50,91 @@
 "league": "Championship",
 "game": "Swansea x Bolton",
 "ts": 1796759100,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 112,
+"best": [
+"Bolton ou empate",
+2.15,
+0.4902,
+0.0539
+],
+"matched": [
+"oddspapi: Swansea City x Bolton Wanderers"
+]
 },
 "5836987": {
 "league": "Championship",
 "game": "West Brom x Cardiff",
 "ts": 1796759100,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 118,
+"best": [
+"Vitória West Brom",
+1.65,
+0.6226,
+0.0273
+],
+"matched": [
+"oddspapi: West Bromwich Albion x Cardiff City"
+]
 },
 "5836989": {
 "league": "Championship",
 "game": "Wrexham x Charlton",
 "ts": 1796759100,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 112,
+"best": [
+"Charlton ou empate",
+2.05,
+0.4992,
+0.0233
+],
+"matched": [
+"oddspapi: Wrexham AFC x Charlton Athletic"
+]
 },
 "5836982": {
 "league": "Championship",
 "game": "Birmingham x Watford",
 "ts": 1796760000,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 112,
+"best": [
+"Watford mais de 3,5 escanteios",
+2.2,
+0.4975,
+0.0946
+],
+"matched": [
+"oddspapi: Birmingham City x Watford FC"
+]
 },
 "5836988": {
 "league": "Championship",
 "game": "West Ham x Middlesbrough",
 "ts": 1796760000,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 116,
+"best": [
+"Middlesbrough (empate anula)",
+2.0,
+0.5191,
+0.0383
+],
+"matched": [
+"oddspapi: West Ham United x Middlesbrough FC"
+]
 },
 "5943314": {
 "league": "Super League (Grécia)",
@@ -84,9 +147,9 @@
 "markets_with_odds": 108,
 "best": [
 "Panetolikos (empate anula)",
-2.5,
-0.4384,
-0.0959
+2.37,
+0.4453,
+0.0553
 ],
 "matched": [
 "football-data: Panetolikos x Atromitos",
@@ -103,10 +166,10 @@
 ],
 "markets_with_odds": 116,
 "best": [
-"Total menos de 9,5 escanteios",
-2.37,
-0.4421,
-0.0478
+"Mais de 2,5 gols",
+1.8,
+0.6257,
+0.1263
 ],
 "matched": [
 "football-data: Wisla Plock x Slask Wroclaw",
@@ -123,10 +186,10 @@
 ],
 "markets_with_odds": 112,
 "best": [
-"Mais de 2,5 gols",
-1.73,
-0.5846,
-0.0114
+"Venezia mais de 1,5",
+2.1,
+0.4939,
+0.0373
 ],
 "matched": [
 "football-data: Venezia x Sassuolo",
@@ -164,9 +227,9 @@
 "markets_with_odds": 110,
 "best": [
 "Ambas marcam: sim",
-1.95,
-0.5053,
--0.0147
+2.0,
+0.4999,
+-0.0001
 ],
 "matched": [
 "football-data: Alverca x Moreirense",
@@ -181,12 +244,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 114,
+"markets_with_odds": 112,
 "best": [
-"Mais de 3,5 gols",
-2.5,
-0.4266,
-0.0665
+"Mais de 2,5 gols",
+1.62,
+0.6364,
+0.031
 ],
 "matched": [
 "football-data: Hibernian x Rangers",
@@ -204,9 +267,9 @@
 "markets_with_odds": 153,
 "best": [
 "Viborg gols menos de 2,5",
-1.61,
-0.6231,
-0.0032
+1.66,
+0.6156,
+0.0218
 ],
 "matched": [
 "football-data: Viborg x Sonderjyske",
@@ -241,12 +304,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 147,
+"markets_with_odds": 143,
 "best": [
 "Ambas marcam: sim",
-2.0,
-0.495,
--0.01
+1.95,
+0.5003,
+-0.0243
 ],
 "matched": [
 "football-data: Sevilla x Malaga",
