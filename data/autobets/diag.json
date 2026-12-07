@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T14:18:21+00:00",
+"updated": "2026-12-07T15:14:56+00:00",
 "fixtures": {
 "5836983": {
 "league": "Championship",
@@ -10,10 +10,10 @@
 ],
 "markets_with_odds": 116,
 "best": [
-"Blackburn (empate anula)",
-2.37,
-0.4765,
-0.1293
+"Blackburn ou empate",
+1.7,
+0.6095,
+0.0361
 ],
 "matched": [
 "oddspapi: Blackburn Rovers x Norwich City"
@@ -109,10 +109,10 @@
 ],
 "markets_with_odds": 112,
 "best": [
-"Watford mais de 3,5 escanteios",
-2.2,
-0.4975,
-0.0946
+"Birmingham −1,5",
+2.25,
+0.4489,
+0.0101
 ],
 "matched": [
 "oddspapi: Birmingham City x Watford FC"
