@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T23:16:43+00:00",
+"updated": "2026-12-07T02:55:48+00:00",
 "fixtures": {
 "5836983": {
 "league": "Championship",
@@ -171,24 +171,6 @@
 "matched": [
 "football-data: Alverca x Moreirense",
 "oddspapi: FC Alverca SAD x Moreirense FC"
-]
-},
-"1000022862": {
-"league": "Liga MX (México)",
-"game": "Chivas x Monterrey",
-"ts": 1796609220,
-"sources": [
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"Total menos de 9,5 escanteios",
-2.2,
-0.473,
-0.0407
-],
-"matched": [
-"oddspapi: CD Guadalajara x CF Monterrey"
 ]
 },
 "5793997": {
