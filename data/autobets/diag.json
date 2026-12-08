@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T16:00:54+00:00",
+"updated": "2026-12-08T16:41:01+00:00",
 "fixtures": {
 "5836983": {
 "league": "Championship",
@@ -69,10 +69,10 @@
 ],
 "markets_with_odds": 112,
 "best": [
-"Bolton ou empate",
-2.3,
-0.4782,
-0.0998
+"Bolton mais de 3,5 escanteios",
+1.66,
+0.6139,
+0.0191
 ],
 "matched": [
 "football-data: Swansea x Bolton",
@@ -149,10 +149,10 @@
 ],
 "markets_with_odds": 114,
 "best": [
-"Middlesbrough (empate anula)",
-2.2,
-0.5032,
-0.1071
+"Middlesbrough ou empate",
+1.66,
+0.6267,
+0.0403
 ],
 "matched": [
 "football-data: West Ham x Middlesbrough",
