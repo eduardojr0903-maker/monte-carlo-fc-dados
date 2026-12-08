@@ -1,21 +1,23 @@
 {
-"updated": "2026-12-08T04:24:13+00:00",
+"updated": "2026-12-08T16:00:54+00:00",
 "fixtures": {
 "5836983": {
 "league": "Championship",
 "game": "Blackburn x Norwich",
 "ts": 1796759100,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 116,
 "best": [
 "Blackburn ou empate",
-1.7,
-0.6095,
-0.0361
+1.72,
+0.6059,
+0.0422
 ],
 "matched": [
+"football-data: Blackburn x Norwich",
 "oddspapi: Blackburn Rovers x Norwich City"
 ]
 },
@@ -24,6 +26,7 @@
 "game": "Millwall x Sheff Utd",
 "ts": 1796759100,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 114,
@@ -34,6 +37,7 @@
 -0.0047
 ],
 "matched": [
+"football-data: Millwall x Sheffield United",
 "oddspapi: Millwall FC x Sheffield United"
 ]
 },
@@ -41,26 +45,37 @@
 "league": "Championship",
 "game": "QPR x Wolves",
 "ts": 1796759100,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Menos de 2,5 gols",
+2.0,
+0.5168,
+0.0337
+],
+"matched": [
+"football-data: QPR x Wolves"
+]
 },
 "5836986": {
 "league": "Championship",
 "game": "Swansea x Bolton",
 "ts": 1796759100,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 112,
 "best": [
 "Bolton ou empate",
-2.15,
-0.4902,
-0.0539
+2.3,
+0.4782,
+0.0998
 ],
 "matched": [
+"football-data: Swansea x Bolton",
 "oddspapi: Swansea City x Bolton Wanderers"
 ]
 },
@@ -69,16 +84,18 @@
 "game": "West Brom x Cardiff",
 "ts": 1796759100,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 118,
 "best": [
 "Vitória West Brom",
-1.65,
-0.6226,
-0.0273
+1.62,
+0.628,
+0.0174
 ],
 "matched": [
+"football-data: West Brom x Cardiff",
 "oddspapi: West Bromwich Albion x Cardiff City"
 ]
 },
@@ -87,16 +104,18 @@
 "game": "Wrexham x Charlton",
 "ts": 1796759100,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 112,
 "best": [
-"Charlton ou empate",
-2.05,
-0.4992,
-0.0233
+"Wrexham gols menos de 1,5",
+1.83,
+0.5483,
+0.0034
 ],
 "matched": [
+"football-data: Wrexham x Charlton",
 "oddspapi: Wrexham AFC x Charlton Athletic"
 ]
 },
@@ -105,16 +124,18 @@
 "game": "Birmingham x Watford",
 "ts": 1796760000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 112,
+"markets_with_odds": 114,
 "best": [
-"Birmingham −1,5",
-2.25,
-0.4489,
-0.0101
+"Birmingham menos de 6,5 escanteios",
+1.9,
+0.5314,
+0.0097
 ],
 "matched": [
+"football-data: Birmingham x Watford",
 "oddspapi: Birmingham City x Watford FC"
 ]
 },
@@ -123,16 +144,18 @@
 "game": "West Ham x Middlesbrough",
 "ts": 1796760000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 116,
+"markets_with_odds": 114,
 "best": [
 "Middlesbrough (empate anula)",
-2.0,
-0.5191,
-0.0383
+2.2,
+0.5032,
+0.1071
 ],
 "matched": [
+"football-data: West Ham x Middlesbrough",
 "oddspapi: West Ham United x Middlesbrough FC"
 ]
 }
