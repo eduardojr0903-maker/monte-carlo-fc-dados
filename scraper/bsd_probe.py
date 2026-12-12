@@ -22,3 +22,21 @@ if fin:
         get(f"events/{eid}/{sub}/", "event_" + sub)
 get("events/", "events_upcoming", date_from="2026-12-13", date_to="2026-12-14", limit=200)
 get("coverage/", "coverage")
+
+def skel(x, depth=0, maxd=4):
+    if depth > maxd: return "…"
+    if isinstance(x, dict): return {k: skel(v, depth + 1) for k, v in list(x.items())[:40]}
+    if isinstance(x, list): return [skel(x[0], depth + 1)] + ([f"+{len(x)-1}"] if len(x) > 1 else []) if x else []
+    s = repr(x); return s[:60]
+for f in sorted(os.listdir("probe_out")):
+    if f == "openapi.json":
+        o = json.load(open("probe_out/" + f))
+        print("== PATHS"); [print(" ", p, list(v)) for p, v in o.get("paths", {}).items() if "/events" in p or "/leagues" in p or "/seasons" in p or "/teams" in p]
+        for p in ("/api/v2/events/", "/api/v2/events/{id}/stats/"):
+            g = o.get("paths", {}).get(p, {}).get("get", {})
+            print("== PARAMS", p, [(q.get("name"), q.get("description", "")[:80]) for q in g.get("parameters", [])])
+        continue
+    d = json.load(open("probe_out/" + f))
+    print("==", f); print(json.dumps(skel(d), ensure_ascii=False)[:6000])
+lg = json.load(open("probe_out/leagues.json")); lg = lg.get("results", lg)
+print("== LEAGUES"); [print(" ", l.get("id"), l.get("name"), l.get("country"), l.get("current_season")) for l in lg]
