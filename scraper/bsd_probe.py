@@ -1,42 +1,36 @@
-"""One-off probe of the Bzzoiro Sports Data API: saves sample responses to probe_out/ (uploaded as a workflow artifact)."""
-import json, os, sys, requests
+"""Probe of the Bzzoiro Sports Data API (prints structures to the log)."""
+import json, os, requests
 B = "https://sports.bzzoiro.com/api/v2/"
 H = {"Authorization": "Token " + os.environ["BSD_KEY"]}
-os.makedirs("probe_out", exist_ok=True)
-def get(path, name, **params):
-    r = requests.get(B + path if not path.startswith("http") else path, headers=H, params=params, timeout=60)
-    print(name, r.status_code, len(r.content), r.headers.get("X-RateLimit-Remaining"), flush=True)
-    try: d = r.json()
-    except Exception: d = {"_text": r.text[:3000]}
-    json.dump(d, open(f"probe_out/{name}.json", "w"), ensure_ascii=False, indent=1)
-    return d
-r = requests.get("https://sports.bzzoiro.com/openapi.json", headers=H, timeout=60); open("probe_out/openapi.json", "wb").write(r.content); print("openapi", r.status_code, len(r.content))
-get("leagues/", "leagues", limit=200)
-ev = get("events/", "events_day", date_from="2026-12-06", date_to="2026-12-06", limit=200)
-res = ev.get("results") if isinstance(ev, dict) else ev
-fin = [e for e in (res or []) if str(e.get("status", "")).lower() in ("finished", "ft", "ended", "closed")] or (res or [])
-if fin:
-    eid = fin[0]["id"]
-    get(f"events/{eid}/", "event")
-    for sub in ("stats", "lineups", "incidents", "shotmap", "player-stats", "players"):
-        get(f"events/{eid}/{sub}/", "event_" + sub)
-get("events/", "events_upcoming", date_from="2026-12-13", date_to="2026-12-14", limit=200)
-get("coverage/", "coverage")
-
-def skel(x, depth=0, maxd=4):
-    if depth > maxd: return "…"
-    if isinstance(x, dict): return {k: skel(v, depth + 1) for k, v in list(x.items())[:40]}
-    if isinstance(x, list): return [skel(x[0], depth + 1)] + ([f"+{len(x)-1}"] if len(x) > 1 else []) if x else []
-    s = repr(x); return s[:60]
-for f in sorted(os.listdir("probe_out")):
-    if f == "openapi.json":
-        o = json.load(open("probe_out/" + f))
-        print("== PATHS"); [print(" ", p, list(v)) for p, v in o.get("paths", {}).items() if "/events" in p or "/leagues" in p or "/seasons" in p or "/teams" in p]
-        for p in ("/api/v2/events/", "/api/v2/events/{id}/stats/"):
-            g = o.get("paths", {}).get(p, {}).get("get", {})
-            print("== PARAMS", p, [(q.get("name"), q.get("description", "")[:80]) for q in g.get("parameters", [])])
-        continue
-    d = json.load(open("probe_out/" + f))
-    print("==", f); print(json.dumps(skel(d), ensure_ascii=False)[:6000])
-lg = json.load(open("probe_out/leagues.json")); lg = lg.get("results", lg)
-print("== LEAGUES"); [print(" ", l.get("id"), l.get("name"), l.get("country"), l.get("current_season")) for l in lg]
+def get(path, **params):
+    r = requests.get(B + path, headers=H, params=params, timeout=60)
+    print("GET", path, params, r.status_code, len(r.content), {k: v for k, v in r.headers.items() if "limit" in k.lower()}, flush=True)
+    return r.json() if r.ok else {}
+lg = get("leagues/", limit=200)
+print("== LEAGUES"); [print(" ", l["id"], "|", l["name"], "|", l.get("country"), "|", (l.get("current_season") or {}).get("id"), (l.get("current_season") or {}).get("name")) for l in lg.get("results", [])]
+st = get("events/656636/stats/")
+print("== STATS top keys", list(st)); 
+for k, v in st.items():
+    if isinstance(v, list): print("  list", k, len(v), json.dumps(v[:2], ensure_ascii=False)[:1500])
+    elif isinstance(v, dict) and k != "stats": print("  dict", k, json.dumps(v, ensure_ascii=False)[:1500])
+print("  stats keys", list((st.get("stats") or {}).keys()))
+ps = get("events/656636/player-stats/")
+print("== PLAYER STAT item", json.dumps((ps.get("player_stats") or [{}])[0], ensure_ascii=False))
+lu = get("events/656636/lineups/")
+print("== LINEUP player", json.dumps(((lu.get("lineups") or {}).get("home") or {}).get("players", [{}])[:2], ensure_ascii=False))
+inc = get("events/656636/incidents/")
+print("== INCIDENTS", json.dumps(inc.get("incidents", [])[:12], ensure_ascii=False)[:3000])
+ev = get("events/656636/")
+print("== EVENT keys", list(ev))
+# upcoming match in Premier League (lineups predicted?)
+up = get("events/", date_from="2026-12-13", date_to="2026-12-14", limit=200)
+pl = [e for e in up.get("results", []) if "Premier" in json.dumps(e)][:1] or up.get("results", [])[:1]
+if pl:
+    e = pl[0]; print("== UPCOMING", e["id"], e["home_team"], e["away_team"], e["league_id"], e["status"])
+    lu2 = get(f"events/{e['id']}/lineups/")
+    print(json.dumps(lu2, ensure_ascii=False)[:2500])
+    av = get(f"events/{e['id']}/availability/")
+    print("== AVAIL", json.dumps(av, ensure_ascii=False)[:1500])
+# whole season in one call?
+s = get("events/", season_id=28, limit=200, status="finished")
+print("== SEASON count", s.get("count"), "next", s.get("next"))
