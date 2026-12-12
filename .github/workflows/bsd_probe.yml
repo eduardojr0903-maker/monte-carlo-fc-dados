@@ -1,8 +1,6 @@
 name: Sonda BSD
 on:
   workflow_dispatch:
-  push:
-    paths: [".github/workflows/bsd_probe.yml", "scraper/bsd.py", "scraper/bsd_calib.py"]
 jobs:
   probe:
     runs-on: ubuntu-latest

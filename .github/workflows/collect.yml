@@ -37,6 +37,8 @@ jobs:
         timeout-minutes: 20
         run: python scraper/calendar_collect.py --current
       - name: Coletar
+        env:
+          BSD_KEY: ${{ secrets.BSD_KEY }}
         run: python scraper/collect.py
       - name: Odds de fechamento da temporada atual
         continue-on-error: true

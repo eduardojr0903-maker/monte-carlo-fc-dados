@@ -41,6 +41,11 @@ TEAM_OFFSET = 90_000_000
 LMAP = {268: [9], 8814: [34], 47: [1], 87: [3], 55: [4], 54: [5], 53: [6], 48: [12], 57: [10], 61: [2], 40: [14],
         71: [11], 64: [13], 140: [38], 86: [100], 146: [94], 110: [89], 38: [96], 69: [15], 46: [84], 135: [24],
         196: [25], 59: [54], 67: [26], 112: [85], 230: [19, 20], 130: [18], 223: [49]}
+# xG calibration against FotMob on the matches both sources have (2026-11, ~12 matches per league): BSD's xG runs
+# high in these leagues, so it is scaled down; where FotMob had no xG at all, BSD's xG is left out to keep the
+# history consistent.
+XG_SCALE = {140: 1 / 1.38, 223: 1 / 1.22}
+XG_OFF = {110, 67}
 POSN = {"G": 0, "D": 1, "M": 2, "F": 3}
 SIT = {"assisted": "RegularPlay", "regular": "RegularPlay", "fast-break": "FastBreak", "corner": "FromCorner",
        "set-piece": "SetPiece", "throw-in-set-piece": "ThrowInSetPiece", "free-kick": "FreeKick", "penalty": "Penalty"}
@@ -415,6 +420,7 @@ def details(mid):
     tm = TEAMS.get(str(lid), {})
     hid, aid = int(tm[str(e["home_team_id"])]), int(tm[str(e["away_team_id"])])
     fin = str(e.get("status")).lower() == "finished"
+    xs = 0.0 if lid in XG_OFF else XG_SCALE.get(lid, 1.0)
     cpath = os.path.join(DIR, "events", f"{eid}.json")
     if os.path.exists(cpath):
         c = json.load(open(cpath, encoding="utf-8"))
@@ -456,6 +462,13 @@ def details(mid):
             i = 0 if p.get("team_id") == e["home_team_id"] else 1
             half["opposition_half_passes"][i] += p.get("total_opposition_half_passes") or 0
             half["own_half_passes"][i] += p.get("total_own_half_passes") or 0
+        for side in ("home", "away"):
+            v = _num((sst.get(side) or {}).get("expected_goals"))
+            if v is not None:
+                if xs:
+                    sst[side]["expected_goals"] = round(v * xs, 3)
+                else:
+                    sst[side].pop("expected_goals", None)
         fh = sst.get("first_half") or {}
         content["stats"] = {"Periods": {"All": _period(sst.get("home"), sst.get("away"), half if any(half["opposition_half_passes"]) else None),
                                         "FirstHalf": _period(fh.get("home"), fh.get("away"))}}
@@ -463,7 +476,7 @@ def details(mid):
         for s in stats.get("shotmap") or []:
             pid = info.get(str(s.get("player_id")), (None,))[0] or PLAYERS.get(str(s.get("player_id"))) or ("b" + str(s.get("player_id")))
             shots.append({"teamId": hid if s.get("home") else aid, "min": s.get("min"), "minAdded": s.get("added"),
-                          "expectedGoals": s.get("xg") or 0, "isOnTarget": s.get("type") in ("goal", "save"),
+                          "expectedGoals": round((s.get("xg") or 0) * xs, 4), "isOnTarget": s.get("type") in ("goal", "save"),
                           "eventType": "Goal" if s.get("type") == "goal" else "Miss", "isOwnGoal": False,
                           "situation": SIT.get(s.get("sit"), "RegularPlay"), "playerId": pid})
         content["shotmap"] = {"shots": shots}
@@ -485,7 +498,7 @@ def details(mid):
             meta = info.get(str(p["player_id"]))
             pid = meta[0] if meta else map_player(p["player_id"], "", None, ftid, sq)
             vals = {"minutes_played": mins, "total_shots": p.get("total_shots") or 0, "ShotsOnTarget": p.get("shots_on_target") or 0,
-                    "expected_goals": p.get("expected_goals") or 0, "expected_assists": p.get("expected_assists") or 0, "goals": p.get("goals") or 0}
+                    "expected_goals": round((p.get("expected_goals") or 0) * xs, 4), "expected_assists": p.get("expected_assists") or 0, "goals": p.get("goals") or 0}
             ps[pid] = {"name": meta[1] if meta else None, "teamId": int(ftid), "isGoalkeeper": bool(meta and meta[3] == 0),
                        "stats": [{"stats": {k: {"key": k, "stat": {"value": v}} for k, v in vals.items()}}]}
         content["playerStats"] = ps
