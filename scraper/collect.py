@@ -86,6 +86,9 @@ def player_position(pid):
     except Exception as e:  # noqa: BLE001
         print("  posição", pid, e, flush=True)
     os.makedirs(POS_CACHE, exist_ok=True)
+    if out is None and os.path.exists(path):  # source unavailable: keep the old position, just refresh its date
+        os.utime(path)
+        return json.load(open(path)) or None
     with open(path, "w") as fh:
         json.dump(out or {}, fh)
     return out
@@ -152,6 +155,12 @@ def get(url, as_json=True, tries=5, **kw):
 def fm(path, **params):
     q = "&".join(f"{k}={v}" for k, v in params.items())
     return get(f"https://www.fotmob.com/api/data/{path}?{q}")
+
+
+# FotMob refuses direct requests since 2026-12-02: with BSD_KEY set, Bzzoiro Sports Data answers the same calls
+if os.environ.get("BSD_KEY"):
+    import bsd as _bsd
+    fm = _bsd.fm  # noqa: F811
 
 
 def norm(s):

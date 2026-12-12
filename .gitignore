@@ -1,3 +1,4 @@
 __pycache__/
 data/odds/upcoming/oddspapi_bet365.json
 data/model/sims_*.json
+data/cache/bsd/events/
