@@ -53,7 +53,7 @@ SCHED = None
 def player_position(pid):
     """Where the player actually plays (FotMob/Opta): main position label, lateral x (0 = left, 1 = right)
     and depth y (0 = own goal, 1 = attack), weighted by how often he played each position."""
-    if not pid or str(pid).startswith("n:"):
+    if not pid or str(pid).startswith(("n:", "b")):
         return None
     path = os.path.join(POS_CACHE, f"{pid}.json")
     if os.path.exists(path) and time.time() - os.path.getmtime(path) < POS_MAX_AGE:

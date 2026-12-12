@@ -2,7 +2,7 @@ name: Sonda BSD
 on:
   workflow_dispatch:
   push:
-    paths: [".github/workflows/bsd_probe.yml", "scraper/bsd.py"]
+    paths: [".github/workflows/bsd_probe.yml", "scraper/bsd.py", "scraper/bsd_calib.py"]
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -11,26 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r scraper/requirements.txt
-      - name: Teste da coleta pelo BSD (sem gravar)
+      - name: Calibração BSD x FotMob
         env:
           BSD_KEY: ${{ secrets.BSD_KEY }}
-        run: |
-          python scraper/collect.py 268 47 69
-          python - <<'PY'
-          import json,sys
-          sys.path.insert(0,'scraper')
-          import bsd
-          for lid in ('268','47','69'):
-              tm=bsd.TEAMS.get(lid,{})
-              print('== times',lid,len(tm), sum(1 for v in tm.values() if int(v)>=bsd.TEAM_OFFSET),'sintéticos')
-          P=bsd.PLAYERS; print('== jogadores',len(P),'mapeados FotMob',sum(1 for v in P.values() if not str(v).startswith('b')))
-          for f in ('268_2026','47_2026-2027','69_2026-2027'):
-              c=json.load(open(f'data/cache/fotmob/{f}.json'))
-              new=[r for k,r in c.items() if int(k)>=bsd.MATCH_OFFSET]
-              print('== novos',f,len(new))
-              for r in sorted(new,key=lambda r:r['ts'])[-4:]:
-                  print('  ',r['hn'],r['hg'],'x',r['ag'],r['an'],'t=',r['t'],'jog',len(r['p']),'exemplo',r['p'][:2])
-          cor=json.load(open('data/cache/corners/268_2026.json')); ks=sorted(cor,key=lambda k:cor[k]['t'])[-3:]
-          print('== escanteios',[cor[k] for k in ks])
-          PY
-          git status --short | head -30
+        run: python scraper/bsd_calib.py
