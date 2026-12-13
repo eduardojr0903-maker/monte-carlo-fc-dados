@@ -1,4 +1,4 @@
-2026-12-13T00:13:15+00:00
+2026-12-13T09:59:57+00:00
 Brasileirão Série A: histórico 1520 jogos (+0), mando 1.403, 380 jogos (0 novos), 800 jogadores, xG sim, 0 próximos jogos {}, 189 KB [FotMob: BSD / ?]
 Brasileirão Série B: histórico 1520 jogos (+0), mando 1.416, 384 jogos (0 novos), 803 jogadores, xG sim, 0 próximos jogos {}, 185 KB [FotMob: BSD / ?]
 Premier League: histórico 1520 jogos (+0), mando 1.222, 144 jogos (0 novos), 521 jogadores, xG sim, 15 próximos jogos {'fotmob_predicted': 15}, 169 KB [FotMob: BSD / ?]
@@ -23,7 +23,7 @@ Super League (Grécia): histórico 952 jogos (+0), mando 1.368, 92 jogos (0 novo
 Ekstraklasa (Polônia): histórico 1224 jogos (+0), mando 1.229, 156 jogos (0 novos), 475 jogadores, xG sim, 6 próximos jogos {'fotmob_predicted': 6}, 140 KB [FotMob: BSD / ?]
 Eliteserien (Noruega): histórico 960 jogos (+0), mando 1.285, 235 jogos (0 novos), 568 jogadores, xG sim, 8 próximos jogos {'fotmob_predicted': 8}, 143 KB [FotMob: BSD / ?]
 Allsvenskan (Suécia): histórico 960 jogos (+0), mando 1.183, 243 jogos (0 novos), 519 jogadores, xG sim, 0 próximos jogos {}, 140 KB [FotMob: BSD / ?]
-Liga Profesional (Argentina): histórico 1899 jogos (+0), mando 1.281, 254 jogos (0 novos), 862 jogadores, xG sim, 0 próximos jogos {}, 225 KB [FotMob: BSD / ?]
+Liga Profesional (Argentina): histórico 1899 jogos (+0), mando 1.279, 255 jogos (1 novos), 862 jogadores, xG sim, 0 próximos jogos {}, 225 KB [FotMob: BSD / ?]
 Liga MX (México): histórico 1344 jogos (+0), mando 1.217, 166 jogos (0 novos), 490 jogadores, xG sim, 1 próximos jogos {'fotmob_predicted': 1}, 144 KB [FotMob: BSD / ?]
-MLS (EUA): histórico 2072 jogos (+0), mando 1.302, 535 jogos (0 novos), 918 jogadores, xG sim, 1 próximos jogos {'fotmob_predicted': 1}, 241 KB [FotMob: BSD / ?]
-J1 League (Japão): histórico 1572 jogos (+0), mando 1.154, 180 jogos (0 novos), 575 jogadores, xG sim, 19 próximos jogos {'fotmob_predicted': 19}, 174 KB [FotMob: BSD / ?]
+MLS (EUA): histórico 2072 jogos (+0), mando 1.304, 537 jogos (2 novos), 918 jogadores, xG sim, 0 próximos jogos {}, 241 KB [FotMob: BSD / ?]
+J1 League (Japão): histórico 1572 jogos (+0), mando 1.154, 180 jogos (0 novos), 579 jogadores, xG sim, 15 próximos jogos {'fotmob_predicted': 12, 'confirmed': 3}, 171 KB [FotMob: BSD / ?]
