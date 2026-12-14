@@ -1,26 +1,6 @@
 {
-"updated": "2026-12-14T18:07:42+00:00",
+"updated": "2026-12-14T22:39:59+00:00",
 "fixtures": {
-"900642951": {
-"league": "Premier League",
-"game": "Hull x Tottenham",
-"ts": 1797278400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 111,
-"best": [
-"Menos de 2,5 gols",
-1.91,
-0.5446,
-0.0403
-],
-"matched": [
-"football-data: Hull x Tottenham",
-"oddspapi: Hull City x Tottenham Hotspur"
-]
-},
 "900649916": {
 "league": "Super League (Grécia)",
 "game": "Atromitos x AEK Athens",
@@ -32,8 +12,8 @@
 "best": [
 "AEK Athens −1,5",
 2.5,
-0.3951,
--0.0122
+0.3913,
+-0.0217
 ],
 "matched": [
 "oddspapi: Atromitos Athinon x AEK Athens"
@@ -65,64 +45,6 @@
 "markets_with_odds": 0,
 "best": null,
 "matched": []
-},
-"900210201": {
-"league": "Serie A (Itália)",
-"game": "Juventus x Monza",
-"ts": 1797277500,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"1º tempo menos de 4,5 escanteios",
-2.05,
-0.5088,
-0.0431
-],
-"matched": [
-"football-data: Juventus x Monza",
-"oddspapi: Juventus Turin x AC Monza"
-]
-},
-"900215592": {
-"league": "Liga Portugal",
-"game": "Benfica x Braga",
-"ts": 1797279300,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Menos de 2,5 gols",
-2.35,
-0.45,
-0.0575
-],
-"matched": [
-"football-data: Benfica x Sp Braga"
-]
-},
-"900215673": {
-"league": "La Liga",
-"game": "Espanyol x Celta Vigo",
-"ts": 1797278400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 110,
-"best": [
-"Espanyol mais de 4,5 escanteios",
-2.0,
-0.4999,
--0.0002
-],
-"matched": [
-"football-data: Espanol x Celta",
-"oddspapi: Espanyol Barcelona x RC Celta de Vigo"
-]
 }
 }
 }
