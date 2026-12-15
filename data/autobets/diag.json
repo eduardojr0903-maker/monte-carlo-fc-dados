@@ -1,21 +1,23 @@
 {
-"updated": "2026-12-14T22:39:59+00:00",
+"updated": "2026-12-15T14:35:58+00:00",
 "fixtures": {
 "900649916": {
 "league": "Super League (Grécia)",
 "game": "Atromitos x AEK Athens",
 "ts": 1797440400,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 112,
 "best": [
-"AEK Athens −1,5",
-2.5,
-0.3913,
--0.0217
+"Ambas marcam: sim",
+1.9,
+0.5142,
+-0.0231
 ],
 "matched": [
+"football-data: Atromitos x AEK",
 "oddspapi: Atromitos Athinon x AEK Athens"
 ]
 },
@@ -23,28 +25,61 @@
 "league": "J1 League (Japão)",
 "game": "Kashima Antlers x Machida Zelvia",
 "ts": 1797415200,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 112,
+"best": [
+"Machida Zelvia (empate anula)",
+2.0,
+0.584,
+0.168
+],
+"matched": [
+"football-data: Kashima Antlers x Machida",
+"oddspapi: Kashima Antlers x Machida Zelvia"
+]
 },
 "900212341": {
 "league": "J1 League (Japão)",
 "game": "Gamba Osaka x Kashiwa Reysol",
 "ts": 1797415200,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 114,
+"best": [
+"Kashiwa Reysol gols menos de 1,5",
+1.9,
+0.5674,
+0.0781
+],
+"matched": [
+"football-data: Gamba Osaka x Kashiwa Reysol",
+"oddspapi: Gamba Osaka x Kashiwa Reysol"
+]
 },
 "900656669": {
 "league": "Ekstraklasa (Polônia)",
 "game": "Jagiellonia Białystok x Pogoń Szczecin",
-"ts": 1797429600,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"ts": 1797447600,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 116,
+"best": [
+"Mais de 2,5 gols",
+1.66,
+0.6249,
+0.0373
+],
+"matched": [
+"football-data: Jagiellonia x Pogon Szczecin",
+"oddspapi: Jagiellonia Bialystok x Pogon Szczecin"
+]
 }
 }
 }
