@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T16:55:00+00:00",
+"updated": "2026-12-16T07:21:22+00:00",
 "fixtures": {
 "900649916": {
 "league": "Super League (Grécia)",
@@ -11,10 +11,10 @@
 ],
 "markets_with_odds": 112,
 "best": [
-"Ambas marcam: sim",
-1.9,
-0.5142,
--0.0231
+"Atromitos gols menos de 0,5",
+2.2,
+0.4559,
+0.003
 ],
 "matched": [
 "football-data: Atromitos x AEK",
@@ -33,8 +33,8 @@
 "best": [
 "Ambas marcam: sim",
 1.9,
-0.5283,
-0.0037
+0.5161,
+-0.0194
 ],
 "matched": [
 "football-data: Kashima Antlers x Machida",
@@ -61,6 +61,24 @@
 "oddspapi: Gamba Osaka x Kashiwa Reysol"
 ]
 },
+"900656670": {
+"league": "Ekstraklasa (Polônia)",
+"game": "Wisła Płock x Lech Poznań",
+"ts": 1797534000,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 3,
+"best": [
+"Vitória Lech Poznań",
+1.8,
+0.5683,
+0.023
+],
+"matched": [
+"football-data: Wisla Plock x Lech Poznan"
+]
+},
 "900656669": {
 "league": "Ekstraklasa (Polônia)",
 "game": "Jagiellonia Białystok x Pogoń Szczecin",
@@ -73,8 +91,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.66,
-0.6249,
-0.0373
+0.6248,
+0.0372
 ],
 "matched": [
 "football-data: Jagiellonia x Pogon Szczecin",
