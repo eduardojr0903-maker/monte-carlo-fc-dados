@@ -1,102 +1,114 @@
 {
-"updated": "2026-12-16T08:10:14+00:00",
+"updated": "2026-12-16T18:35:22+00:00",
 "fixtures": {
-"900649916": {
-"league": "Super League (Grécia)",
-"game": "Atromitos x AEK Athens",
-"ts": 1797440400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 112,
-"best": [
-"Atromitos gols menos de 0,5",
-2.2,
-0.4559,
-0.003
-],
-"matched": [
-"football-data: Atromitos x AEK",
-"oddspapi: Atromitos Athinon x AEK Athens"
-]
-},
-"900212342": {
-"league": "J1 League (Japão)",
-"game": "Kashima Antlers x Machida Zelvia",
-"ts": 1797415200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 112,
-"best": [
-"Ambas marcam: sim",
-1.9,
-0.5161,
--0.0194
-],
-"matched": [
-"football-data: Kashima Antlers x Machida",
-"oddspapi: Kashima Antlers x Machida Zelvia"
-]
-},
-"900212341": {
-"league": "J1 League (Japão)",
-"game": "Gamba Osaka x Kashiwa Reysol",
-"ts": 1797415200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 114,
-"best": [
-"Kashiwa Reysol gols menos de 1,5",
-1.9,
-0.5674,
-0.0781
-],
-"matched": [
-"football-data: Gamba Osaka x Kashiwa Reysol",
-"oddspapi: Gamba Osaka x Kashiwa Reysol"
-]
-},
 "900656670": {
 "league": "Ekstraklasa (Polônia)",
 "game": "Wisła Płock x Lech Poznań",
 "ts": 1797534000,
 "sources": [
-"football-data"
+"football-data",
+"oddspapi"
 ],
-"markets_with_odds": 3,
+"markets_with_odds": 112,
 "best": [
 "Vitória Lech Poznań",
 1.8,
-0.5683,
-0.023
+0.5682,
+0.0228
 ],
 "matched": [
-"football-data: Wisla Plock x Lech Poznan"
+"football-data: Wisla Plock x Lech Poznan",
+"oddspapi: Wisla Plock x KKS Lech Poznan"
 ]
 },
-"900656669": {
-"league": "Ekstraklasa (Polônia)",
-"game": "Jagiellonia Białystok x Pogoń Szczecin",
-"ts": 1797447600,
+"900210211": {
+"league": "Serie A (Itália)",
+"game": "Frosinone x Lazio",
+"ts": 1797615000,
 "sources": [
-"football-data",
+"oddspapi"
+],
+"markets_with_odds": 120,
+"best": [
+"Menos de 3,5 gols",
+1.975,
+0.5074,
+0.0021
+],
+"matched": [
+"oddspapi: Frosinone Calcio x Lazio Rome"
+]
+},
+"900602761": {
+"league": "2. Bundesliga",
+"game": "Energie Cottbus x Holstein Kiel",
+"ts": 1797615000,
+"sources": [
 "oddspapi"
 ],
 "markets_with_odds": 116,
 "best": [
-"Mais de 2,5 gols",
-1.66,
-0.6248,
-0.0372
+"1º tempo menos de 4,5 escanteios",
+2.2,
+0.4564,
+0.004
 ],
 "matched": [
-"football-data: Jagiellonia x Pogon Szczecin",
-"oddspapi: Jagiellonia Bialystok x Pogon Szczecin"
+"oddspapi: Energie Cottbus x Holstein Kiel"
+]
+},
+"900602759": {
+"league": "2. Bundesliga",
+"game": "1. FC Nürnberg x VfL Osnabrück",
+"ts": 1797615000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 116,
+"best": [
+"Mais de 3,5 gols",
+2.5,
+0.4152,
+0.038
+],
+"matched": [
+"oddspapi: 1 FC Nuremberg x VfL 1899 Osnabruck"
+]
+},
+"900216087": {
+"league": "Süper Lig (Turquia)",
+"game": "Kasımpaşa x Fenerbahçe",
+"ts": 1797613200,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 114,
+"best": [
+"Total menos de 9,5 escanteios",
+2.2,
+0.4879,
+0.0734
+],
+"matched": [
+"oddspapi: Kasimpasa Istanbul x Fenerbahce Istanbul"
+]
+},
+"900216082": {
+"league": "Süper Lig (Turquia)",
+"game": "Amed Sportif x Göztepe",
+"ts": 1797613200,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 112,
+"best": [
+"Amed Sportif (empate anula)",
+1.61,
+0.6395,
+0.0296
+],
+"matched": [
+"oddspapi: Amed Sportif Faaliyetler x Goztepe Izmir"
 ]
 }
 }
