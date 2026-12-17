@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T14:00:10+00:00",
+"updated": "2026-12-17T14:32:26+00:00",
 "fixtures": {
 "900209687": {
 "league": "Premier League",
@@ -136,10 +136,10 @@
 ],
 "markets_with_odds": 116,
 "best": [
-"Kashiwa Reysol gols menos de 1,5",
-2.0,
-0.547,
-0.0941
+"Menos de 2,5 gols",
+2.35,
+0.4537,
+0.0663
 ],
 "matched": [
 "oddspapi: Kawasaki Frontale x Kashiwa Reysol"
@@ -244,10 +244,10 @@
 ],
 "markets_with_odds": 116,
 "best": [
-"Menos de 2,5 gols",
-2.3,
-0.4826,
-0.1101
+"Ambas marcam: não",
+2.37,
+0.4516,
+0.0703
 ],
 "matched": [
 "oddspapi: Nagoya Grampus x Sanfrecce Hiroshima"
@@ -262,10 +262,10 @@
 ],
 "markets_with_odds": 108,
 "best": [
-"Mito Hollyhock mais de 3,5 escanteios",
-2.2,
-0.5194,
-0.1426
+"1º tempo menos de 3,5 escanteios",
+2.5,
+0.4145,
+0.0364
 ],
 "matched": [
 "oddspapi: Mito Hollyhock x FC Tokyo"
@@ -301,7 +301,7 @@
 "Vitória JEF United Chiba",
 2.45,
 0.4273,
-0.0468
+0.047
 ],
 "matched": [
 "oddspapi: JEF United Chiba x Cerezo Osaka"
@@ -316,10 +316,10 @@
 ],
 "markets_with_odds": 109,
 "best": [
-"Kongsvinger (empate anula)",
+"Kongsvinger mais de 1,5",
 2.2,
-0.5592,
-0.2303
+0.5155,
+0.1342
 ],
 "matched": [
 "oddspapi: Kongsvinger IL Toppfotball x HamKam"
@@ -343,6 +343,24 @@
 "matched": [
 "football-data: Wisla Plock x Lech Poznan",
 "oddspapi: Wisla Plock x KKS Lech Poznan"
+]
+},
+"900210214": {
+"league": "Serie A (Itália)",
+"game": "Sassuolo x Parma",
+"ts": 1797688800,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 114,
+"best": [
+"Mais de 2,5 gols",
+1.8,
+0.5584,
+0.0051
+],
+"matched": [
+"oddspapi: Sassuolo Calcio x Parma Calcio"
 ]
 },
 "900210213": {
@@ -374,8 +392,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.975,
-0.5079,
-0.0031
+0.5077,
+0.0027
 ],
 "matched": [
 "oddspapi: Frosinone Calcio x Lazio Rome"
@@ -399,6 +417,78 @@
 "oddspapi: Vancouver Whitecaps FC x New England Revolution"
 ]
 },
+"900213793": {
+"league": "Bundesliga",
+"game": "Elversberg x Hamburger SV",
+"ts": 1797690600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 118,
+"best": [
+"Hamburger SV ou empate",
+2.0,
+0.5157,
+0.0314
+],
+"matched": [
+"oddspapi: SV 07 Elversberg x Hamburger SV"
+]
+},
+"900213788": {
+"league": "Bundesliga",
+"game": "Augsburg x Paderborn",
+"ts": 1797690600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 120,
+"best": [
+"Augsburg −1,5",
+2.5,
+0.3956,
+-0.0109
+],
+"matched": [
+"oddspapi: FC Augsburg x SC Paderborn 07"
+]
+},
+"900213787": {
+"league": "Bundesliga",
+"game": "Leverkusen x Frankfurt",
+"ts": 1797690600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 120,
+"best": [
+"Frankfurt gols menos de 1,5",
+1.61,
+0.6446,
+0.0377
+],
+"matched": [
+"oddspapi: Bayer Leverkusen x Eintracht Frankfurt"
+]
+},
+"900213786": {
+"league": "Bundesliga",
+"game": "Mainz x Köln",
+"ts": 1797690600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 116,
+"best": [
+"Köln mais de 1,5",
+2.37,
+0.4764,
+0.1291
+],
+"matched": [
+"oddspapi: FSV Mainz x 1. FC Cologne"
+]
+},
 "900213789": {
 "league": "Bundesliga",
 "game": "Bayern München x Werder Bremen",
@@ -408,10 +498,10 @@
 ],
 "markets_with_odds": 118,
 "best": [
-"Bayern München −1,5",
-1.9,
-0.6193,
-0.1767
+"Bayern München mais de 2,5",
+1.72,
+0.6124,
+0.0534
 ],
 "matched": [
 "oddspapi: Bayern Munich x Werder Bremen"
