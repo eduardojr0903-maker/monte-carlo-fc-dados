@@ -1,10 +1,28 @@
 {
-"updated": "2026-12-17T06:49:41+00:00",
+"updated": "2026-12-17T07:24:15+00:00",
 "fixtures": {
 "900214236": {
 "league": "Championship",
 "game": "West Brom x Sheff Utd",
 "ts": 1797624000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212378": {
+"league": "J1 League (Japão)",
+"game": "Kawasaki Frontale x Kashiwa Reysol",
+"ts": 1797663600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212375": {
+"league": "J1 League (Japão)",
+"game": "Gamba Osaka x Machida Zelvia",
+"ts": 1797663600,
 "sources": [],
 "markets_with_odds": 0,
 "best": null,
