@@ -1,10 +1,91 @@
 {
-"updated": "2026-12-17T01:04:31+00:00",
+"updated": "2026-12-17T06:49:41+00:00",
 "fixtures": {
 "900214236": {
 "league": "Championship",
 "game": "West Brom x Sheff Utd",
 "ts": 1797624000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212383": {
+"league": "J1 League (Japão)",
+"game": "Vissel Kobe x Yokohama F.Marinos",
+"ts": 1797660000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212377": {
+"league": "J1 League (Japão)",
+"game": "Kashima Antlers x Tokyo Verdy",
+"ts": 1797660000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212382": {
+"league": "J1 League (Japão)",
+"game": "V-Varen Nagasaki x Urawa Red Diamonds",
+"ts": 1797658200,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212374": {
+"league": "J1 League (Japão)",
+"game": "Avispa Fukuoka x Shimizu S-Pulse",
+"ts": 1797658200,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212381": {
+"league": "J1 League (Japão)",
+"game": "Nagoya Grampus x Sanfrecce Hiroshima",
+"ts": 1797656400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212380": {
+"league": "J1 League (Japão)",
+"game": "Mito Hollyhock x FC Tokyo",
+"ts": 1797656400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212379": {
+"league": "J1 League (Japão)",
+"game": "Kyoto Sanga FC x Fagiano Okayama FC",
+"ts": 1797652800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212376": {
+"league": "J1 League (Japão)",
+"game": "JEF United Chiba x Cerezo Osaka",
+"ts": 1797652800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900657414": {
+"league": "Eliteserien (Noruega)",
+"game": "Kongsvinger x HamKam",
+"ts": 1797526800,
 "sources": [],
 "markets_with_odds": 0,
 "best": null,
@@ -22,8 +103,8 @@
 "best": [
 "Vitória Lech Poznań",
 1.8,
-0.5679,
-0.0223
+0.5677,
+0.0219
 ],
 "matched": [
 "football-data: Wisla Plock x Lech Poznan",
@@ -59,12 +140,21 @@
 "best": [
 "Menos de 3,5 gols",
 1.975,
-0.5075,
-0.0024
+0.5078,
+0.0028
 ],
 "matched": [
 "oddspapi: Frosinone Calcio x Lazio Rome"
 ]
+},
+"900657222": {
+"league": "MLS (EUA)",
+"game": "Vancouver x New England",
+"ts": 1797645600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "900213789": {
 "league": "Bundesliga",
@@ -104,8 +194,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.2,
-0.4557,
-0.0026
+0.4555,
+0.0022
 ],
 "matched": [
 "oddspapi: Energie Cottbus x Holstein Kiel"
@@ -122,8 +212,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.5,
-0.4156,
-0.0391
+0.4159,
+0.0396
 ],
 "matched": [
 "oddspapi: 1 FC Nuremberg x VfL 1899 Osnabruck"
@@ -158,8 +248,8 @@
 "best": [
 "Amed Sportif (empate anula)",
 1.61,
-0.6395,
-0.0296
+0.6407,
+0.0315
 ],
 "matched": [
 "oddspapi: Amed Sportif Faaliyetler x Goztepe Izmir"
