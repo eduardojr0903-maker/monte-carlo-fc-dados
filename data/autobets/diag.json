@@ -1,6 +1,15 @@
 {
-"updated": "2026-12-16T19:04:10+00:00",
+"updated": "2026-12-17T00:46:56+00:00",
 "fixtures": {
+"900214236": {
+"league": "Championship",
+"game": "West Brom x Sheff Utd",
+"ts": 1797624000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
 "900656670": {
 "league": "Ekstraklasa (Polônia)",
 "game": "Wisła Płock x Lech Poznań",
@@ -13,12 +22,30 @@
 "best": [
 "Vitória Lech Poznań",
 1.8,
-0.5682,
-0.0228
+0.5679,
+0.0223
 ],
 "matched": [
 "football-data: Wisla Plock x Lech Poznan",
 "oddspapi: Wisla Plock x KKS Lech Poznan"
+]
+},
+"900210213": {
+"league": "Serie A (Itália)",
+"game": "Lecce x Inter",
+"ts": 1797623100,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 114,
+"best": [
+"Inter menos de 6,5 escanteios",
+1.66,
+0.6142,
+0.0195
+],
+"matched": [
+"oddspapi: US Lecce x Inter Milano"
 ]
 },
 "900210211": {
@@ -32,17 +59,35 @@
 "best": [
 "Menos de 3,5 gols",
 1.975,
-0.5074,
-0.0021
+0.5075,
+0.0024
 ],
 "matched": [
 "oddspapi: Frosinone Calcio x Lazio Rome"
 ]
 },
+"900213789": {
+"league": "Bundesliga",
+"game": "Bayern München x Werder Bremen",
+"ts": 1797622200,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
 "900210951": {
 "league": "Eredivisie",
 "game": "Telstar x Willem II",
 "ts": 1797620400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900212848": {
+"league": "Pro League (Bélgica)",
+"game": "Royal Antwerp x OH Leuven",
+"ts": 1797623100,
 "sources": [],
 "markets_with_odds": 0,
 "best": null,
@@ -59,8 +104,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.2,
-0.4564,
-0.004
+0.4557,
+0.0026
 ],
 "matched": [
 "oddspapi: Energie Cottbus x Holstein Kiel"
@@ -77,8 +122,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.5,
-0.4152,
-0.038
+0.4156,
+0.0391
 ],
 "matched": [
 "oddspapi: 1 FC Nuremberg x VfL 1899 Osnabruck"
