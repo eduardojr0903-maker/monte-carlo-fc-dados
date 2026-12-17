@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T19:33:20+00:00",
+"updated": "2026-12-17T19:54:45+00:00",
 "fixtures": {
 "900209691": {
 "league": "Premier League",
@@ -102,8 +102,8 @@
 "best": [
 "QPR (empate anula)",
 2.25,
-0.4361,
--0.0188
+0.435,
+-0.0213
 ],
 "matched": [
 "oddspapi: Wrexham AFC x Queens Park Rangers"
@@ -172,10 +172,10 @@
 ],
 "markets_with_odds": 110,
 "best": [
-"Derby mais de 5,5 escanteios",
+"Mais de 2,5 gols",
 2.1,
-0.5152,
-0.082
+0.4895,
+0.0279
 ],
 "matched": [
 "oddspapi: Derby County x Lincoln City"
@@ -541,6 +541,24 @@
 "best": null,
 "matched": []
 },
+"900210208": {
+"league": "Serie A (Itália)",
+"game": "Roma x Juventus",
+"ts": 1797709500,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 114,
+"best": [
+"Juventus ou empate",
+1.9,
+0.5829,
+0.1074
+],
+"matched": [
+"oddspapi: AS Roma x Juventus Turin"
+]
+},
 "900210207": {
 "league": "Serie A (Itália)",
 "game": "Milan x Como",
@@ -606,8 +624,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.975,
-0.5077,
-0.0027
+0.5084,
+0.004
 ],
 "matched": [
 "oddspapi: Frosinone Calcio x Lazio Rome"
@@ -649,10 +667,10 @@
 ],
 "markets_with_odds": 118,
 "best": [
-"Vitória RB Leipzig",
-2.15,
-0.5164,
-0.1104
+"RB Leipzig (empate anula)",
+1.61,
+0.6494,
+0.0455
 ],
 "matched": [
 "oddspapi: RB Leipzig x Borussia Dortmund"
@@ -811,10 +829,10 @@
 ],
 "markets_with_odds": 116,
 "best": [
-"Excelsior mais de 3,5 escanteios",
-2.1,
-0.5255,
-0.1035
+"Vitória AZ Alkmaar",
+1.75,
+0.588,
+0.0289
 ],
 "matched": [
 "oddspapi: Excelsior Rotterdam x AZ Alkmaar"
@@ -836,6 +854,42 @@
 ],
 "matched": [
 "oddspapi: SC Telstar x Willem II Tilburg"
+]
+},
+"900212847": {
+"league": "Pro League (Bélgica)",
+"game": "Sporting Charleroi x Genk",
+"ts": 1797709500,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 112,
+"best": [
+"Genk (empate anula)",
+2.1,
+0.4651,
+-0.0232
+],
+"matched": [
+"oddspapi: Royal Charleroi SC x KRC Genk"
+]
+},
+"900212846": {
+"league": "Pro League (Bélgica)",
+"game": "Lommel x RAAL La Louvière",
+"ts": 1797709500,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 112,
+"best": [
+"RAAL La Louvière (empate anula)",
+2.0,
+0.5455,
+0.0911
+],
+"matched": [
+"oddspapi: Lommel SK x RAAL La Louviere"
 ]
 },
 "900212844": {
@@ -867,8 +921,8 @@
 "best": [
 "SK Beveren mais de 5,5 escanteios",
 2.0,
-0.5191,
-0.0382
+0.5188,
+0.0377
 ],
 "matched": [
 "oddspapi: SK Beveren x Yellow-Red KV Mechelen"
@@ -1099,10 +1153,10 @@
 ],
 "markets_with_odds": 112,
 "best": [
-"Vitória Villarreal",
-2.25,
-0.4814,
-0.0832
+"Villarreal mais de 1,5",
+2.0,
+0.5198,
+0.0396
 ],
 "matched": [
 "oddspapi: CA Osasuna x Villarreal CF"
