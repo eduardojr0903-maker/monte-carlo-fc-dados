@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T19:54:45+00:00",
+"updated": "2026-12-17T23:16:49+00:00",
 "fixtures": {
 "900209691": {
 "league": "Premier League",
@@ -12,8 +12,8 @@
 "best": [
 "Vitória Liverpool",
 1.83,
-0.5754,
-0.0529
+0.5867,
+0.0737
 ],
 "matched": [
 "oddspapi: Liverpool FC x Tottenham Hotspur"
@@ -67,7 +67,7 @@
 "Bournemouth −1,5",
 2.0,
 0.5262,
-0.0523
+0.0525
 ],
 "matched": [
 "oddspapi: AFC Bournemouth x Coventry City"
@@ -138,8 +138,8 @@
 "best": [
 "Vitória Wolves",
 2.2,
-0.485,
-0.067
+0.4853,
+0.0677
 ],
 "matched": [
 "oddspapi: Norwich City x Wolverhampton Wanderers"
@@ -156,8 +156,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.1,
-0.4846,
-0.0177
+0.4847,
+0.0179
 ],
 "matched": [
 "oddspapi: Middlesbrough FC x Portsmouth FC"
@@ -210,8 +210,8 @@
 "best": [
 "Bolton (empate anula)",
 2.1,
-0.4929,
-0.035
+0.493,
+0.0352
 ],
 "matched": [
 "oddspapi: Watford FC x Bolton Wanderers"
@@ -226,10 +226,10 @@
 ],
 "markets_with_odds": 112,
 "best": [
-"Preston ou empate",
-2.37,
-0.4187,
--0.0076
+"Ambas marcam: sim",
+1.8,
+0.5525,
+-0.0055
 ],
 "matched": [
 "oddspapi: Swansea City x Preston North End"
@@ -282,8 +282,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.72,
-0.5746,
--0.0118
+0.5749,
+-0.0111
 ],
 "matched": [
 "oddspapi: Birmingham City x West Ham United"
@@ -298,10 +298,10 @@
 ],
 "markets_with_odds": 110,
 "best": [
-"Vitória West Brom",
-1.95,
-0.5175,
-0.0092
+"Mais de 2,5 gols",
+2.1,
+0.4792,
+0.0063
 ],
 "matched": [
 "oddspapi: West Bromwich Albion x Sheffield United"
@@ -453,8 +453,8 @@
 "best": [
 "Ambas marcam: não",
 2.37,
-0.4517,
-0.0705
+0.4515,
+0.07
 ],
 "matched": [
 "oddspapi: Nagoya Grampus x Sanfrecce Hiroshima"
@@ -550,10 +550,10 @@
 ],
 "markets_with_odds": 114,
 "best": [
-"Juventus ou empate",
-1.9,
-0.5829,
-0.1074
+"Total menos de 9,5 escanteios",
+2.1,
+0.5077,
+0.0662
 ],
 "matched": [
 "oddspapi: AS Roma x Juventus Turin"
@@ -622,14 +622,23 @@
 ],
 "markets_with_odds": 120,
 "best": [
-"Menos de 3,5 gols",
-1.975,
-0.5084,
-0.004
+"Total menos de 9,5 escanteios",
+2.5,
+0.4056,
+0.014
 ],
 "matched": [
 "oddspapi: Frosinone Calcio x Lazio Rome"
 ]
+},
+"900215603": {
+"league": "Liga Portugal",
+"game": "Arouca x Casa Pia AC",
+"ts": 1797712200,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "900215602": {
 "league": "Liga Portugal",
@@ -669,8 +678,8 @@
 "best": [
 "RB Leipzig (empate anula)",
 1.61,
-0.6494,
-0.0455
+0.6516,
+0.0491
 ],
 "matched": [
 "oddspapi: RB Leipzig x Borussia Dortmund"
@@ -687,8 +696,8 @@
 "best": [
 "Hamburger SV ou empate",
 2.0,
-0.5157,
-0.0314
+0.5153,
+0.0307
 ],
 "matched": [
 "oddspapi: SV 07 Elversberg x Hamburger SV"
@@ -703,10 +712,10 @@
 ],
 "markets_with_odds": 120,
 "best": [
-"Augsburg −1,5",
-2.5,
-0.3946,
--0.0136
+"Mais de 3,5 gols",
+1.925,
+0.5026,
+-0.0324
 ],
 "matched": [
 "oddspapi: FC Augsburg x SC Paderborn 07"
@@ -802,6 +811,24 @@
 "best": null,
 "matched": []
 },
+"900210944": {
+"league": "Eredivisie",
+"game": "FC Utrecht x SC Heerenveen",
+"ts": 1797710400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 116,
+"best": [
+"FC Utrecht mais de 4,5 escanteios",
+1.66,
+0.6018,
+-0.0011
+],
+"matched": [
+"oddspapi: FC Utrecht x SC Heerenveen"
+]
+},
 "900210946": {
 "league": "Eredivisie",
 "game": "Fortuna Sittard x Sparta Rotterdam",
@@ -831,8 +858,8 @@
 "best": [
 "Vitória AZ Alkmaar",
 1.75,
-0.588,
-0.0289
+0.5871,
+0.0274
 ],
 "matched": [
 "oddspapi: Excelsior Rotterdam x AZ Alkmaar"
@@ -883,10 +910,10 @@
 ],
 "markets_with_odds": 112,
 "best": [
-"RAAL La Louvière (empate anula)",
-2.0,
-0.5455,
-0.0911
+"RAAL La Louvière mais de 1,5",
+2.5,
+0.4343,
+0.0857
 ],
 "matched": [
 "oddspapi: Lommel SK x RAAL La Louviere"
@@ -939,8 +966,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.7,
-0.6166,
-0.0482
+0.6162,
+0.0476
 ],
 "matched": [
 "oddspapi: Royal Antwerp FC x Oud-Heverlee Leuven"
@@ -975,8 +1002,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.25,
-0.4578,
-0.03
+0.4577,
+0.0299
 ],
 "matched": [
 "oddspapi: VFL Wolfsburg x Arminia Bielefeld"
@@ -1029,8 +1056,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.2,
-0.4555,
-0.0022
+0.4553,
+0.0016
 ],
 "matched": [
 "oddspapi: Energie Cottbus x Holstein Kiel"
@@ -1065,8 +1092,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.85,
-0.5718,
-0.0578
+0.5721,
+0.0584
 ],
 "matched": [
 "oddspapi: Galatasaray Istanbul x Alanyaspor"
@@ -1137,11 +1164,29 @@
 "best": [
 "Amed Sportif (empate anula)",
 1.61,
-0.6397,
-0.0299
+0.6432,
+0.0355
 ],
 "matched": [
 "oddspapi: Amed Sportif Faaliyetler x Goztepe Izmir"
+]
+},
+"900215684": {
+"league": "La Liga",
+"game": "Barcelona x Real Sociedad",
+"ts": 1797710400,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 118,
+"best": [
+"Barcelona menos de 7,5 escanteios",
+1.8,
+0.5599,
+0.0078
+],
+"matched": [
+"oddspapi: FC Barcelona x Real Sociedad San Sebastian"
 ]
 },
 "900215686": {
@@ -1155,8 +1200,8 @@
 "best": [
 "Villarreal mais de 1,5",
 2.0,
-0.5198,
-0.0396
+0.5184,
+0.0367
 ],
 "matched": [
 "oddspapi: CA Osasuna x Villarreal CF"
