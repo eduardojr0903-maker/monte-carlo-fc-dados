@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T23:45:37+00:00",
+"updated": "2026-12-18T02:55:56+00:00",
 "fixtures": {
 "900209691": {
 "league": "Premier League",
@@ -30,8 +30,8 @@
 "best": [
 "Hull gols menos de 0,5",
 2.1,
-0.4978,
-0.0453
+0.498,
+0.0458
 ],
 "matched": [
 "oddspapi: Manchester City x Hull City"
@@ -228,8 +228,8 @@
 "best": [
 "Ambas marcam: sim",
 1.8,
-0.5525,
--0.0055
+0.5523,
+-0.0058
 ],
 "matched": [
 "oddspapi: Swansea City x Preston North End"
@@ -282,8 +282,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.72,
-0.5749,
--0.0111
+0.575,
+-0.011
 ],
 "matched": [
 "oddspapi: Birmingham City x West Ham United"
@@ -300,8 +300,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.1,
-0.4792,
-0.0063
+0.479,
+0.0058
 ],
 "matched": [
 "oddspapi: West Bromwich Albion x Sheffield United"
@@ -417,8 +417,8 @@
 "best": [
 "Urawa Red Diamonds gols menos de 1,5",
 2.0,
-0.5257,
-0.0515
+0.527,
+0.054
 ],
 "matched": [
 "oddspapi: V-Varen Nagasaki x Urawa Red Diamonds"
@@ -507,8 +507,8 @@
 "best": [
 "Vitória JEF United Chiba",
 2.45,
-0.4273,
-0.0468
+0.4272,
+0.0467
 ],
 "matched": [
 "oddspapi: JEF United Chiba x Cerezo Osaka"
@@ -696,8 +696,8 @@
 "best": [
 "Hamburger SV ou empate",
 2.0,
-0.5153,
-0.0307
+0.5146,
+0.0293
 ],
 "matched": [
 "oddspapi: SV 07 Elversberg x Hamburger SV"
@@ -768,8 +768,8 @@
 "best": [
 "Bayern München mais de 2,5",
 1.72,
-0.6124,
-0.0534
+0.6123,
+0.0532
 ],
 "matched": [
 "oddspapi: Bayern Munich x Werder Bremen"
@@ -895,7 +895,7 @@
 "Genk (empate anula)",
 2.1,
 0.4651,
--0.0232
+-0.0233
 ],
 "matched": [
 "oddspapi: Royal Charleroi SC x KRC Genk"
@@ -984,8 +984,8 @@
 "best": [
 "Vitória Bochum",
 2.3,
-0.4377,
-0.0067
+0.4375,
+0.0063
 ],
 "matched": [
 "oddspapi: VfL Bochum x 1. FC Magdeburg"
@@ -1002,8 +1002,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.25,
-0.4577,
-0.0299
+0.4574,
+0.0292
 ],
 "matched": [
 "oddspapi: VFL Wolfsburg x Arminia Bielefeld"
@@ -1038,8 +1038,8 @@
 "best": [
 "St. Pauli com mais escanteios",
 1.95,
-0.5378,
-0.0487
+0.5375,
+0.0481
 ],
 "matched": [
 "oddspapi: FC St. Pauli x Hertha BSC"
@@ -1056,8 +1056,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.2,
-0.4553,
-0.0016
+0.4556,
+0.0024
 ],
 "matched": [
 "oddspapi: Energie Cottbus x Holstein Kiel"
@@ -1108,10 +1108,10 @@
 ],
 "markets_with_odds": 90,
 "best": [
-"Mais de 2,5 gols",
-1.65,
-0.6066,
-0.0009
+"Erzurumspor FK ou empate",
+2.37,
+0.4123,
+-0.0229
 ],
 "matched": [
 "oddspapi: Istanbul Basaksehir x Erzurumspor FK"
@@ -1147,7 +1147,7 @@
 "Total menos de 9,5 escanteios",
 2.2,
 0.4879,
-0.0734
+0.0733
 ],
 "matched": [
 "oddspapi: Kasimpasa Istanbul x Fenerbahce Istanbul"
@@ -1236,8 +1236,8 @@
 "best": [
 "Sevilla mais de 5,5 escanteios",
 1.72,
-0.6133,
-0.0548
+0.613,
+0.0543
 ],
 "matched": [
 "oddspapi: Sevilla FC x Racing Santander"
