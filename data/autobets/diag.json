@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T09:04:23+00:00",
+"updated": "2026-12-18T11:34:50+00:00",
 "fixtures": {
 "900209691": {
 "league": "Premier League",
@@ -64,10 +64,10 @@
 ],
 "markets_with_odds": 149,
 "best": [
-"Bournemouth −1,5",
-2.05,
-0.5283,
-0.083
+"Bournemouth mais de 2,5",
+2.25,
+0.4628,
+0.0414
 ],
 "matched": [
 "oddspapi: AFC Bournemouth x Coventry City"
@@ -82,10 +82,10 @@
 ],
 "markets_with_odds": 154,
 "best": [
-"Brentford menos de 4,5 escanteios",
-2.5,
-0.436,
-0.09
+"Brentford menos de 5,5 escanteios",
+1.8,
+0.5789,
+0.042
 ],
 "matched": [
 "oddspapi: Brentford FC x Newcastle United"
@@ -138,8 +138,8 @@
 "best": [
 "Vitória Wolves",
 2.2,
-0.4849,
-0.0668
+0.4845,
+0.0658
 ],
 "matched": [
 "oddspapi: Norwich City x Wolverhampton Wanderers"
@@ -354,8 +354,8 @@
 "best": [
 "Vitória Levadiakos",
 2.4,
-0.4253,
-0.0207
+0.4265,
+0.0237
 ],
 "matched": [
 "oddspapi: Volos NPS x APO Levadiakos FC"
@@ -390,8 +390,8 @@
 "best": [
 "Gamba Osaka mais de 4,5 escanteios",
 2.37,
-0.4437,
-0.0515
+0.444,
+0.0523
 ],
 "matched": [
 "oddspapi: Gamba Osaka x Machida Zelvia"
@@ -568,10 +568,10 @@
 ],
 "markets_with_odds": 158,
 "best": [
-"Mais de 3,5 gols",
-2.5,
-0.4429,
-0.1073
+"Mais de 2,5 gols",
+1.65,
+0.6457,
+0.0654
 ],
 "matched": [
 "oddspapi: Lausanne-Sport x FC St. Gallen 1879"
@@ -595,6 +595,24 @@
 "oddspapi: Grasshopper Club Zurich x FC Luzern"
 ]
 },
+"900210210": {
+"league": "Serie A (Itália)",
+"game": "Fiorentina x Bologna",
+"ts": 1797766200,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Total menos de 9,5 escanteios",
+2.0,
+0.5411,
+0.0822
+],
+"matched": [
+"oddspapi: ACF Fiorentina x Bologna FC"
+]
+},
 "900210208": {
 "league": "Serie A (Itália)",
 "game": "Roma x Juventus",
@@ -606,8 +624,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.1,
-0.5077,
-0.0661
+0.5074,
+0.0655
 ],
 "matched": [
 "oddspapi: AS Roma x Juventus Turin"
@@ -624,8 +642,8 @@
 "best": [
 "1º tempo menos de 3,5 escanteios",
 2.25,
-0.4409,
--0.0081
+0.4415,
+-0.0066
 ],
 "matched": [
 "oddspapi: AC Milan x Como 1907"
@@ -678,8 +696,8 @@
 "best": [
 "Total menos de 10,5 escanteios",
 2.1,
-0.5036,
-0.0576
+0.5033,
+0.0569
 ],
 "matched": [
 "oddspapi: Frosinone Calcio x Lazio Rome"
@@ -696,8 +714,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5143,
-0.0029
+0.5148,
+0.0039
 ],
 "matched": [
 "oddspapi: FC Arouca x Casa Pia Lisbon"
@@ -751,7 +769,7 @@
 "RB Leipzig mais de 5,5 escanteios",
 2.37,
 0.4297,
-0.0185
+0.0183
 ],
 "matched": [
 "oddspapi: RB Leipzig x Borussia Dortmund"
@@ -786,8 +804,8 @@
 "best": [
 "Mais de 3,5 gols",
 1.95,
-0.5,
--0.0249
+0.5002,
+-0.0247
 ],
 "matched": [
 "oddspapi: FC Augsburg x SC Paderborn 07"
@@ -856,10 +874,10 @@
 ],
 "markets_with_odds": 154,
 "best": [
-"Falkirk mais de 1,5",
-2.5,
-0.439,
-0.0976
+"Falkirk (empate anula)",
+2.25,
+0.4823,
+0.0851
 ],
 "matched": [
 "oddspapi: St Mirren FC x Falkirk FC"
@@ -917,6 +935,24 @@
 ],
 "matched": [
 "oddspapi: Dundee United x Kilmarnock FC"
+]
+},
+"900210948": {
+"league": "Eredivisie",
+"game": "NEC Nijmegen x ADO Den Haag",
+"ts": 1797765300,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 153,
+"best": [
+"Menos de 3,5 gols",
+1.825,
+0.5613,
+0.0244
+],
+"matched": [
+"oddspapi: NEC Nijmegen x ADO Den Haag"
 ]
 },
 "900210944": {
@@ -1092,8 +1128,8 @@
 "best": [
 "Vitória Bochum",
 2.3,
-0.4375,
-0.0063
+0.4378,
+0.0068
 ],
 "matched": [
 "oddspapi: VfL Bochum x 1. FC Magdeburg"
@@ -1128,8 +1164,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 1.95,
-0.5096,
--0.0064
+0.5097,
+-0.0061
 ],
 "matched": [
 "oddspapi: Karlsruher SC x Dynamo Dresden"
@@ -1144,10 +1180,10 @@
 ],
 "markets_with_odds": 152,
 "best": [
-"St. Pauli mais de 5,5 escanteios",
-2.3,
-0.4757,
-0.094
+"St. Pauli com mais escanteios",
+1.95,
+0.5382,
+0.0495
 ],
 "matched": [
 "oddspapi: FC St. Pauli x Hertha BSC"
@@ -1189,6 +1225,24 @@
 "oddspapi: 1 FC Nuremberg x VfL 1899 Osnabruck"
 ]
 },
+"900216086": {
+"league": "Süper Lig (Turquia)",
+"game": "Gençlerbirliği x Çorum FK",
+"ts": 1797762600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Çorum FK menos de 4,5 escanteios",
+2.0,
+0.5086,
+0.0173
+],
+"matched": [
+"oddspapi: Genclerbirligi SK x Corum FK"
+]
+},
 "900216085": {
 "league": "Süper Lig (Turquia)",
 "game": "Galatasaray x Alanyaspor",
@@ -1218,8 +1272,8 @@
 "best": [
 "Erzurumspor FK ou empate",
 2.37,
-0.4124,
--0.0226
+0.4125,
+-0.0225
 ],
 "matched": [
 "oddspapi: Istanbul Basaksehir x Erzurumspor FK"
@@ -1252,10 +1306,10 @@
 ],
 "markets_with_odds": 151,
 "best": [
-"Fenerbahçe menos de 5,5 escanteios",
-2.2,
-0.4988,
-0.0975
+"Kasımpaşa gols menos de 0,5",
+2.5,
+0.4205,
+0.0512
 ],
 "matched": [
 "oddspapi: Kasimpasa Istanbul x Fenerbahce Istanbul"
@@ -1272,8 +1326,8 @@
 "best": [
 "Vitória Amed Sportif",
 2.25,
-0.4794,
-0.0787
+0.4788,
+0.0774
 ],
 "matched": [
 "oddspapi: Amed Sportif Faaliyetler x Goztepe Izmir"
@@ -1290,8 +1344,8 @@
 "best": [
 "Barcelona menos de 6,5 escanteios",
 2.37,
-0.4345,
-0.0299
+0.4351,
+0.0313
 ],
 "matched": [
 "oddspapi: FC Barcelona x Real Sociedad San Sebastian"
@@ -1326,8 +1380,8 @@
 "best": [
 "Espanyol menos de 3,5 escanteios",
 2.4,
-0.4241,
-0.0179
+0.4239,
+0.0174
 ],
 "matched": [
 "oddspapi: Valencia CF x Espanyol Barcelona"
@@ -1342,10 +1396,10 @@
 ],
 "markets_with_odds": 147,
 "best": [
-"Sevilla mais de 6,5 escanteios",
-2.25,
-0.4851,
-0.0914
+"Sevilla mais de 5,5 escanteios",
+1.66,
+0.6212,
+0.0312
 ],
 "matched": [
 "oddspapi: Sevilla FC x Racing Santander"
