@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T21:02:03+00:00",
+"updated": "2026-12-18T22:07:18+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -153,8 +153,8 @@
 "best": [
 "Bournemouth mais de 2,5",
 2.25,
-0.4628,
-0.0414
+0.4636,
+0.0431
 ],
 "matched": [
 "football-data: Bournemouth x Coventry",
@@ -193,8 +193,8 @@
 "best": [
 "QPR (empate anula)",
 2.25,
-0.435,
--0.0213
+0.4334,
+-0.0248
 ],
 "matched": [
 "football-data: Wrexham x QPR",
@@ -213,8 +213,8 @@
 "best": [
 "Southampton menos de 6,5 escanteios",
 2.0,
-0.5047,
-0.0094
+0.5015,
+0.003
 ],
 "matched": [
 "football-data: Southampton x Blackburn",
@@ -233,8 +233,8 @@
 "best": [
 "Vitória Wolves",
 2.2,
-0.4851,
-0.0673
+0.4832,
+0.0629
 ],
 "matched": [
 "football-data: Norwich x Wolves",
@@ -253,8 +253,8 @@
 "best": [
 "Portsmouth gols menos de 0,5",
 2.0,
-0.5046,
-0.0093
+0.5078,
+0.0156
 ],
 "matched": [
 "football-data: Middlesbrough x Portsmouth",
@@ -273,8 +273,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.1,
-0.4897,
-0.0283
+0.4919,
+0.033
 ],
 "matched": [
 "football-data: Derby x Lincoln",
@@ -293,8 +293,8 @@
 "best": [
 "Burnley mais de 5,5 escanteios",
 2.2,
-0.4726,
-0.0397
+0.4759,
+0.0469
 ],
 "matched": [
 "football-data: Burnley x Stoke",
@@ -313,8 +313,8 @@
 "best": [
 "Bolton (empate anula)",
 2.1,
-0.4931,
-0.0355
+0.4894,
+0.0278
 ],
 "matched": [
 "football-data: Watford x Bolton",
@@ -333,8 +333,8 @@
 "best": [
 "Ambas marcam: sim",
 1.8,
-0.5523,
--0.0058
+0.5521,
+-0.0061
 ],
 "matched": [
 "football-data: Swansea x Preston",
@@ -353,8 +353,8 @@
 "best": [
 "Charlton menos de 3,5 escanteios",
 2.5,
-0.4109,
-0.0272
+0.4144,
+0.036
 ],
 "matched": [
 "football-data: Millwall x Charlton",
@@ -373,8 +373,8 @@
 "best": [
 "Bristol City mais de 5,5 escanteios",
 2.2,
-0.4583,
-0.0084
+0.4577,
+0.0069
 ],
 "matched": [
 "football-data: Bristol City x Cardiff",
@@ -393,8 +393,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5659,
-0.0186
+0.5634,
+0.0142
 ],
 "matched": [
 "football-data: Birmingham x West Ham",
@@ -431,8 +431,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.85,
-0.5388,
--0.0032
+0.5394,
+-0.0021
 ],
 "matched": [
 "football-data: OFI Crete x Kalamata",
@@ -751,8 +751,8 @@
 "best": [
 "Young Boys menos de 4,5 escanteios",
 2.5,
-0.425,
-0.0625
+0.4247,
+0.0617
 ],
 "matched": [
 "football-data: Servette x Young Boys",
@@ -871,8 +871,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.2,
-0.4814,
-0.0592
+0.484,
+0.0649
 ],
 "matched": [
 "football-data: Atalanta x Napoli",
@@ -891,8 +891,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.3,
-0.4684,
-0.0772
+0.4704,
+0.0819
 ],
 "matched": [
 "football-data: Genoa x Udinese",
@@ -911,8 +911,8 @@
 "best": [
 "Vitória Venezia",
 2.25,
-0.4529,
-0.019
+0.4556,
+0.0252
 ],
 "matched": [
 "football-data: Venezia x Monza",
@@ -931,8 +931,8 @@
 "best": [
 "Ambas marcam: sim",
 1.9,
-0.5632,
-0.0702
+0.5628,
+0.0694
 ],
 "matched": [
 "football-data: Torino x Cagliari",
@@ -949,10 +949,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Mais de 2,5 gols",
-1.91,
-0.5547,
-0.0594
+"Total menos de 10,5 escanteios",
+1.61,
+0.6554,
+0.0551
 ],
 "matched": [
 "football-data: Fiorentina x Bologna",
@@ -971,8 +971,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.1,
-0.5061,
-0.0627
+0.5081,
+0.067
 ],
 "matched": [
 "football-data: Roma x Juventus",
@@ -991,8 +991,8 @@
 "best": [
 "1º tempo menos de 3,5 escanteios",
 2.25,
-0.4388,
--0.0128
+0.4385,
+-0.0133
 ],
 "matched": [
 "football-data: Milan x Como",
@@ -1011,8 +1011,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5462,
-0.0432
+0.5482,
+0.0471
 ],
 "matched": [
 "football-data: Sassuolo x Parma",
@@ -1049,10 +1049,10 @@
 ],
 "markets_with_odds": 146,
 "best": [
-"Marítimo ou empate",
-1.83,
-0.6154,
-0.1262
+"Estrela da Amadora gols menos de 1,5",
+1.72,
+0.6267,
+0.0779
 ],
 "matched": [
 "football-data: Estrela x Maritimo",
@@ -1072,7 +1072,7 @@
 "Nacional (empate anula)",
 1.8,
 0.5514,
--0.0075
+-0.0074
 ],
 "matched": [
 "football-data: Nacional x Moreirense",
@@ -1149,10 +1149,10 @@
 ],
 "markets_with_odds": 152,
 "best": [
-"M'gladbach (empate anula)",
+"M'gladbach mais de 1,5",
 2.25,
-0.5338,
-0.2011
+0.5266,
+0.1848
 ],
 "matched": [
 "football-data: Schalke 04 x M'gladbach",
@@ -1171,8 +1171,8 @@
 "best": [
 "Union Berlin mais de 3,5 escanteios",
 1.72,
-0.6117,
-0.052
+0.6093,
+0.0479
 ],
 "matched": [
 "football-data: Union Berlin x Hoffenheim",
@@ -1191,8 +1191,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.3,
-0.4523,
-0.0404
+0.4507,
+0.0367
 ],
 "matched": [
 "football-data: Freiburg x Stuttgart",
@@ -1211,8 +1211,8 @@
 "best": [
 "RB Leipzig mais de 5,5 escanteios",
 2.37,
-0.4297,
-0.0183
+0.4327,
+0.0255
 ],
 "matched": [
 "football-data: RB Leipzig x Dortmund",
@@ -1231,8 +1231,8 @@
 "best": [
 "Hamburger SV ou empate",
 2.05,
-0.5109,
-0.0474
+0.5081,
+0.0416
 ],
 "matched": [
 "football-data: Elversberg x Hamburg",
@@ -1249,10 +1249,10 @@
 ],
 "markets_with_odds": 160,
 "best": [
-"Mais de 3,5 gols",
-1.95,
-0.4998,
--0.0254
+"Paderborn menos de 3,5 escanteios",
+2.3,
+0.4279,
+-0.0158
 ],
 "matched": [
 "football-data: Augsburg x Paderborn",
@@ -1269,10 +1269,10 @@
 ],
 "markets_with_odds": 157,
 "best": [
-"Frankfurt gols menos de 1,5",
-1.61,
-0.6437,
-0.0363
+"Leverkusen −1,5",
+2.0,
+0.5174,
+0.0348
 ],
 "matched": [
 "football-data: Leverkusen x Ein Frankfurt",
@@ -1291,8 +1291,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.37,
-0.4847,
-0.1486
+0.4859,
+0.1515
 ],
 "matched": [
 "football-data: Mainz x FC Koln",
@@ -1429,10 +1429,10 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"Menos de 3,5 gols",
-2.5,
-0.4535,
-0.1339
+"Menos de 4,5 gols",
+1.66,
+0.6384,
+0.0597
 ],
 "matched": [
 "football-data: PSV Eindhoven x Zwolle",
@@ -1451,8 +1451,8 @@
 "best": [
 "Ajax −1,5",
 2.5,
-0.4213,
-0.0532
+0.4233,
+0.0583
 ],
 "matched": [
 "football-data: Go Ahead Eagles x Ajax",
@@ -1472,7 +1472,7 @@
 "FC Groningen (empate anula)",
 1.83,
 0.5724,
-0.0475
+0.0474
 ],
 "matched": [
 "football-data: Cambuur x Groningen",
@@ -1491,8 +1491,8 @@
 "best": [
 "Feyenoord gols menos de 1,5",
 2.1,
-0.5067,
-0.0641
+0.5091,
+0.069
 ],
 "matched": [
 "football-data: Feyenoord x Twente",
@@ -1511,8 +1511,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.825,
-0.5615,
-0.0247
+0.5606,
+0.023
 ],
 "matched": [
 "football-data: Nijmegen x Den Haag",
@@ -1531,8 +1531,8 @@
 "best": [
 "FC Utrecht mais de 5,5 escanteios",
 2.3,
-0.4566,
-0.0501
+0.4592,
+0.0561
 ],
 "matched": [
 "football-data: Utrecht x Heerenveen",
@@ -1551,8 +1551,8 @@
 "best": [
 "Sparta Rotterdam menos de 4,5 escanteios",
 2.37,
-0.4083,
--0.0323
+0.4066,
+-0.0363
 ],
 "matched": [
 "football-data: For Sittard x Sparta Rotterdam",
@@ -1571,8 +1571,8 @@
 "best": [
 "Vitória AZ Alkmaar",
 1.8,
-0.5806,
-0.0451
+0.5825,
+0.0484
 ],
 "matched": [
 "football-data: Excelsior x AZ Alkmaar",
@@ -1589,10 +1589,10 @@
 ],
 "markets_with_odds": 148,
 "best": [
-"Westerlo mais de 4,5 escanteios",
-2.1,
-0.5589,
-0.1737
+"Westerlo com mais escanteios",
+2.37,
+0.4912,
+0.1643
 ],
 "matched": [
 "football-data: Westerlo x Gent",
@@ -1611,8 +1611,8 @@
 "best": [
 "Club Brugge gols menos de 1,5",
 1.66,
-0.5971,
--0.0087
+0.5948,
+-0.0126
 ],
 "matched": [
 "football-data: St. Gilloise x Club Brugge",
@@ -1631,8 +1631,8 @@
 "best": [
 "Kortrijk gols menos de 0,5",
 2.5,
-0.4176,
-0.044
+0.4133,
+0.0333
 ],
 "matched": [
 "football-data: St Truiden x Kortrijk",
@@ -1651,8 +1651,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.67,
-0.6106,
-0.0198
+0.6107,
+0.0199
 ],
 "matched": [
 "football-data: Standard x Anderlecht",
@@ -1671,8 +1671,8 @@
 "best": [
 "Genk (empate anula)",
 2.1,
-0.465,
--0.0235
+0.4665,
+-0.0204
 ],
 "matched": [
 "football-data: Charleroi x Genk",
@@ -1691,8 +1691,8 @@
 "best": [
 "RAAL La Louvière mais de 1,5",
 2.5,
-0.4336,
-0.0839
+0.4339,
+0.0847
 ],
 "matched": [
 "football-data: Lommel SK x RAAL La Louviere",
@@ -1711,8 +1711,8 @@
 "best": [
 "Cercle Brugge mais de 1,5",
 2.1,
-0.4959,
-0.0414
+0.4922,
+0.0336
 ],
 "matched": [
 "football-data: Cercle Brugge x Waregem",
@@ -1731,8 +1731,8 @@
 "best": [
 "SK Beveren mais de 5,5 escanteios",
 2.0,
-0.5195,
-0.039
+0.5202,
+0.0405
 ],
 "matched": [
 "football-data: Beveren x Mechelen",
@@ -1832,7 +1832,7 @@
 "1º tempo menos de 4,5 escanteios",
 2.25,
 0.4595,
-0.0338
+0.0339
 ],
 "matched": [
 "football-data: Wolfsburg x Bielefeld",
@@ -2111,8 +2111,8 @@
 "best": [
 "Barcelona menos de 6,5 escanteios",
 2.37,
-0.4351,
-0.0313
+0.435,
+0.031
 ],
 "matched": [
 "football-data: Barcelona x Sociedad",
