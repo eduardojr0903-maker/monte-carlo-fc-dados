@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T02:55:56+00:00",
+"updated": "2026-12-18T05:24:43+00:00",
 "fixtures": {
 "900209691": {
 "league": "Premier League",
@@ -120,8 +120,8 @@
 "best": [
 "Southampton menos de 6,5 escanteios",
 2.0,
-0.5053,
-0.0106
+0.5051,
+0.0102
 ],
 "matched": [
 "oddspapi: Southampton FC x Blackburn Rovers"
@@ -363,8 +363,8 @@
 "best": [
 "Gamba Osaka com mais escanteios",
 2.5,
-0.417,
-0.0424
+0.4178,
+0.0445
 ],
 "matched": [
 "oddspapi: Gamba Osaka x Machida Zelvia"
@@ -489,8 +489,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 1.975,
-0.5339,
-0.0545
+0.5333,
+0.0533
 ],
 "matched": [
 "oddspapi: Kyoto Sanga FC x Fagiano Okayama"
@@ -552,8 +552,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.1,
-0.5077,
-0.0662
+0.5074,
+0.0655
 ],
 "matched": [
 "oddspapi: AS Roma x Juventus Turin"
@@ -624,8 +624,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.5,
-0.4043,
-0.0107
+0.4057,
+0.0142
 ],
 "matched": [
 "oddspapi: Frosinone Calcio x Lazio Rome"
@@ -966,8 +966,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.7,
-0.6162,
-0.0476
+0.6166,
+0.0482
 ],
 "matched": [
 "oddspapi: Royal Antwerp FC x Oud-Heverlee Leuven"
@@ -1164,8 +1164,8 @@
 "best": [
 "Amed Sportif (empate anula)",
 1.61,
-0.6432,
-0.0355
+0.6436,
+0.0362
 ],
 "matched": [
 "oddspapi: Amed Sportif Faaliyetler x Goztepe Izmir"
