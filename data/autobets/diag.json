@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T20:22:45+00:00",
+"updated": "2026-12-19T21:51:38+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -129,10 +129,10 @@
 ],
 "markets_with_odds": 147,
 "best": [
-"Iraklis +1,5",
-2.5,
-0.4394,
-0.0984
+"Menos de 3,5 gols",
+1.66,
+0.6222,
+0.0328
 ],
 "matched": [
 "football-data: Panathinaikos x Iraklis",
@@ -240,8 +240,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.2,
-0.4862,
-0.0696
+0.4841,
+0.0651
 ],
 "matched": [
 "football-data: Atalanta x Napoli",
@@ -260,8 +260,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5298,
-0.0331
+0.5314,
+0.0363
 ],
 "matched": [
 "football-data: Genoa x Udinese",
@@ -280,8 +280,8 @@
 "best": [
 "Vitória Venezia",
 2.25,
-0.46,
-0.035
+0.4542,
+0.022
 ],
 "matched": [
 "football-data: Venezia x Monza",
@@ -300,8 +300,8 @@
 "best": [
 "Ambas marcam: sim",
 1.9,
-0.5626,
-0.069
+0.564,
+0.0716
 ],
 "matched": [
 "football-data: Torino x Cagliari",
@@ -320,12 +320,32 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5527,
-0.0556
+0.5506,
+0.0517
 ],
 "matched": [
 "football-data: Fiorentina x Bologna",
 "oddspapi: ACF Fiorentina x Bologna FC"
+]
+},
+"900215604": {
+"league": "Liga Portugal",
+"game": "Famalicão x FC Porto",
+"ts": 1797885900,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 149,
+"best": [
+"FC Porto menos de 4,5 escanteios",
+2.5,
+0.4046,
+0.0114
+],
+"matched": [
+"football-data: Famalicao x Porto",
+"oddspapi: FC Famalicao x FC Porto"
 ]
 },
 "900215605": {
@@ -338,10 +358,10 @@
 ],
 "markets_with_odds": 152,
 "best": [
-"Menos de 3,5 gols",
-2.1,
-0.5274,
-0.1076
+"Benfica gols menos de 2,5",
+2.5,
+0.4323,
+0.0808
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
@@ -358,10 +378,10 @@
 ],
 "markets_with_odds": 144,
 "best": [
-"Menos de 2,5 gols",
-1.7,
-0.5897,
-0.0025
+"Vitória Santa Clara",
+2.35,
+0.4306,
+0.0118
 ],
 "matched": [
 "football-data: Santa Clara x Guimaraes",
@@ -420,8 +440,8 @@
 "best": [
 "M'gladbach mais de 1,5",
 2.25,
-0.5177,
-0.1649
+0.5174,
+0.1641
 ],
 "matched": [
 "football-data: Schalke 04 x M'gladbach",
@@ -440,8 +460,8 @@
 "best": [
 "Hoffenheim menos de 5,5 escanteios",
 1.83,
-0.5658,
-0.0355
+0.5662,
+0.0361
 ],
 "matched": [
 "football-data: Union Berlin x Hoffenheim",
@@ -480,8 +500,8 @@
 "best": [
 "Rangers menos de 6,5 escanteios",
 2.0,
-0.531,
-0.0619
+0.5248,
+0.0497
 ],
 "matched": [
 "football-data: Rangers x Hearts",
@@ -518,10 +538,10 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"Menos de 4,5 gols",
-1.66,
-0.6405,
-0.0633
+"PEC Zwolle gols menos de 0,5",
+2.2,
+0.4676,
+0.0288
 ],
 "matched": [
 "football-data: PSV Eindhoven x Zwolle",
@@ -540,8 +560,8 @@
 "best": [
 "Ajax −1,5",
 2.5,
-0.4192,
-0.0479
+0.4377,
+0.0942
 ],
 "matched": [
 "football-data: Go Ahead Eagles x Ajax",
@@ -560,8 +580,8 @@
 "best": [
 "FC Groningen (empate anula)",
 1.83,
-0.5764,
-0.0548
+0.5549,
+0.0155
 ],
 "matched": [
 "football-data: Cambuur x Groningen",
@@ -580,8 +600,8 @@
 "best": [
 "Feyenoord gols menos de 1,5",
 2.1,
-0.4993,
-0.0485
+0.505,
+0.0606
 ],
 "matched": [
 "football-data: Feyenoord x Twente",
@@ -600,8 +620,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.825,
-0.5584,
-0.0191
+0.5632,
+0.0278
 ],
 "matched": [
 "football-data: Nijmegen x Den Haag",
@@ -620,8 +640,8 @@
 "best": [
 "Westerlo com mais escanteios",
 2.3,
-0.4959,
-0.1405
+0.4936,
+0.1353
 ],
 "matched": [
 "football-data: Westerlo x Gent",
@@ -640,8 +660,8 @@
 "best": [
 "Club Brugge gols menos de 1,5",
 1.66,
-0.5977,
--0.0077
+0.5967,
+-0.0094
 ],
 "matched": [
 "football-data: St. Gilloise x Club Brugge",
@@ -660,8 +680,8 @@
 "best": [
 "Kortrijk gols menos de 0,5",
 2.5,
-0.4327,
-0.0818
+0.4293,
+0.0733
 ],
 "matched": [
 "football-data: St Truiden x Kortrijk",
@@ -678,10 +698,10 @@
 ],
 "markets_with_odds": 154,
 "best": [
-"Vitória Anderlecht",
-2.05,
-0.496,
-0.0167
+"Mais de 2,5 gols",
+1.67,
+0.6108,
+0.02
 ],
 "matched": [
 "football-data: Standard x Anderlecht",
@@ -700,8 +720,8 @@
 "best": [
 "Hannover 96 (empate anula)",
 1.61,
-0.6535,
-0.0521
+0.6522,
+0.05
 ],
 "matched": [
 "football-data: Hannover x Kaiserslautern",
@@ -720,8 +740,8 @@
 "best": [
 "Vitória Darmstadt",
 2.2,
-0.4577,
-0.007
+0.4557,
+0.0025
 ],
 "matched": [
 "football-data: Darmstadt x Greuther Furth",
@@ -740,8 +760,8 @@
 "best": [
 "FC Heidenheim menos de 5,5 escanteios",
 2.37,
-0.4283,
-0.0151
+0.4298,
+0.0186
 ],
 "matched": [
 "football-data: Heidenheim x Braunschweig",
