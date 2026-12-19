@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T17:15:48+00:00",
+"updated": "2026-12-19T18:06:49+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -162,7 +162,7 @@
 "900657415": {
 "league": "Eliteserien (Noruega)",
 "game": "HamKam x Kongsvinger",
-"ts": 1797865200,
+"ts": 1797872400,
 "sources": [],
 "markets_with_odds": 0,
 "best": null,
@@ -220,8 +220,8 @@
 "best": [
 "Lugano mais de 2,5",
 2.5,
-0.4297,
-0.0743
+0.4307,
+0.0767
 ],
 "matched": [
 "football-data: Vaduz x Lugano",
@@ -280,8 +280,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5312,
-0.0359
+0.5313,
+0.036
 ],
 "matched": [
 "football-data: Genoa x Udinese",
@@ -340,8 +340,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.552,
-0.0542
+0.5518,
+0.054
 ],
 "matched": [
 "football-data: Fiorentina x Bologna",
@@ -560,8 +560,8 @@
 "best": [
 "Menos de 4,5 gols",
 1.66,
-0.6384,
-0.0598
+0.6423,
+0.0663
 ],
 "matched": [
 "football-data: PSV Eindhoven x Zwolle",
@@ -580,8 +580,8 @@
 "best": [
 "Ajax −1,5",
 2.5,
-0.418,
-0.0449
+0.4178,
+0.0444
 ],
 "matched": [
 "football-data: Go Ahead Eagles x Ajax",
@@ -600,8 +600,8 @@
 "best": [
 "FC Groningen (empate anula)",
 1.83,
-0.5725,
-0.0476
+0.5753,
+0.0528
 ],
 "matched": [
 "football-data: Cambuur x Groningen",
@@ -620,8 +620,8 @@
 "best": [
 "Feyenoord gols menos de 1,5",
 2.1,
-0.4977,
-0.0452
+0.5,
+0.05
 ],
 "matched": [
 "football-data: Feyenoord x Twente",
@@ -640,8 +640,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.825,
-0.5606,
-0.0232
+0.5569,
+0.0163
 ],
 "matched": [
 "football-data: Nijmegen x Den Haag",
@@ -660,8 +660,8 @@
 "best": [
 "FC Utrecht mais de 5,5 escanteios",
 2.2,
-0.4659,
-0.025
+0.4654,
+0.0239
 ],
 "matched": [
 "football-data: Utrecht x Heerenveen",
@@ -878,10 +878,10 @@
 ],
 "markets_with_odds": 149,
 "best": [
-"Trabzonspor gols menos de 1,5",
-2.5,
-0.4811,
-0.2027
+"Kocaelispor +1,5",
+1.61,
+0.6886,
+0.1086
 ],
 "matched": [
 "football-data: Trabzonspor x Kocaelispor",
@@ -900,8 +900,8 @@
 "best": [
 "Beşiktaş gols menos de 2,5",
 1.8,
-0.607,
-0.0926
+0.6091,
+0.0964
 ],
 "matched": [
 "football-data: Besiktas x Rizespor",
@@ -920,8 +920,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.08,
-0.4792,
--0.0033
+0.4808,
+0.0
 ],
 "matched": [
 "football-data: Samsunspor x Gaziantep",
@@ -940,8 +940,8 @@
 "best": [
 "Çorum FK menos de 4,5 escanteios",
 1.9,
-0.5202,
--0.0117
+0.5172,
+-0.0174
 ],
 "matched": [
 "football-data: Genclerbirligi x Corum",
@@ -960,8 +960,8 @@
 "best": [
 "Menos de 3,5 gols",
 2.0,
-0.5006,
-0.0012
+0.503,
+0.006
 ],
 "matched": [
 "football-data: La Coruna x Real Madrid",
@@ -980,8 +980,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.2,
-0.4746,
-0.0442
+0.4736,
+0.0419
 ],
 "matched": [
 "football-data: Getafe x Levante",
@@ -1000,8 +1000,8 @@
 "best": [
 "Ambas marcam: sim",
 1.8,
-0.5669,
-0.0205
+0.566,
+0.0187
 ],
 "matched": [
 "football-data: Alaves x Elche",
@@ -1020,8 +1020,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5365,
-0.0248
+0.5395,
+0.0305
 ],
 "matched": [
 "football-data: Celta x Ath Madrid",
@@ -1040,8 +1040,8 @@
 "best": [
 "Málaga gols menos de 0,5",
 2.5,
-0.4386,
-0.0965
+0.4447,
+0.1117
 ],
 "matched": [
 "football-data: Vallecano x Malaga",
@@ -1060,8 +1060,8 @@
 "best": [
 "Barcelona menos de 6,5 escanteios",
 2.37,
-0.4309,
-0.0212
+0.4363,
+0.0341
 ],
 "matched": [
 "football-data: Barcelona x Sociedad",
