@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T06:25:50+00:00",
+"updated": "2026-12-19T07:14:18+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -51,10 +51,10 @@
 ],
 "markets_with_odds": 144,
 "best": [
-"Mais de 2,5 gols",
-2.0,
-0.5474,
-0.0947
+"Ambas marcam: sim",
+1.8,
+0.5785,
+0.0413
 ],
 "matched": [
 "football-data: Nott'm Forest x Everton",
@@ -412,8 +412,8 @@
 "best": [
 "Vitória AEK Athens",
 1.79,
-0.6124,
-0.0962
+0.6125,
+0.0963
 ],
 "matched": [
 "oddspapi: Aris Thessaloniki x AEK Athens"
@@ -431,8 +431,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.85,
-0.5397,
--0.0015
+0.5392,
+-0.0025
 ],
 "matched": [
 "football-data: OFI Crete x Kalamata",
@@ -891,8 +891,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5148,
-0.0039
+0.5146,
+0.0035
 ],
 "matched": [
 "football-data: Arouca x Casa Pia",
@@ -1031,8 +1031,8 @@
 "best": [
 "Paderborn menos de 3,5 escanteios",
 2.3,
-0.4279,
--0.0158
+0.4282,
+-0.0152
 ],
 "matched": [
 "football-data: Augsburg x Paderborn",
@@ -1131,8 +1131,8 @@
 "best": [
 "Falkirk (empate anula)",
 2.25,
-0.486,
-0.0935
+0.4859,
+0.0934
 ],
 "matched": [
 "football-data: St Mirren x Falkirk",
@@ -1409,10 +1409,10 @@
 ],
 "markets_with_odds": 153,
 "best": [
-"St.Truiden −1,5",
-2.0,
-0.545,
-0.09
+"Kortrijk gols menos de 0,5",
+2.5,
+0.4315,
+0.0788
 ],
 "matched": [
 "football-data: St Truiden x Kortrijk",
@@ -1451,8 +1451,8 @@
 "best": [
 "Genk (empate anula)",
 2.1,
-0.4665,
--0.0204
+0.4663,
+-0.0208
 ],
 "matched": [
 "football-data: Charleroi x Genk",
@@ -1611,8 +1611,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.25,
-0.4595,
-0.0338
+0.46,
+0.035
 ],
 "matched": [
 "football-data: Wolfsburg x Bielefeld",
@@ -1752,7 +1752,7 @@
 "Erzurumspor FK ou empate",
 2.37,
 0.4102,
--0.0279
+-0.0277
 ],
 "matched": [
 "football-data: Buyuksehyr x Erzurumspor",
@@ -1889,10 +1889,10 @@
 ],
 "markets_with_odds": 159,
 "best": [
-"Menos de 4,5 gols",
-1.925,
-0.5708,
-0.0988
+"1º tempo menos de 4,5 escanteios",
+2.4,
+0.4286,
+0.0287
 ],
 "matched": [
 "football-data: Barcelona x Sociedad",
