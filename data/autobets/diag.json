@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:25:32+00:00",
+"updated": "2026-12-19T13:49:08+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -213,8 +213,8 @@
 "best": [
 "Vitória Wolves",
 2.2,
-0.4838,
-0.0644
+0.4842,
+0.0652
 ],
 "matched": [
 "football-data: Norwich x Wolves",
@@ -253,8 +253,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.1,
-0.4919,
-0.033
+0.4915,
+0.0322
 ],
 "matched": [
 "football-data: Derby x Lincoln",
@@ -411,8 +411,8 @@
 "best": [
 "Vitória Levadiakos",
 2.4,
-0.4262,
-0.0228
+0.4429,
+0.063
 ],
 "matched": [
 "football-data: Volos NFC x Levadeiakos",
@@ -679,26 +679,6 @@
 "oddspapi: AC Milan x Como 1907"
 ]
 },
-"900210214": {
-"league": "Serie A (Itália)",
-"game": "Sassuolo x Parma",
-"ts": 1797688800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 151,
-"best": [
-"Mais de 2,5 gols",
-1.91,
-0.547,
-0.0448
-],
-"matched": [
-"football-data: Sassuolo x Parma",
-"oddspapi: Sassuolo Calcio x Parma Calcio"
-]
-},
 "900215606": {
 "league": "Liga Portugal",
 "game": "Santa Clara x Vitória de Guimarães",
@@ -879,86 +859,6 @@
 "oddspapi: RB Leipzig x Borussia Dortmund"
 ]
 },
-"900213793": {
-"league": "Bundesliga",
-"game": "Elversberg x Hamburger SV",
-"ts": 1797690600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 156,
-"best": [
-"Hamburger SV ou empate",
-2.1,
-0.5055,
-0.0616
-],
-"matched": [
-"football-data: Elversberg x Hamburg",
-"oddspapi: SV 07 Elversberg x Hamburger SV"
-]
-},
-"900213788": {
-"league": "Bundesliga",
-"game": "Augsburg x Paderborn",
-"ts": 1797690600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 158,
-"best": [
-"Paderborn menos de 3,5 escanteios",
-2.3,
-0.4273,
--0.0172
-],
-"matched": [
-"football-data: Augsburg x Paderborn",
-"oddspapi: FC Augsburg x SC Paderborn 07"
-]
-},
-"900213787": {
-"league": "Bundesliga",
-"game": "Leverkusen x Frankfurt",
-"ts": 1797690600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 159,
-"best": [
-"Leverkusen −1,5",
-2.025,
-0.5221,
-0.0572
-],
-"matched": [
-"football-data: Leverkusen x Ein Frankfurt",
-"oddspapi: Bayer Leverkusen x Eintracht Frankfurt"
-]
-},
-"900213786": {
-"league": "Bundesliga",
-"game": "Mainz x Köln",
-"ts": 1797690600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 154,
-"best": [
-"Mais de 3,5 gols",
-2.2,
-0.4985,
-0.0967
-],
-"matched": [
-"football-data: Mainz x FC Koln",
-"oddspapi: FSV Mainz x 1. FC Cologne"
-]
-},
 "900211217": {
 "league": "Premiership (Escócia)",
 "game": "Rangers x Hearts",
@@ -1049,10 +949,10 @@
 ],
 "markets_with_odds": 154,
 "best": [
-"St. Johnstone menos de 3,5 escanteios",
-2.5,
-0.431,
-0.0775
+"Vitória Hibernian",
+1.8,
+0.6115,
+0.1007
 ],
 "matched": [
 "football-data: Hibernian x St Johnstone",
@@ -1069,10 +969,10 @@
 ],
 "markets_with_odds": 158,
 "best": [
-"Kilmarnock (empate anula)",
+"Dundee United menos de 5,5 escanteios",
 2.37,
-0.4546,
-0.0775
+0.4511,
+0.0691
 ],
 "matched": [
 "football-data: Dundee United x Kilmarnock",
@@ -1111,8 +1011,8 @@
 "best": [
 "Ajax −1,5",
 2.5,
-0.4187,
-0.0467
+0.418,
+0.0449
 ],
 "matched": [
 "football-data: Go Ahead Eagles x Ajax",
@@ -1132,7 +1032,7 @@
 "FC Groningen (empate anula)",
 1.83,
 0.5724,
-0.0474
+0.0475
 ],
 "matched": [
 "football-data: Cambuur x Groningen",
@@ -1491,8 +1391,8 @@
 "best": [
 "Beşiktaş gols menos de 2,5",
 1.8,
-0.6054,
-0.0897
+0.6048,
+0.0886
 ],
 "matched": [
 "football-data: Besiktas x Rizespor",
@@ -1511,8 +1411,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.08,
-0.4769,
--0.0079
+0.4774,
+-0.0071
 ],
 "matched": [
 "football-data: Samsunspor x Gaziantep",
@@ -1531,8 +1431,8 @@
 "best": [
 "Çorum FK menos de 4,5 escanteios",
 1.9,
-0.5196,
--0.0128
+0.5212,
+-0.0097
 ],
 "matched": [
 "football-data: Genclerbirligi x Corum",
@@ -1551,8 +1451,8 @@
 "best": [
 "Galatasaray menos de 5,5 escanteios",
 2.5,
-0.4253,
-0.0632
+0.4264,
+0.0661
 ],
 "matched": [
 "football-data: Galatasaray x Alanyaspor",
