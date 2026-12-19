@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T01:06:49+00:00",
+"updated": "2026-12-19T01:32:13+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -153,8 +153,8 @@
 "best": [
 "Bournemouth mais de 2,5",
 2.25,
-0.4637,
-0.0433
+0.4636,
+0.043
 ],
 "matched": [
 "football-data: Bournemouth x Coventry",
@@ -891,8 +891,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5324,
-0.0383
+0.5323,
+0.038
 ],
 "matched": [
 "football-data: Genoa x Udinese",
@@ -1671,8 +1671,8 @@
 "best": [
 "RAAL La Louvière mais de 1,5",
 2.5,
-0.4347,
-0.0867
+0.435,
+0.0875
 ],
 "matched": [
 "football-data: Lommel SK x RAAL La Louviere",

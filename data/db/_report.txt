@@ -1,4 +1,4 @@
-2026-12-19T01:05:32+00:00
+2026-12-19T01:30:54+00:00
 Brasileirão Série A: histórico 1520 jogos (+0), mando 1.403, 380 jogos (0 novos), 800 jogadores, xG sim, 0 próximos jogos {}, 189 KB [FotMob: BSD / ?]
 Brasileirão Série B: histórico 1520 jogos (+0), mando 1.416, 384 jogos (0 novos), 803 jogadores, xG sim, 0 próximos jogos {}, 185 KB [FotMob: BSD / ?]
 Premier League: histórico 1520 jogos (+0), mando 1.216, 150 jogos (0 novos), 517 jogadores, xG sim, 16 próximos jogos {'fotmob_predicted': 16}, 171 KB [FotMob: BSD / ?]
@@ -25,5 +25,5 @@ Eliteserien (Noruega): histórico 960 jogos (+0), mando 1.288, 244 jogos (0 novo
 Allsvenskan (Suécia): histórico 960 jogos (+0), mando 1.183, 243 jogos (0 novos), 519 jogadores, xG sim, 0 próximos jogos {}, 140 KB [FotMob: BSD / ?]
 Liga Profesional (Argentina): histórico 1899 jogos (+0), mando 1.279, 255 jogos (0 novos), 862 jogadores, xG sim, 0 próximos jogos {}, 225 KB [FotMob: BSD / ?]
 Liga MX (México): histórico 1344 jogos (+0), mando 1.219, 167 jogos (0 novos), 490 jogadores, xG sim, 0 próximos jogos {}, 143 KB [FotMob: BSD / ?]
-MLS (EUA): histórico 2072 jogos (+0), mando 1.304, 537 jogos (0 novos), 918 jogadores, xG sim, 1 próximos jogos {'confirmed': 1}, 241 KB [FotMob: BSD / ?]
+MLS (EUA): histórico 2072 jogos (+0), mando 1.304, 537 jogos (0 novos), 919 jogadores, xG sim, 1 próximos jogos {'confirmed': 1}, 242 KB [FotMob: BSD / ?]
 J1 League (Japão): histórico 1572 jogos (+0), mando 1.148, 189 jogos (0 novos), 577 jogadores, xG sim, 10 próximos jogos {'fotmob_predicted': 10}, 168 KB [FotMob: BSD / ?]
