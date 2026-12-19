@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T21:51:38+00:00",
+"updated": "2026-12-19T23:09:25+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -340,8 +340,8 @@
 "best": [
 "FC Porto menos de 4,5 escanteios",
 2.5,
-0.4046,
-0.0114
+0.4059,
+0.0148
 ],
 "matched": [
 "football-data: Famalicao x Porto",
@@ -360,8 +360,8 @@
 "best": [
 "Benfica gols menos de 2,5",
 2.5,
-0.4323,
-0.0808
+0.435,
+0.0875
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
@@ -380,8 +380,8 @@
 "best": [
 "Vitória Santa Clara",
 2.35,
-0.4306,
-0.0118
+0.4331,
+0.0179
 ],
 "matched": [
 "football-data: Santa Clara x Guimaraes",
@@ -400,8 +400,8 @@
 "best": [
 "Estrela da Amadora gols menos de 1,5",
 1.72,
-0.611,
-0.0509
+0.607,
+0.044
 ],
 "matched": [
 "football-data: Estrela x Maritimo",
@@ -420,8 +420,8 @@
 "best": [
 "Nacional (empate anula)",
 1.8,
-0.5503,
--0.0095
+0.5523,
+-0.0059
 ],
 "matched": [
 "football-data: Nacional x Moreirense",
@@ -538,10 +538,10 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"PEC Zwolle gols menos de 0,5",
-2.2,
-0.4676,
-0.0288
+"Menos de 4,5 gols",
+1.66,
+0.6216,
+0.0318
 ],
 "matched": [
 "football-data: PSV Eindhoven x Zwolle",
@@ -558,10 +558,10 @@
 ],
 "markets_with_odds": 160,
 "best": [
-"Ajax −1,5",
-2.5,
-0.4377,
-0.0942
+"Vitória Ajax",
+1.62,
+0.6627,
+0.0736
 ],
 "matched": [
 "football-data: Go Ahead Eagles x Ajax",
@@ -580,8 +580,8 @@
 "best": [
 "FC Groningen (empate anula)",
 1.83,
-0.5549,
-0.0155
+0.5548,
+0.0152
 ],
 "matched": [
 "football-data: Cambuur x Groningen",
@@ -600,8 +600,8 @@
 "best": [
 "Feyenoord gols menos de 1,5",
 2.1,
-0.505,
-0.0606
+0.5059,
+0.0625
 ],
 "matched": [
 "football-data: Feyenoord x Twente",
@@ -620,8 +620,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.825,
-0.5632,
-0.0278
+0.5641,
+0.0295
 ],
 "matched": [
 "football-data: Nijmegen x Den Haag",
@@ -780,8 +780,8 @@
 "best": [
 "Kocaelispor +1,5",
 1.61,
-0.689,
-0.1092
+0.6892,
+0.1096
 ],
 "matched": [
 "football-data: Trabzonspor x Kocaelispor",
@@ -869,8 +869,8 @@
 "best": [
 "Menos de 3,5 gols",
 2.0,
-0.5042,
-0.0084
+0.5032,
+0.0065
 ],
 "matched": [
 "football-data: La Coruna x Real Madrid",
@@ -889,8 +889,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.2,
-0.4779,
-0.0515
+0.475,
+0.045
 ],
 "matched": [
 "football-data: Getafe x Levante",
@@ -909,8 +909,8 @@
 "best": [
 "Ambas marcam: sim",
 1.8,
-0.5688,
-0.0239
+0.5651,
+0.0172
 ],
 "matched": [
 "football-data: Alaves x Elche",
@@ -929,8 +929,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5336,
-0.0192
+0.5362,
+0.0241
 ],
 "matched": [
 "football-data: Celta x Ath Madrid",
@@ -949,8 +949,8 @@
 "best": [
 "Málaga gols menos de 0,5",
 2.5,
-0.4411,
-0.1028
+0.4435,
+0.1087
 ],
 "matched": [
 "football-data: Vallecano x Malaga",
