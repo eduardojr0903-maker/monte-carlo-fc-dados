@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-20T16:28:21+00:00",
+"updated": "2026-12-20T19:24:47+00:00",
 "fixtures": {
-"900219838": {
-"league": "Super League (Grécia)",
-"game": "Aris Thessaloniki x AEK Athens",
-"ts": 1797787800,
-"sources": [
-"oddspapi"
-],
-"markets_with_odds": 144,
-"best": [
-"Mais de 2,5 gols",
-2.07,
-0.5246,
-0.0858
-],
-"matched": [
-"oddspapi: Aris Thessaloniki x AEK Athens"
-]
-},
 "900657415": {
 "league": "Eliteserien (Noruega)",
 "game": "HamKam x Kongsvinger",
@@ -31,30 +13,28 @@
 "HamKam gols menos de 1,5",
 2.37,
 0.457,
-0.083
+0.0832
 ],
 "matched": [
 "oddspapi: HamKam x Kongsvinger IL Toppfotball"
 ]
 },
-"900210209": {
-"league": "Serie A (Itália)",
-"game": "Atalanta x Napoli",
-"ts": 1797795900,
+"900215607": {
+"league": "Liga Portugal",
+"game": "Braga x Académico Viseu",
+"ts": 1797965100,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 160,
+"markets_with_odds": 145,
 "best": [
-"Menos de 3,5 gols",
-1.8,
-0.5971,
-0.0748
+"Ambas marcam: sim",
+1.95,
+0.5177,
+0.0095
 ],
 "matched": [
-"football-data: Atalanta x Napoli",
-"oddspapi: Atalanta BC x SSC Napoli"
+"oddspapi: SC Braga x Academico de Viseu FC"
 ]
 },
 "900215604": {
@@ -69,8 +49,8 @@
 "best": [
 "FC Porto menos de 4,5 escanteios",
 2.5,
-0.4059,
-0.0148
+0.4037,
+0.0092
 ],
 "matched": [
 "football-data: Famalicao x Porto",
@@ -89,8 +69,8 @@
 "best": [
 "Benfica gols menos de 2,5",
 2.5,
-0.4445,
-0.1114
+0.4499,
+0.1248
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
@@ -107,114 +87,14 @@
 ],
 "markets_with_odds": 146,
 "best": [
-"Santa Clara (empate anula)",
-1.72,
-0.5947,
-0.0229
+"Menos de 2,5 gols",
+1.7,
+0.6079,
+0.0334
 ],
 "matched": [
 "football-data: Santa Clara x Guimaraes",
 "oddspapi: Santa Clara Azores x Vitoria SC Guimaraes"
-]
-},
-"900215601": {
-"league": "Liga Portugal",
-"game": "Estrela da Amadora x Marítimo",
-"ts": 1797789600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 146,
-"best": [
-"Marítimo (empate anula)",
-2.5,
-0.4542,
-0.1355
-],
-"matched": [
-"football-data: Estrela x Maritimo",
-"oddspapi: Estrela Amadora x Maritimo Madeira"
-]
-},
-"900213790": {
-"league": "Bundesliga",
-"game": "Schalke 04 x M'gladbach",
-"ts": 1797791400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 152,
-"best": [
-"M'gladbach mais de 1,5",
-2.2,
-0.5219,
-0.1482
-],
-"matched": [
-"football-data: Schalke 04 x M'gladbach",
-"oddspapi: Schalke 04 x Borussia Monchengladbach"
-]
-},
-"900210949": {
-"league": "Eredivisie",
-"game": "PSV Eindhoven x PEC Zwolle",
-"ts": 1797793200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 156,
-"best": [
-"Menos de 4,5 gols",
-1.66,
-0.6217,
-0.0321
-],
-"matched": [
-"football-data: PSV Eindhoven x Zwolle",
-"oddspapi: PSV Eindhoven x PEC Zwolle"
-]
-},
-"900212845": {
-"league": "Pro League (Bélgica)",
-"game": "Westerlo x Gent",
-"ts": 1797790500,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 150,
-"best": [
-"Westerlo com mais escanteios",
-2.2,
-0.5019,
-0.1041
-],
-"matched": [
-"football-data: Westerlo x Gent",
-"oddspapi: KVC Westerlo x KAA Gent"
-]
-},
-"900212849": {
-"league": "Pro League (Bélgica)",
-"game": "Union St.Gilloise x Club Brugge",
-"ts": 1797787800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 156,
-"best": [
-"Club Brugge gols menos de 1,5",
-1.8,
-0.5781,
-0.0406
-],
-"matched": [
-"football-data: St. Gilloise x Club Brugge",
-"oddspapi: Union Saint-Gilloise x Club Brugge"
 ]
 },
 "900216090": {
@@ -229,8 +109,8 @@
 "best": [
 "Kocaelispor +1,5",
 1.61,
-0.6882,
-0.1081
+0.6846,
+0.1023
 ],
 "matched": [
 "football-data: Trabzonspor x Kocaelispor",
@@ -245,66 +125,6 @@
 "markets_with_odds": 0,
 "best": null,
 "matched": []
-},
-"900215683": {
-"league": "La Liga",
-"game": "Deportivo A Coruña x Real Madrid",
-"ts": 1797796800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 157,
-"best": [
-"Menos de 3,5 gols",
-1.975,
-0.5075,
-0.0022
-],
-"matched": [
-"football-data: La Coruna x Real Madrid",
-"oddspapi: RC Deportivo de A Coruna x Real Madrid"
-]
-},
-"900215685": {
-"league": "La Liga",
-"game": "Getafe x Levante",
-"ts": 1797787800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 149,
-"best": [
-"Mais de 2,5 gols",
-2.2,
-0.4763,
-0.0478
-],
-"matched": [
-"football-data: Getafe x Levante",
-"oddspapi: Getafe CF x Levante UD"
-]
-},
-"900215682": {
-"league": "La Liga",
-"game": "Deportivo Alavés x Elche",
-"ts": 1797787800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 151,
-"best": [
-"Vitória Deportivo Alavés",
-1.8,
-0.6092,
-0.0966
-],
-"matched": [
-"football-data: Alaves x Elche",
-"oddspapi: Deportivo Alaves x Elche CF"
-]
 }
 }
 }
