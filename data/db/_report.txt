@@ -1,4 +1,4 @@
-2026-12-20T00:15:14+00:00
+2026-12-20T02:00:03+00:00
 Brasileirão Série A: histórico 1520 jogos (+0), mando 1.403, 380 jogos (0 novos), 800 jogadores, xG sim, 0 próximos jogos {}, 189 KB [FotMob: BSD / ?]
 Brasileirão Série B: histórico 1520 jogos (+0), mando 1.416, 384 jogos (0 novos), 803 jogadores, xG sim, 0 próximos jogos {}, 185 KB [FotMob: BSD / ?]
 Premier League: histórico 1520 jogos (+0), mando 1.222, 155 jogos (0 novos), 523 jogadores, xG sim, 14 próximos jogos {'fotmob_predicted': 14}, 169 KB [FotMob: BSD / ?]
