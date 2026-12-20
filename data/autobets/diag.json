@@ -1,26 +1,6 @@
 {
-"updated": "2026-12-20T14:37:08+00:00",
+"updated": "2026-12-20T16:28:21+00:00",
 "fixtures": {
-"900209685": {
-"league": "Premier League",
-"game": "Arsenal x Man United",
-"ts": 1797784200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 153,
-"best": [
-"Arsenal menos de 5,5 escanteios",
-2.25,
-0.4514,
-0.0157
-],
-"matched": [
-"football-data: Arsenal x Man United",
-"oddspapi: Arsenal FC x Manchester United"
-]
-},
 "900219838": {
 "league": "Super League (Grécia)",
 "game": "Aris Thessaloniki x AEK Athens",
@@ -30,32 +10,13 @@
 ],
 "markets_with_odds": 144,
 "best": [
-"Vitória AEK Athens",
-1.71,
-0.6265,
-0.0714
+"Mais de 2,5 gols",
+2.07,
+0.5246,
+0.0858
 ],
 "matched": [
 "oddspapi: Aris Thessaloniki x AEK Athens"
-]
-},
-"900219841": {
-"league": "Super League (Grécia)",
-"game": "OFI Crete x Kalamata",
-"ts": 1797784200,
-"sources": [
-"football-data"
-],
-"markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-1.85,
-0.5386,
--0.0037
-],
-"matched": [
-"football-data: OFI Crete x Kalamata",
-"oddspapi: OFI Crete x PAE PS Kalamata"
 ]
 },
 "900657415": {
@@ -69,8 +30,8 @@
 "best": [
 "HamKam gols menos de 1,5",
 2.37,
-0.4568,
-0.0826
+0.457,
+0.083
 ],
 "matched": [
 "oddspapi: HamKam x Kongsvinger IL Toppfotball"
@@ -88,32 +49,12 @@
 "best": [
 "Menos de 3,5 gols",
 1.8,
-0.5976,
-0.0757
+0.5971,
+0.0748
 ],
 "matched": [
 "football-data: Atalanta x Napoli",
 "oddspapi: Atalanta BC x SSC Napoli"
-]
-},
-"900210212": {
-"league": "Serie A (Itália)",
-"game": "Genoa x Udinese",
-"ts": 1797786000,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 144,
-"best": [
-"Ambas marcam: sim",
-1.95,
-0.5315,
-0.0364
-],
-"matched": [
-"football-data: Genoa x Udinese",
-"oddspapi: Genoa CFC x Udinese Calcio"
 ]
 },
 "900215604": {
@@ -216,26 +157,6 @@
 "oddspapi: Schalke 04 x Borussia Monchengladbach"
 ]
 },
-"900213785": {
-"league": "Bundesliga",
-"game": "Union Berlin x Hoffenheim",
-"ts": 1797784200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 154,
-"best": [
-"Hoffenheim menos de 5,5 escanteios",
-1.83,
-0.5661,
-0.036
-],
-"matched": [
-"football-data: Union Berlin x Hoffenheim",
-"oddspapi: Union Berlin x TSG Hoffenheim"
-]
-},
 "900210949": {
 "league": "Eredivisie",
 "game": "PSV Eindhoven x PEC Zwolle",
@@ -248,32 +169,12 @@
 "best": [
 "Menos de 4,5 gols",
 1.66,
-0.6182,
-0.0262
+0.6217,
+0.0321
 ],
 "matched": [
 "football-data: PSV Eindhoven x Zwolle",
 "oddspapi: PSV Eindhoven x PEC Zwolle"
-]
-},
-"900210947": {
-"league": "Eredivisie",
-"game": "Go Ahead Eagles x Ajax",
-"ts": 1797781500,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 156,
-"best": [
-"Ajax menos de 5,5 escanteios",
-2.0,
-0.5159,
-0.0318
-],
-"matched": [
-"football-data: Go Ahead Eagles x Ajax",
-"oddspapi: Go Ahead Eagles x Ajax Amsterdam"
 ]
 },
 "900212845": {
@@ -308,8 +209,8 @@
 "best": [
 "Club Brugge gols menos de 1,5",
 1.8,
-0.5797,
-0.0434
+0.5781,
+0.0406
 ],
 "matched": [
 "football-data: St. Gilloise x Club Brugge",
@@ -328,32 +229,12 @@
 "best": [
 "Kocaelispor +1,5",
 1.61,
-0.6896,
-0.1102
+0.6882,
+0.1081
 ],
 "matched": [
 "football-data: Trabzonspor x Kocaelispor",
 "oddspapi: Trabzonspor x Kocaelispor"
-]
-},
-"900216084": {
-"league": "Süper Lig (Turquia)",
-"game": "Beşiktaş x Rizespor",
-"ts": 1797782400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 149,
-"best": [
-"Beşiktaş gols menos de 2,5",
-1.72,
-0.6184,
-0.0637
-],
-"matched": [
-"football-data: Besiktas x Rizespor",
-"oddspapi: Besiktas Istanbul x Caykur Rizespor"
 ]
 },
 "900215680": {
@@ -377,8 +258,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.975,
-0.5069,
-0.0012
+0.5075,
+0.0022
 ],
 "matched": [
 "football-data: La Coruna x Real Madrid",
@@ -395,10 +276,10 @@
 ],
 "markets_with_odds": 149,
 "best": [
-"Getafe mais de 1,5",
-2.5,
-0.4288,
-0.0721
+"Mais de 2,5 gols",
+2.2,
+0.4763,
+0.0478
 ],
 "matched": [
 "football-data: Getafe x Levante",
@@ -415,10 +296,10 @@
 ],
 "markets_with_odds": 151,
 "best": [
-"Deportivo Alavés mais de 1,5",
+"Vitória Deportivo Alavés",
 1.8,
-0.5604,
-0.0087
+0.6092,
+0.0966
 ],
 "matched": [
 "football-data: Alaves x Elche",
