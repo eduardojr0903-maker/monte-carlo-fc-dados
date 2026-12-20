@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T05:49:40+00:00",
+"updated": "2026-12-20T08:11:12+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -73,8 +73,8 @@
 "best": [
 "Brighton mais de 2,5",
 2.1,
-0.5334,
-0.12
+0.5338,
+0.1211
 ],
 "matched": [
 "football-data: Brighton x Ipswich",
@@ -112,7 +112,7 @@
 "Mais de 2,5 gols",
 1.85,
 0.5386,
--0.0035
+-0.0037
 ],
 "matched": [
 "football-data: OFI Crete x Kalamata",
@@ -420,8 +420,8 @@
 "best": [
 "Nacional (empate anula)",
 1.8,
-0.5523,
--0.0059
+0.5524,
+-0.0057
 ],
 "matched": [
 "football-data: Nacional x Moreirense",
@@ -561,7 +561,7 @@
 "Vitória Ajax",
 1.62,
 0.6602,
-0.0696
+0.0695
 ],
 "matched": [
 "football-data: Go Ahead Eagles x Ajax",
@@ -580,8 +580,8 @@
 "best": [
 "FC Groningen (empate anula)",
 1.83,
-0.5548,
-0.0154
+0.5547,
+0.0151
 ],
 "matched": [
 "football-data: Cambuur x Groningen",
@@ -740,8 +740,8 @@
 "best": [
 "Vitória Darmstadt",
 2.2,
-0.4557,
-0.0025
+0.456,
+0.0033
 ],
 "matched": [
 "football-data: Darmstadt x Greuther Furth",
@@ -800,8 +800,8 @@
 "best": [
 "Beşiktaş gols menos de 2,5",
 1.8,
-0.6098,
-0.0976
+0.6096,
+0.0972
 ],
 "matched": [
 "football-data: Besiktas x Rizespor",
@@ -840,8 +840,8 @@
 "best": [
 "Çorum FK menos de 4,5 escanteios",
 1.9,
-0.5172,
--0.0174
+0.5173,
+-0.0172
 ],
 "matched": [
 "football-data: Genclerbirligi x Corum",
