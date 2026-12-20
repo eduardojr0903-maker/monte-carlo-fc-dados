@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T23:09:25+00:00",
+"updated": "2026-12-20T00:16:09+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -33,8 +33,8 @@
 "best": [
 "Sunderland mais de 1,5",
 2.2,
-0.4821,
-0.0606
+0.4822,
+0.0608
 ],
 "matched": [
 "football-data: Sunderland x Crystal Palace",
@@ -220,8 +220,8 @@
 "best": [
 "Lugano mais de 2,5",
 2.5,
-0.4309,
-0.0772
+0.4303,
+0.0756
 ],
 "matched": [
 "football-data: Vaduz x Lugano",
@@ -360,8 +360,8 @@
 "best": [
 "Benfica gols menos de 2,5",
 2.5,
-0.435,
-0.0875
+0.4349,
+0.0874
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
@@ -480,8 +480,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.37,
-0.4483,
-0.0624
+0.4495,
+0.0653
 ],
 "matched": [
 "football-data: Freiburg x Stuttgart",
