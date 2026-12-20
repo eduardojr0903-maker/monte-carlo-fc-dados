@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T02:01:12+00:00",
+"updated": "2026-12-20T05:49:40+00:00",
 "fixtures": {
 "900209685": {
 "league": "Premier League",
@@ -33,8 +33,8 @@
 "best": [
 "Sunderland mais de 1,5",
 2.2,
-0.4822,
-0.0608
+0.4851,
+0.0672
 ],
 "matched": [
 "football-data: Sunderland x Crystal Palace",
@@ -51,10 +51,10 @@
 ],
 "markets_with_odds": 144,
 "best": [
-"Nottm Forest mais de 1,5",
-2.2,
-0.4762,
-0.0476
+"Ambas marcam: sim",
+1.8,
+0.5649,
+0.0168
 ],
 "matched": [
 "football-data: Nott'm Forest x Everton",
@@ -71,10 +71,10 @@
 ],
 "markets_with_odds": 145,
 "best": [
-"Mais de 3,5 gols",
-2.37,
-0.453,
-0.0735
+"Brighton mais de 2,5",
+2.1,
+0.5334,
+0.12
 ],
 "matched": [
 "football-data: Brighton x Ipswich",
@@ -131,8 +131,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.66,
-0.6219,
-0.0324
+0.6192,
+0.0279
 ],
 "matched": [
 "football-data: Panathinaikos x Iraklis",
@@ -200,8 +200,8 @@
 "best": [
 "Sion menos de 4,5 escanteios",
 2.25,
-0.4616,
-0.0387
+0.4607,
+0.0367
 ],
 "matched": [
 "football-data: Thun x Sion",
@@ -240,8 +240,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.2,
-0.4841,
-0.0651
+0.4799,
+0.0559
 ],
 "matched": [
 "football-data: Atalanta x Napoli",
@@ -318,10 +318,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Mais de 2,5 gols",
-1.91,
-0.5506,
-0.0517
+"Total menos de 10,5 escanteios",
+1.61,
+0.6558,
+0.0559
 ],
 "matched": [
 "football-data: Fiorentina x Bologna",
@@ -360,8 +360,8 @@
 "best": [
 "Benfica gols menos de 2,5",
 2.5,
-0.4353,
-0.0882
+0.4444,
+0.1111
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
@@ -460,8 +460,8 @@
 "best": [
 "Hoffenheim menos de 5,5 escanteios",
 1.83,
-0.5662,
-0.0361
+0.5661,
+0.036
 ],
 "matched": [
 "football-data: Union Berlin x Hoffenheim",
@@ -500,8 +500,8 @@
 "best": [
 "Rangers menos de 6,5 escanteios",
 2.0,
-0.5246,
-0.0492
+0.5264,
+0.0528
 ],
 "matched": [
 "football-data: Rangers x Hearts",
@@ -560,8 +560,8 @@
 "best": [
 "Vitória Ajax",
 1.62,
-0.6627,
-0.0736
+0.6602,
+0.0696
 ],
 "matched": [
 "football-data: Go Ahead Eagles x Ajax",
@@ -580,8 +580,8 @@
 "best": [
 "FC Groningen (empate anula)",
 1.83,
-0.5547,
-0.0151
+0.5548,
+0.0154
 ],
 "matched": [
 "football-data: Cambuur x Groningen",
@@ -680,8 +680,8 @@
 "best": [
 "Kortrijk gols menos de 0,5",
 2.5,
-0.4293,
-0.0733
+0.412,
+0.03
 ],
 "matched": [
 "football-data: St Truiden x Kortrijk",
@@ -869,8 +869,8 @@
 "best": [
 "Menos de 3,5 gols",
 2.0,
-0.5032,
-0.0065
+0.5042,
+0.0084
 ],
 "matched": [
 "football-data: La Coruna x Real Madrid",
@@ -887,10 +887,10 @@
 ],
 "markets_with_odds": 144,
 "best": [
-"Mais de 2,5 gols",
-2.2,
-0.475,
-0.045
+"Getafe mais de 1,5",
+2.5,
+0.4288,
+0.0721
 ],
 "matched": [
 "football-data: Getafe x Levante",
@@ -949,8 +949,8 @@
 "best": [
 "Málaga gols menos de 0,5",
 2.5,
-0.4435,
-0.1087
+0.4418,
+0.1044
 ],
 "matched": [
 "football-data: Vallecano x Malaga",
