@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T19:24:47+00:00",
+"updated": "2026-12-20T20:24:07+00:00",
 "fixtures": {
 "900657415": {
 "league": "Eliteserien (Noruega)",
@@ -30,8 +30,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5177,
-0.0095
+0.5165,
+0.0071
 ],
 "matched": [
 "oddspapi: SC Braga x Academico de Viseu FC"
@@ -49,8 +49,8 @@
 "best": [
 "FC Porto menos de 4,5 escanteios",
 2.5,
-0.4037,
-0.0092
+0.4069,
+0.0171
 ],
 "matched": [
 "football-data: Famalicao x Porto",
@@ -69,32 +69,12 @@
 "best": [
 "Benfica gols menos de 2,5",
 2.5,
-0.4499,
-0.1248
+0.4471,
+0.1177
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
 "oddspapi: Rio Ave FC x SL Benfica"
-]
-},
-"900215606": {
-"league": "Liga Portugal",
-"game": "Santa Clara x Vitória de Guimarães",
-"ts": 1797798600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 146,
-"best": [
-"Menos de 2,5 gols",
-1.7,
-0.6079,
-0.0334
-],
-"matched": [
-"football-data: Santa Clara x Guimaraes",
-"oddspapi: Santa Clara Azores x Vitoria SC Guimaraes"
 ]
 },
 "900216090": {
