@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T20:24:07+00:00",
+"updated": "2026-12-20T23:34:28+00:00",
 "fixtures": {
 "900657415": {
 "league": "Eliteserien (Noruega)",
@@ -12,11 +12,29 @@
 "best": [
 "HamKam gols menos de 1,5",
 2.37,
-0.457,
-0.0832
+0.4576,
+0.0846
 ],
 "matched": [
 "oddspapi: HamKam x Kongsvinger IL Toppfotball"
+]
+},
+"900215608": {
+"league": "Liga Portugal",
+"game": "Sporting CP x Estoril",
+"ts": 1797972300,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"Menos de 3,5 gols",
+1.9,
+0.5672,
+0.0776
+],
+"matched": [
+"oddspapi: Sporting CP x Estoril Praia"
 ]
 },
 "900215607": {
@@ -30,8 +48,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5165,
-0.0071
+0.518,
+0.0101
 ],
 "matched": [
 "oddspapi: SC Braga x Academico de Viseu FC"
@@ -49,8 +67,8 @@
 "best": [
 "FC Porto menos de 4,5 escanteios",
 2.5,
-0.4069,
-0.0171
+0.4064,
+0.0161
 ],
 "matched": [
 "football-data: Famalicao x Porto",
@@ -69,8 +87,8 @@
 "best": [
 "Benfica gols menos de 2,5",
 2.5,
-0.4471,
-0.1177
+0.4478,
+0.1196
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
@@ -89,8 +107,8 @@
 "best": [
 "Kocaelispor +1,5",
 1.61,
-0.6846,
-0.1023
+0.685,
+0.1028
 ],
 "matched": [
 "football-data: Trabzonspor x Kocaelispor",
