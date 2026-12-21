@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:12:20+00:00",
+"updated": "2026-12-21T16:23:53+00:00",
 "fixtures": {
 "900209689": {
 "league": "Premier League",
@@ -21,24 +21,6 @@
 "oddspapi: Chelsea FC x Aston Villa"
 ]
 },
-"900657415": {
-"league": "Eliteserien (Noruega)",
-"game": "HamKam x Kongsvinger",
-"ts": 1797872400,
-"sources": [
-"oddspapi"
-],
-"markets_with_odds": 111,
-"best": [
-"1º tempo mais de 4,5 escanteios",
-1.61,
-0.6021,
--0.0306
-],
-"matched": [
-"oddspapi: HamKam x Kongsvinger IL Toppfotball"
-]
-},
 "900215608": {
 "league": "Liga Portugal",
 "game": "Sporting CP x Estoril",
@@ -48,10 +30,10 @@
 ],
 "markets_with_odds": 153,
 "best": [
-"Menos de 3,5 gols",
-1.9,
-0.5759,
-0.0941
+"Sporting CP gols menos de 2,5",
+2.1,
+0.4994,
+0.0487
 ],
 "matched": [
 "oddspapi: Sporting CP x Estoril Praia"
@@ -113,26 +95,6 @@
 "matched": [
 "football-data: Rio Ave x Benfica",
 "oddspapi: Rio Ave FC x SL Benfica"
-]
-},
-"900216090": {
-"league": "Süper Lig (Turquia)",
-"game": "Trabzonspor x Kocaelispor",
-"ts": 1797872400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 145,
-"best": [
-"Kocaelispor ou empate",
-2.5,
-0.4572,
-0.143
-],
-"matched": [
-"football-data: Trabzonspor x Kocaelispor",
-"oddspapi: Trabzonspor x Kocaelispor"
 ]
 },
 "900215680": {
