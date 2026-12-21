@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T22:42:21+00:00",
+"updated": "2026-12-21T23:21:16+00:00",
 "fixtures": {
 "900656643": {
 "league": "Super League (Grécia)",
@@ -21,8 +21,8 @@
 "best": [
 "Sporting CP gols menos de 2,5",
 2.1,
-0.4952,
-0.0399
+0.4967,
+0.0431
 ],
 "matched": [
 "oddspapi: Sporting CP x Estoril Praia"
@@ -39,8 +39,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5323,
-0.0379
+0.5308,
+0.035
 ],
 "matched": [
 "oddspapi: SC Braga x Academico de Viseu FC"
