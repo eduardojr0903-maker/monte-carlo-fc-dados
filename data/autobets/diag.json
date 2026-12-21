@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T00:00:12+00:00",
+"updated": "2026-12-21T05:37:01+00:00",
 "fixtures": {
 "900657415": {
 "league": "Eliteserien (Noruega)",
@@ -12,8 +12,8 @@
 "best": [
 "HamKam gols menos de 1,5",
 2.37,
-0.4576,
-0.0846
+0.4569,
+0.0829
 ],
 "matched": [
 "oddspapi: HamKam x Kongsvinger IL Toppfotball"
@@ -48,8 +48,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.518,
-0.0101
+0.5186,
+0.0113
 ],
 "matched": [
 "oddspapi: SC Braga x Academico de Viseu FC"
@@ -67,8 +67,8 @@
 "best": [
 "FC Porto menos de 4,5 escanteios",
 2.5,
-0.4064,
-0.0161
+0.4069,
+0.0171
 ],
 "matched": [
 "football-data: Famalicao x Porto",
@@ -87,8 +87,8 @@
 "best": [
 "Benfica gols menos de 2,5",
 2.5,
-0.4478,
-0.1196
+0.4471,
+0.1177
 ],
 "matched": [
 "football-data: Rio Ave x Benfica",
