@@ -1,25 +1,14 @@
 {
-"updated": "2026-12-21T16:23:53+00:00",
+"updated": "2026-12-21T22:42:21+00:00",
 "fixtures": {
-"900209689": {
-"league": "Premier League",
-"game": "Chelsea x Aston Villa",
-"ts": 1797883200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 158,
-"best": [
-"Aston Villa (empate anula)",
-2.5,
-0.4196,
-0.049
-],
-"matched": [
-"football-data: Chelsea x Aston Villa",
-"oddspapi: Chelsea FC x Aston Villa"
-]
+"900656643": {
+"league": "Super League (Grécia)",
+"game": "Olympiacos x AEK Athens",
+"ts": 1798048800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "900215608": {
 "league": "Liga Portugal",
@@ -32,8 +21,8 @@
 "best": [
 "Sporting CP gols menos de 2,5",
 2.1,
-0.4994,
-0.0487
+0.4952,
+0.0399
 ],
 "matched": [
 "oddspapi: Sporting CP x Estoril Praia"
@@ -50,61 +39,12 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5304,
-0.0343
+0.5323,
+0.0379
 ],
 "matched": [
 "oddspapi: SC Braga x Academico de Viseu FC"
 ]
-},
-"900215604": {
-"league": "Liga Portugal",
-"game": "Famalicão x FC Porto",
-"ts": 1797885900,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 145,
-"best": [
-"FC Porto menos de 5,5 escanteios",
-1.9,
-0.5403,
-0.0266
-],
-"matched": [
-"football-data: Famalicao x Porto",
-"oddspapi: FC Famalicao x FC Porto"
-]
-},
-"900215605": {
-"league": "Liga Portugal",
-"game": "Rio Ave x Benfica",
-"ts": 1797878700,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 151,
-"best": [
-"Benfica gols menos de 3,5",
-1.72,
-0.6391,
-0.0992
-],
-"matched": [
-"football-data: Rio Ave x Benfica",
-"oddspapi: Rio Ave FC x SL Benfica"
-]
-},
-"900215680": {
-"league": "La Liga",
-"game": "Athletic Club x Real Betis",
-"ts": 1797883200,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
 }
 }
 }
