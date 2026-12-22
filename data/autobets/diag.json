@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T12:15:32+00:00",
+"updated": "2026-12-22T19:21:43+00:00",
 "fixtures": {
 "900656643": {
 "league": "Super League (Grécia)",
@@ -13,8 +13,8 @@
 "best": [
 "Total menos de 8,5 escanteios",
 2.37,
-0.4328,
-0.0257
+0.4329,
+0.026
 ],
 "matched": [
 "football-data: Olympiakos x AEK",
@@ -39,26 +39,6 @@
 "matched": [
 "football-data: Sp Lisbon x Estoril",
 "oddspapi: Sporting CP x Estoril Praia"
-]
-},
-"900215607": {
-"league": "Liga Portugal",
-"game": "Braga x Académico Viseu",
-"ts": 1797965100,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 145,
-"best": [
-"Braga gols menos de 1,5",
-2.5,
-0.395,
--0.0126
-],
-"matched": [
-"football-data: Sp Braga x Academico Viseu",
-"oddspapi: SC Braga x Academico de Viseu FC"
 ]
 }
 }
