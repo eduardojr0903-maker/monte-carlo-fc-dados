@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T06:42:19+00:00",
+"updated": "2026-12-23T13:48:04+00:00",
 "fixtures": {
 "900656643": {
 "league": "Super League (Grécia)",
@@ -11,10 +11,10 @@
 ],
 "markets_with_odds": 149,
 "best": [
-"Total menos de 8,5 escanteios",
-2.37,
-0.4321,
-0.0242
+"AEK Athens menos de 3,5 escanteios",
+2.0,
+0.5063,
+0.0126
 ],
 "matched": [
 "football-data: Olympiakos x AEK",
