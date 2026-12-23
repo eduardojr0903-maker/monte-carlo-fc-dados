@@ -1,25 +1,4 @@
 {
-"updated": "2026-12-23T14:31:24+00:00",
-"fixtures": {
-"900656643": {
-"league": "Super League (Grécia)",
-"game": "Olympiacos x AEK Athens",
-"ts": 1798048800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 149,
-"best": [
-"AEK Athens menos de 3,5 escanteios",
-2.0,
-0.5063,
-0.0126
-],
-"matched": [
-"football-data: Olympiakos x AEK",
-"oddspapi: Olympiacos Piraeus x AEK Athens"
-]
-}
-}
+"updated": "2026-12-23T20:02:29+00:00",
+"fixtures": {}
 }
