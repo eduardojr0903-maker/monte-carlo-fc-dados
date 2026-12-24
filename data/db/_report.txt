@@ -1,7 +1,7 @@
-2026-12-23T20:19:49+00:00
+2026-12-24T00:23:12+00:00
 Brasileirão Série A: histórico 1520 jogos (+0), mando 1.403, 380 jogos (0 novos), 800 jogadores, xG sim, 0 próximos jogos {}, 189 KB [FotMob: BSD / ?]
 Brasileirão Série B: histórico 1520 jogos (+0), mando 1.416, 384 jogos (0 novos), 803 jogadores, xG sim, 0 próximos jogos {}, 185 KB [FotMob: BSD / ?]
-Premier League: histórico 1520 jogos (+0), mando 1.225, 160 jogos (0 novos), 523 jogadores, xG sim, 20 próximos jogos {'fotmob_predicted': 20}, 176 KB [FotMob: BSD / ?]
+Premier League: histórico 1520 jogos (+0), mando 1.225, 160 jogos (0 novos), 526 jogadores, xG sim, 20 próximos jogos {'fotmob_predicted': 20}, 178 KB [FotMob: BSD / ?]
 La Liga: histórico 1520 jogos (+0), mando 1.252, 172 jogos (0 novos), 514 jogadores, xG sim, 0 próximos jogos {}, 149 KB [FotMob: BSD / ?]
 Serie A (Itália): histórico 1521 jogos (+0), mando 1.145, 160 jogos (0 novos), 525 jogadores, xG sim, 0 próximos jogos {}, 142 KB [FotMob: BSD / ?]
 Bundesliga: histórico 1224 jogos (+0), mando 1.273, 126 jogos (0 novos), 441 jogadores, xG sim, 0 próximos jogos {}, 127 KB [FotMob: BSD / ?]
@@ -19,7 +19,7 @@ Ligue 2: histórico 1371 jogos (+0), mando 1.147, 135 jogos (0 novos), 466 jogad
 Bundesliga (Áustria): histórico 780 jogos (+0), mando 1.221, 96 jogos (0 novos), 302 jogadores, xG sim, 0 próximos jogos {}, 88 KB [FotMob: BSD / ?]
 Super League (Suíça): histórico 864 jogos (+0), mando 1.178, 107 jogos (0 novos), 315 jogadores, xG sim, 0 próximos jogos {}, 90 KB [FotMob: BSD / ?]
 Superliga (Dinamarca): histórico 772 jogos (+0), mando 1.191, 102 jogos (0 novos), 327 jogadores, xG sim, 0 próximos jogos {}, 93 KB [FotMob: BSD / ?]
-Super League (Grécia): histórico 952 jogos (+0), mando 1.363, 105 jogos (1 novos), 378 jogadores, xG sim, 0 próximos jogos {}, 104 KB [FotMob: BSD / ?]
+Super League (Grécia): histórico 952 jogos (+0), mando 1.363, 105 jogos (0 novos), 378 jogadores, xG sim, 0 próximos jogos {}, 104 KB [FotMob: BSD / ?]
 Ekstraklasa (Polônia): histórico 1224 jogos (+0), mando 1.229, 162 jogos (0 novos), 460 jogadores, xG sim, 0 próximos jogos {}, 133 KB [FotMob: BSD / ?]
 Eliteserien (Noruega): histórico 960 jogos (+0), mando 1.289, 245 jogos (0 novos), 550 jogadores, xG sim, 0 próximos jogos {}, 134 KB [FotMob: BSD / ?]
 Allsvenskan (Suécia): histórico 960 jogos (+0), mando 1.183, 243 jogos (0 novos), 519 jogadores, xG sim, 0 próximos jogos {}, 140 KB [FotMob: BSD / ?]
