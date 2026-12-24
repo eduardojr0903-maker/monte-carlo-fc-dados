@@ -1,6 +1,46 @@
 {
-"updated": "2026-12-24T16:02:56+00:00",
+"updated": "2026-12-24T21:23:59+00:00",
 "fixtures": {
+"900209703": {
+"league": "Premier League",
+"game": "Newcastle x Man City",
+"ts": 1798315200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 156,
+"best": [
+"Vitória Man City",
+1.85,
+0.5657,
+0.0466
+],
+"matched": [
+"football-data: Newcastle x Man City",
+"oddspapi: Newcastle United x Manchester City"
+]
+},
+"900209700": {
+"league": "Premier League",
+"game": "Hull x Liverpool",
+"ts": 1798306200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 153,
+"best": [
+"Menos de 2,5 gols",
+2.38,
+0.4169,
+-0.0079
+],
+"matched": [
+"football-data: Hull x Liverpool",
+"oddspapi: Hull City x Liverpool FC"
+]
+},
 "900209704": {
 "league": "Premier League",
 "game": "Tottenham x Bournemouth",
@@ -13,8 +53,8 @@
 "best": [
 "Bournemouth (empate anula)",
 2.2,
-0.4636,
-0.02
+0.4631,
+0.0189
 ],
 "matched": [
 "football-data: Tottenham x Bournemouth",
@@ -33,8 +73,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.5,
-0.411,
-0.0275
+0.4105,
+0.0263
 ],
 "matched": [
 "football-data: Ipswich x Brentford",
@@ -73,8 +113,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5342,
-0.0417
+0.5339,
+0.0412
 ],
 "matched": [
 "football-data: Everton x Sunderland",
@@ -113,8 +153,8 @@
 "best": [
 "Wolves mais de 6,5 escanteios",
 2.0,
-0.5235,
-0.0469
+0.5233,
+0.0466
 ],
 "matched": [
 "football-data: Wolves x Swansea",
@@ -133,8 +173,8 @@
 "best": [
 "Total mais de 10,5 escanteios",
 2.25,
-0.4492,
-0.0106
+0.4496,
+0.0116
 ],
 "matched": [
 "football-data: West Ham x Norwich",
@@ -173,8 +213,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.1,
-0.4957,
-0.0409
+0.482,
+0.0122
 ],
 "matched": [
 "football-data: QPR x Bristol City",
@@ -213,8 +253,8 @@
 "best": [
 "Total mais de 10,5 escanteios",
 2.5,
-0.4235,
-0.0587
+0.4241,
+0.0604
 ],
 "matched": [
 "football-data: Portsmouth x Watford",
@@ -233,8 +273,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.2,
-0.4702,
-0.0345
+0.4703,
+0.0347
 ],
 "matched": [
 "football-data: Lincoln x West Brom",
@@ -253,8 +293,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.73,
-0.5808,
-0.0048
+0.5812,
+0.0054
 ],
 "matched": [
 "football-data: Charlton x Southampton",
@@ -333,12 +373,32 @@
 "best": [
 "Mais de 2,5 gols",
 1.67,
-0.6224,
-0.0395
+0.6225,
+0.0396
 ],
 "matched": [
 "football-data: Bolton x Burnley",
 "oddspapi: Bolton Wanderers x Burnley FC"
+]
+},
+"900211223": {
+"league": "Premiership (Escócia)",
+"game": "Kilmarnock x Rangers",
+"ts": 1798307100,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 155,
+"best": [
+"Mais de 3,5 gols",
+2.1,
+0.5125,
+0.0763
+],
+"matched": [
+"football-data: Kilmarnock x Rangers",
+"oddspapi: Kilmarnock FC x Glasgow Rangers"
 ]
 },
 "900211224": {
@@ -393,8 +453,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5803,
-0.0446
+0.5807,
+0.0453
 ],
 "matched": [
 "football-data: Dundee x St Mirren",
@@ -421,6 +481,66 @@
 "oddspapi: Celtic Glasgow x Motherwell FC"
 ]
 },
+"900212861": {
+"league": "Pro League (Bélgica)",
+"game": "Standard Liège x Union St.Gilloise",
+"ts": 1798314300,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 149,
+"best": [
+"Total menos de 9,5 escanteios",
+2.1,
+0.4678,
+-0.0177
+],
+"matched": [
+"football-data: Standard x St. Gilloise",
+"oddspapi: Standard Liege x Union Saint-Gilloise"
+]
+},
+"900212859": {
+"league": "Pro League (Bélgica)",
+"game": "RAAL La Louvière x SK Beveren",
+"ts": 1798314300,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"RAAL La Louvière mais de 1,5",
+2.5,
+0.4196,
+0.049
+],
+"matched": [
+"football-data: RAAL La Louviere x Beveren",
+"oddspapi: RAAL La Louviere x SK Beveren"
+]
+},
+"900212858": {
+"league": "Pro League (Bélgica)",
+"game": "OH Leuven x Westerlo",
+"ts": 1798305300,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 154,
+"best": [
+"Westerlo mais de 5,5 escanteios",
+2.37,
+0.4192,
+-0.0065
+],
+"matched": [
+"football-data: Oud-Heverlee Leuven x Westerlo",
+"oddspapi: Oud-Heverlee Leuven x KVC Westerlo"
+]
+},
 "900212856": {
 "league": "Pro League (Bélgica)",
 "game": "Kortrijk x Cercle Brugge",
@@ -431,10 +551,10 @@
 ],
 "markets_with_odds": 148,
 "best": [
-"Cercle Brugge (empate anula)",
-1.9,
-0.567,
-0.0773
+"Cercle Brugge mais de 1,5",
+2.2,
+0.4724,
+0.0394
 ],
 "matched": [
 "football-data: Kortrijk x Cercle Brugge",
@@ -453,8 +573,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.85,
-0.5426,
-0.0039
+0.5428,
+0.0041
 ],
 "matched": [
 "football-data: Club Brugge x Charleroi",
