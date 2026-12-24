@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T15:47:05+00:00",
+"updated": "2026-12-24T16:02:56+00:00",
 "fixtures": {
 "900209704": {
 "league": "Premier League",
@@ -51,10 +51,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Mais de 2,5 gols",
-1.8,
-0.6051,
-0.0893
+"Brighton mais de 1,5",
+1.83,
+0.5768,
+0.0555
 ],
 "matched": [
 "football-data: Fulham x Brighton",
@@ -91,10 +91,10 @@
 ],
 "markets_with_odds": 148,
 "best": [
-"Mais de 2,5 gols",
-1.91,
-0.5673,
-0.0836
+"Leeds (empate anula)",
+2.37,
+0.4338,
+0.0282
 ],
 "matched": [
 "football-data: Aston Villa x Leeds",
@@ -111,10 +111,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Swansea menos de 3,5 escanteios",
-2.2,
-0.4994,
-0.0987
+"Wolves mais de 6,5 escanteios",
+2.0,
+0.5235,
+0.0469
 ],
 "matched": [
 "football-data: Wolves x Swansea",
@@ -191,10 +191,10 @@
 ],
 "markets_with_odds": 152,
 "best": [
-"Vitória Preston",
-2.45,
-0.446,
-0.0926
+"Preston mais de 1,5",
+2.37,
+0.4609,
+0.0924
 ],
 "matched": [
 "football-data: Preston x Derby",
