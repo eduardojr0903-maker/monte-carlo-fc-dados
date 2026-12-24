@@ -1,4 +1,465 @@
 {
-"updated": "2026-12-24T08:00:18+00:00",
-"fixtures": {}
+"updated": "2026-12-24T15:47:05+00:00",
+"fixtures": {
+"900209704": {
+"league": "Premier League",
+"game": "Tottenham x Bournemouth",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"Bournemouth (empate anula)",
+2.2,
+0.4636,
+0.02
+],
+"matched": [
+"football-data: Tottenham x Bournemouth",
+"oddspapi: Tottenham Hotspur x AFC Bournemouth"
+]
+},
+"900209701": {
+"league": "Premier League",
+"game": "Ipswich x Brentford",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 148,
+"best": [
+"Mais de 3,5 gols",
+2.5,
+0.411,
+0.0275
+],
+"matched": [
+"football-data: Ipswich x Brentford",
+"oddspapi: Ipswich Town x Brentford FC"
+]
+},
+"900209699": {
+"league": "Premier League",
+"game": "Fulham x Brighton",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Mais de 2,5 gols",
+1.8,
+0.6051,
+0.0893
+],
+"matched": [
+"football-data: Fulham x Brighton",
+"oddspapi: Fulham FC x Brighton & Hove Albion"
+]
+},
+"900209698": {
+"league": "Premier League",
+"game": "Everton x Sunderland",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 145,
+"best": [
+"Ambas marcam: sim",
+1.95,
+0.5342,
+0.0417
+],
+"matched": [
+"football-data: Everton x Sunderland",
+"oddspapi: Everton FC x Sunderland AFC"
+]
+},
+"900209695": {
+"league": "Premier League",
+"game": "Aston Villa x Leeds",
+"ts": 1798288200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 148,
+"best": [
+"Mais de 2,5 gols",
+1.91,
+0.5673,
+0.0836
+],
+"matched": [
+"football-data: Aston Villa x Leeds",
+"oddspapi: Aston Villa x Leeds United"
+]
+},
+"900214249": {
+"league": "Championship",
+"game": "Wolves x Swansea",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Swansea menos de 3,5 escanteios",
+2.2,
+0.4994,
+0.0987
+],
+"matched": [
+"football-data: Wolves x Swansea",
+"oddspapi: Wolverhampton Wanderers x Swansea City"
+]
+},
+"900214248": {
+"league": "Championship",
+"game": "West Ham x Norwich",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"Total mais de 10,5 escanteios",
+2.25,
+0.4492,
+0.0106
+],
+"matched": [
+"football-data: West Ham x Norwich",
+"oddspapi: West Ham United x Norwich City"
+]
+},
+"900214247": {
+"league": "Championship",
+"game": "Stoke x Wrexham",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 144,
+"best": [
+"Wrexham (empate anula)",
+2.37,
+0.445,
+0.0548
+],
+"matched": [
+"football-data: Stoke x Wrexham",
+"oddspapi: Stoke City x Wrexham AFC"
+]
+},
+"900214245": {
+"league": "Championship",
+"game": "QPR x Bristol City",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Menos de 2,5 gols",
+2.1,
+0.4957,
+0.0409
+],
+"matched": [
+"football-data: QPR x Bristol City",
+"oddspapi: Queens Park Rangers x Bristol City"
+]
+},
+"900214244": {
+"league": "Championship",
+"game": "Preston x Derby",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"Vitória Preston",
+2.45,
+0.446,
+0.0926
+],
+"matched": [
+"football-data: Preston x Derby",
+"oddspapi: Preston North End x Derby County"
+]
+},
+"900214243": {
+"league": "Championship",
+"game": "Portsmouth x Watford",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 145,
+"best": [
+"Total mais de 10,5 escanteios",
+2.5,
+0.4235,
+0.0587
+],
+"matched": [
+"football-data: Portsmouth x Watford",
+"oddspapi: Portsmouth FC x Watford FC"
+]
+},
+"900214242": {
+"league": "Championship",
+"game": "Lincoln x West Brom",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 146,
+"best": [
+"Mais de 2,5 gols",
+2.2,
+0.4702,
+0.0345
+],
+"matched": [
+"football-data: Lincoln x West Brom",
+"oddspapi: Lincoln City x West Bromwich Albion"
+]
+},
+"900214241": {
+"league": "Championship",
+"game": "Charlton x Southampton",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 154,
+"best": [
+"Mais de 2,5 gols",
+1.73,
+0.5808,
+0.0048
+],
+"matched": [
+"football-data: Charlton x Southampton",
+"oddspapi: Charlton Athletic x Southampton FC"
+]
+},
+"900214240": {
+"league": "Championship",
+"game": "Cardiff x Millwall",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 156,
+"best": [
+"Millwall (empate anula)",
+2.25,
+0.4709,
+0.0595
+],
+"matched": [
+"football-data: Cardiff x Millwall",
+"oddspapi: Cardiff City x Millwall FC"
+]
+},
+"900214238": {
+"league": "Championship",
+"game": "Blackburn x Birmingham",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"Blackburn ou empate",
+1.8,
+0.5839,
+0.051
+],
+"matched": [
+"football-data: Blackburn x Birmingham",
+"oddspapi: Blackburn Rovers x Birmingham City"
+]
+},
+"900214246": {
+"league": "Championship",
+"game": "Sheff Utd x Middlesbrough",
+"ts": 1798288200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Vitória Middlesbrough",
+2.15,
+0.4691,
+0.0086
+],
+"matched": [
+"football-data: Sheffield United x Middlesbrough",
+"oddspapi: Sheffield United x Middlesbrough FC"
+]
+},
+"900214239": {
+"league": "Championship",
+"game": "Bolton x Burnley",
+"ts": 1798288200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Mais de 2,5 gols",
+1.67,
+0.6224,
+0.0395
+],
+"matched": [
+"football-data: Bolton x Burnley",
+"oddspapi: Bolton Wanderers x Burnley FC"
+]
+},
+"900211224": {
+"league": "Premiership (Escócia)",
+"game": "St. Johnstone x Aberdeen",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 156,
+"best": [
+"Mais de 2,5 gols",
+1.73,
+0.5956,
+0.0305
+],
+"matched": [
+"football-data: St Johnstone x Aberdeen",
+"oddspapi: St. Johnstone FC x Aberdeen FC"
+]
+},
+"900211221": {
+"league": "Premiership (Escócia)",
+"game": "Falkirk x Dundee United",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 156,
+"best": [
+"Falkirk mais de 1,5",
+2.0,
+0.5044,
+0.0089
+],
+"matched": [
+"football-data: Falkirk x Dundee United",
+"oddspapi: Falkirk FC x Dundee United"
+]
+},
+"900211220": {
+"league": "Premiership (Escócia)",
+"game": "Dundee FC x St. Mirren",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 154,
+"best": [
+"Mais de 2,5 gols",
+1.8,
+0.5803,
+0.0446
+],
+"matched": [
+"football-data: Dundee x St Mirren",
+"oddspapi: Dundee FC x St Mirren FC"
+]
+},
+"900211219": {
+"league": "Premiership (Escócia)",
+"game": "Celtic x Motherwell",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 158,
+"best": [
+"Menos de 3,5 gols",
+2.025,
+0.5146,
+0.042
+],
+"matched": [
+"football-data: Celtic x Motherwell",
+"oddspapi: Celtic Glasgow x Motherwell FC"
+]
+},
+"900212856": {
+"league": "Pro League (Bélgica)",
+"game": "Kortrijk x Cercle Brugge",
+"ts": 1798297200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 148,
+"best": [
+"Cercle Brugge (empate anula)",
+1.9,
+0.567,
+0.0773
+],
+"matched": [
+"football-data: Kortrijk x Cercle Brugge",
+"oddspapi: KV Kortrijk x Cercle Brugge"
+]
+},
+"900212853": {
+"league": "Pro League (Bélgica)",
+"game": "Club Brugge x Sporting Charleroi",
+"ts": 1798288200,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 153,
+"best": [
+"Menos de 3,5 gols",
+1.85,
+0.5426,
+0.0039
+],
+"matched": [
+"football-data: Club Brugge x Charleroi",
+"oddspapi: Club Brugge x Royal Charleroi SC"
+]
+}
+}
 }
