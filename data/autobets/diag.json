@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T02:00:04+00:00",
+"updated": "2026-12-25T02:37:57+00:00",
 "fixtures": {
 "900209703": {
 "league": "Premier League",
@@ -273,8 +273,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.2,
-0.4704,
-0.035
+0.4699,
+0.0338
 ],
 "matched": [
 "football-data: Lincoln x West Brom",
