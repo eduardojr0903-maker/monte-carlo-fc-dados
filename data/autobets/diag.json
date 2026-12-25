@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T02:37:57+00:00",
+"updated": "2026-12-25T09:39:17+00:00",
 "fixtures": {
 "900209703": {
 "league": "Premier League",
@@ -29,12 +29,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 153,
+"markets_with_odds": 151,
 "best": [
 "Menos de 2,5 gols",
 2.38,
-0.4169,
--0.0079
+0.4166,
+-0.0084
 ],
 "matched": [
 "football-data: Hull x Liverpool",
@@ -53,8 +53,8 @@
 "best": [
 "Bournemouth (empate anula)",
 2.2,
-0.4631,
-0.0189
+0.4634,
+0.0195
 ],
 "matched": [
 "football-data: Tottenham x Bournemouth",
@@ -71,10 +71,10 @@
 ],
 "markets_with_odds": 148,
 "best": [
-"Mais de 3,5 gols",
-2.5,
-0.4105,
-0.0263
+"Ipswich mais de 4,5 escanteios",
+2.25,
+0.4532,
+0.0198
 ],
 "matched": [
 "football-data: Ipswich x Brentford",
@@ -113,8 +113,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5339,
-0.0412
+0.5348,
+0.0428
 ],
 "matched": [
 "football-data: Everton x Sunderland",
@@ -132,9 +132,9 @@
 "markets_with_odds": 148,
 "best": [
 "Leeds (empate anula)",
-2.37,
-0.4339,
-0.0284
+2.5,
+0.427,
+0.0675
 ],
 "matched": [
 "football-data: Aston Villa x Leeds",
@@ -153,8 +153,8 @@
 "best": [
 "Wolves mais de 6,5 escanteios",
 2.0,
-0.524,
-0.048
+0.5233,
+0.0466
 ],
 "matched": [
 "football-data: Wolves x Swansea",
@@ -173,8 +173,8 @@
 "best": [
 "Total mais de 10,5 escanteios",
 2.25,
-0.4496,
-0.0117
+0.4493,
+0.0109
 ],
 "matched": [
 "football-data: West Ham x Norwich",
@@ -229,7 +229,7 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 152,
+"markets_with_odds": 154,
 "best": [
 "Preston mais de 1,5",
 2.37,
@@ -309,12 +309,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 156,
+"markets_with_odds": 157,
 "best": [
 "Millwall (empate anula)",
-2.25,
-0.4709,
-0.0595
+2.37,
+0.4634,
+0.0983
 ],
 "matched": [
 "football-data: Cardiff x Millwall",
@@ -329,12 +329,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 152,
+"markets_with_odds": 150,
 "best": [
-"Blackburn ou empate",
-1.8,
-0.5837,
-0.0507
+"Blackburn (empate anula)",
+2.5,
+0.4529,
+0.1323
 ],
 "matched": [
 "football-data: Blackburn x Birmingham",
@@ -369,12 +369,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 150,
+"markets_with_odds": 152,
 "best": [
-"Mais de 2,5 gols",
-1.67,
-0.6225,
-0.0396
+"Mais de 3,5 gols",
+2.5,
+0.4181,
+0.0454
 ],
 "matched": [
 "football-data: Bolton x Burnley",
@@ -393,8 +393,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.1,
-0.5125,
-0.0763
+0.5124,
+0.0761
 ],
 "matched": [
 "football-data: Kilmarnock x Rangers",
@@ -433,8 +433,8 @@
 "best": [
 "Falkirk mais de 1,5",
 2.0,
-0.5044,
-0.0089
+0.5046,
+0.0091
 ],
 "matched": [
 "football-data: Falkirk x Dundee United",
@@ -472,9 +472,9 @@
 "markets_with_odds": 158,
 "best": [
 "Menos de 3,5 gols",
-2.025,
-0.5146,
-0.042
+2.0,
+0.5172,
+0.0343
 ],
 "matched": [
 "football-data: Celtic x Motherwell",
@@ -513,8 +513,8 @@
 "best": [
 "RAAL La Louvière mais de 1,5",
 2.5,
-0.4196,
-0.049
+0.4198,
+0.0494
 ],
 "matched": [
 "football-data: RAAL La Louviere x Beveren",
@@ -553,8 +553,8 @@
 "best": [
 "Cercle Brugge mais de 1,5",
 2.2,
-0.4724,
-0.0394
+0.4733,
+0.0414
 ],
 "matched": [
 "football-data: Kortrijk x Cercle Brugge",
@@ -571,10 +571,10 @@
 ],
 "markets_with_odds": 153,
 "best": [
-"Menos de 3,5 gols",
-1.85,
-0.5428,
-0.0041
+"Sporting Charleroi +1,5",
+1.9,
+0.5404,
+0.0268
 ],
 "matched": [
 "football-data: Club Brugge x Charleroi",
