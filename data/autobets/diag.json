@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T09:39:17+00:00",
+"updated": "2026-12-25T10:31:38+00:00",
 "fixtures": {
 "900209703": {
 "league": "Premier League",
@@ -93,8 +93,8 @@
 "best": [
 "Brighton mais de 1,5",
 1.83,
-0.5768,
-0.0555
+0.5763,
+0.0547
 ],
 "matched": [
 "football-data: Fulham x Brighton",
@@ -311,10 +311,10 @@
 ],
 "markets_with_odds": 157,
 "best": [
-"Millwall (empate anula)",
-2.37,
-0.4634,
-0.0983
+"Cardiff gols menos de 1,5",
+2.1,
+0.4903,
+0.0297
 ],
 "matched": [
 "football-data: Cardiff x Millwall",
@@ -331,10 +331,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Blackburn (empate anula)",
-2.5,
-0.4529,
-0.1323
+"Blackburn ou empate",
+1.8,
+0.5837,
+0.0507
 ],
 "matched": [
 "football-data: Blackburn x Birmingham",
