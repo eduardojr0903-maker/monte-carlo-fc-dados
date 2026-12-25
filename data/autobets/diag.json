@@ -1,6 +1,46 @@
 {
-"updated": "2026-12-25T10:31:38+00:00",
+"updated": "2026-12-25T17:00:04+00:00",
 "fixtures": {
+"900209702": {
+"league": "Premier League",
+"game": "Man United x Nottm Forest",
+"ts": 1798389000,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Mais de 3,5 gols",
+2.5,
+0.4274,
+0.0685
+],
+"matched": [
+"football-data: Man United x Nott'm Forest",
+"oddspapi: Manchester United x Nottingham Forest"
+]
+},
+"900209696": {
+"league": "Premier League",
+"game": "Coventry x Chelsea",
+"ts": 1798380000,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Menos de 2,5 gols",
+2.5,
+0.4145,
+0.0362
+],
+"matched": [
+"football-data: Coventry x Chelsea",
+"oddspapi: Coventry City x Chelsea FC"
+]
+},
 "900209703": {
 "league": "Premier League",
 "game": "Newcastle x Man City",
@@ -33,8 +73,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.38,
-0.4166,
--0.0084
+0.4169,
+-0.0079
 ],
 "matched": [
 "football-data: Hull x Liverpool",
@@ -53,8 +93,8 @@
 "best": [
 "Bournemouth (empate anula)",
 2.2,
-0.4634,
-0.0195
+0.4633,
+0.0192
 ],
 "matched": [
 "football-data: Tottenham x Bournemouth",
@@ -113,8 +153,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5348,
-0.0428
+0.5347,
+0.0426
 ],
 "matched": [
 "football-data: Everton x Sunderland",
@@ -153,8 +193,8 @@
 "best": [
 "Wolves mais de 6,5 escanteios",
 2.0,
-0.5233,
-0.0466
+0.5227,
+0.0454
 ],
 "matched": [
 "football-data: Wolves x Swansea",
@@ -273,8 +313,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.2,
-0.4699,
-0.0338
+0.4796,
+0.0552
 ],
 "matched": [
 "football-data: Lincoln x West Brom",
@@ -353,8 +393,8 @@
 "best": [
 "Vitória Middlesbrough",
 2.15,
-0.4691,
-0.0086
+0.4693,
+0.0089
 ],
 "matched": [
 "football-data: Sheffield United x Middlesbrough",
@@ -381,6 +421,44 @@
 "oddspapi: Bolton Wanderers x Burnley FC"
 ]
 },
+"900215615": {
+"league": "Liga Portugal",
+"game": "Santa Clara x Estrela da Amadora",
+"ts": 1798385400,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Vitória Santa Clara",
+1.9,
+0.532,
+0.0109
+],
+"matched": [
+"football-data: Santa Clara x Estrela"
+]
+},
+"900211222": {
+"league": "Premiership (Escócia)",
+"game": "Hearts x Hibernian",
+"ts": 1798372800,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"1º tempo mais de 4,5 escanteios",
+1.775,
+0.5672,
+0.0068
+],
+"matched": [
+"football-data: Hearts x Hibernian",
+"oddspapi: Heart of Midlothian FC x Hibernian FC"
+]
+},
 "900211223": {
 "league": "Premiership (Escócia)",
 "game": "Kilmarnock x Rangers",
@@ -393,8 +471,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.1,
-0.5124,
-0.0761
+0.5123,
+0.0758
 ],
 "matched": [
 "football-data: Kilmarnock x Rangers",
@@ -433,8 +511,8 @@
 "best": [
 "Falkirk mais de 1,5",
 2.0,
-0.5046,
-0.0091
+0.5045,
+0.009
 ],
 "matched": [
 "football-data: Falkirk x Dundee United",
@@ -481,6 +559,46 @@
 "oddspapi: Celtic Glasgow x Motherwell FC"
 ]
 },
+"900212855": {
+"league": "Pro League (Bélgica)",
+"game": "Genk x Lommel",
+"ts": 1798383600,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 157,
+"best": [
+"Lommel gols menos de 0,5",
+2.5,
+0.4614,
+0.1535
+],
+"matched": [
+"football-data: Genk x Lommel SK",
+"oddspapi: KRC Genk x Lommel SK"
+]
+},
+"900212860": {
+"league": "Pro League (Bélgica)",
+"game": "Anderlecht x St.Truiden",
+"ts": 1798374600,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 156,
+"best": [
+"St.Truiden ou empate",
+1.9,
+0.5139,
+-0.0236
+],
+"matched": [
+"football-data: Anderlecht x St Truiden",
+"oddspapi: RSC Anderlecht x St. Truidense VV"
+]
+},
 "900212861": {
 "league": "Pro League (Bélgica)",
 "game": "Standard Liège x Union St.Gilloise",
@@ -513,8 +631,8 @@
 "best": [
 "RAAL La Louvière mais de 1,5",
 2.5,
-0.4198,
-0.0494
+0.4183,
+0.0458
 ],
 "matched": [
 "football-data: RAAL La Louviere x Beveren",
@@ -554,7 +672,7 @@
 "Cercle Brugge mais de 1,5",
 2.2,
 0.4733,
-0.0414
+0.0412
 ],
 "matched": [
 "football-data: Kortrijk x Cercle Brugge",
