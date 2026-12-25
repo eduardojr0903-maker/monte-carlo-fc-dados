@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T17:00:04+00:00",
+"updated": "2026-12-25T17:49:25+00:00",
 "fixtures": {
 "900209702": {
 "league": "Premier League",
@@ -194,7 +194,7 @@
 "Wolves mais de 6,5 escanteios",
 2.0,
 0.5227,
-0.0454
+0.0455
 ],
 "matched": [
 "football-data: Wolves x Swansea",
@@ -531,8 +531,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5807,
-0.0453
+0.5804,
+0.0448
 ],
 "matched": [
 "football-data: Dundee x St Mirren",
@@ -559,6 +559,26 @@
 "oddspapi: Celtic Glasgow x Motherwell FC"
 ]
 },
+"900212854": {
+"league": "Pro League (Bélgica)",
+"game": "Gent x Royal Antwerp",
+"ts": 1798392600,
+"sources": [
+"football-data",
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"Mais de 2,5 gols",
+1.8,
+0.5842,
+0.0516
+],
+"matched": [
+"football-data: Gent x Antwerp",
+"oddspapi: KAA Gent x Royal Antwerp FC"
+]
+},
 "900212855": {
 "league": "Pro League (Bélgica)",
 "game": "Genk x Lommel",
@@ -569,10 +589,10 @@
 ],
 "markets_with_odds": 157,
 "best": [
-"Lommel gols menos de 0,5",
-2.5,
-0.4614,
-0.1535
+"Genk −1,5",
+2.0,
+0.5613,
+0.1226
 ],
 "matched": [
 "football-data: Genk x Lommel SK",
@@ -652,7 +672,7 @@
 "Westerlo mais de 5,5 escanteios",
 2.37,
 0.4192,
--0.0065
+-0.0064
 ],
 "matched": [
 "football-data: Oud-Heverlee Leuven x Westerlo",
