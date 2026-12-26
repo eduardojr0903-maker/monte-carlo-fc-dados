@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:05:45+00:00",
+"updated": "2026-12-26T16:27:57+00:00",
 "fixtures": {
 "900209697": {
 "league": "Premier League",
@@ -53,8 +53,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.5,
-0.3991,
--0.0023
+0.3995,
+-0.0013
 ],
 "matched": [
 "football-data: Coventry x Chelsea",
@@ -92,8 +92,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.38,
-0.421,
-0.002
+0.4007,
+-0.0463
 ],
 "matched": [
 "football-data: Hull x Liverpool",
@@ -190,10 +190,10 @@
 ],
 "markets_with_odds": 151,
 "best": [
-"Mais de 2,5 gols",
+"Ambas marcam: sim",
 1.8,
-0.6011,
-0.082
+0.5811,
+0.0459
 ],
 "matched": [
 "football-data: Gent x Antwerp",
@@ -252,8 +252,8 @@
 "best": [
 "Standard Liège menos de 3,5 escanteios",
 2.1,
-0.4788,
-0.0055
+0.4784,
+0.0046
 ],
 "matched": [
 "football-data: Standard x St. Gilloise",
@@ -278,26 +278,6 @@
 "matched": [
 "football-data: RAAL La Louviere x Beveren",
 "oddspapi: RAAL La Louviere x SK Beveren"
-]
-},
-"900212858": {
-"league": "Pro League (Bélgica)",
-"game": "OH Leuven x Westerlo",
-"ts": 1798305300,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 158,
-"best": [
-"1º tempo mais de 5,5 escanteios",
-2.3,
-0.4191,
--0.0361
-],
-"matched": [
-"football-data: Oud-Heverlee Leuven x Westerlo",
-"oddspapi: Oud-Heverlee Leuven x KVC Westerlo"
 ]
 }
 }
