@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T02:46:28+00:00",
+"updated": "2026-12-26T03:05:57+00:00",
 "fixtures": {
 "900209697": {
 "league": "Premier League",
@@ -93,8 +93,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.38,
-0.417,
--0.0076
+0.4172,
+-0.007
 ],
 "matched": [
 "football-data: Hull x Liverpool",
@@ -549,10 +549,10 @@
 ],
 "markets_with_odds": 154,
 "best": [
-"St. Mirren mais de 1,5",
-2.25,
-0.4846,
-0.0903
+"Mais de 2,5 gols",
+1.8,
+0.5784,
+0.0412
 ],
 "matched": [
 "football-data: Dundee x St Mirren",
