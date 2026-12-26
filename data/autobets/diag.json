@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T09:15:57+00:00",
+"updated": "2026-12-26T09:59:33+00:00",
 "fixtures": {
 "900209697": {
 "league": "Premier League",
@@ -212,8 +212,8 @@
 "best": [
 "Wolves mais de 7,5 escanteios",
 2.5,
-0.4125,
-0.0312
+0.4121,
+0.0304
 ],
 "matched": [
 "football-data: Wolves x Swansea",
@@ -312,8 +312,8 @@
 "best": [
 "Total mais de 10,5 escanteios",
 2.37,
-0.4305,
-0.0203
+0.4309,
+0.0213
 ],
 "matched": [
 "football-data: Portsmouth x Watford",
@@ -490,10 +490,10 @@
 ],
 "markets_with_odds": 155,
 "best": [
-"Mais de 3,5 gols",
-2.2,
-0.5017,
-0.1037
+"Rangers −1,5",
+1.925,
+0.5458,
+0.0506
 ],
 "matched": [
 "football-data: Kilmarnock x Rangers",
@@ -532,8 +532,8 @@
 "best": [
 "Falkirk (empate anula)",
 1.83,
-0.556,
-0.0174
+0.5561,
+0.0177
 ],
 "matched": [
 "football-data: Falkirk x Dundee United",
@@ -630,10 +630,10 @@
 ],
 "markets_with_odds": 157,
 "best": [
-"Genk −1,5",
-2.0,
-0.5612,
-0.1223
+"Ambas marcam: não",
+2.2,
+0.4699,
+0.0338
 ],
 "matched": [
 "football-data: Genk x Lommel SK",
