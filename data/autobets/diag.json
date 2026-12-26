@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T22:58:26+00:00",
+"updated": "2026-12-26T02:46:28+00:00",
 "fixtures": {
 "900209697": {
 "league": "Premier League",
@@ -33,8 +33,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.5,
-0.4273,
-0.0682
+0.4275,
+0.0688
 ],
 "matched": [
 "football-data: Man United x Nott'm Forest",
@@ -93,8 +93,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.38,
-0.4169,
--0.0079
+0.417,
+-0.0076
 ],
 "matched": [
 "football-data: Hull x Liverpool",
@@ -133,8 +133,8 @@
 "best": [
 "Ipswich mais de 4,5 escanteios",
 2.25,
-0.4532,
-0.0198
+0.4531,
+0.0194
 ],
 "matched": [
 "football-data: Ipswich x Brentford",
@@ -193,8 +193,8 @@
 "best": [
 "Leeds (empate anula)",
 2.5,
-0.427,
-0.0674
+0.4268,
+0.0671
 ],
 "matched": [
 "football-data: Aston Villa x Leeds",
@@ -213,8 +213,8 @@
 "best": [
 "Wolves mais de 6,5 escanteios",
 2.0,
-0.5226,
-0.0453
+0.5219,
+0.0438
 ],
 "matched": [
 "football-data: Wolves x Swansea",
@@ -253,8 +253,8 @@
 "best": [
 "Wrexham (empate anula)",
 2.37,
-0.445,
-0.0548
+0.4469,
+0.0592
 ],
 "matched": [
 "football-data: Stoke x Wrexham",
@@ -273,8 +273,8 @@
 "best": [
 "Menos de 2,5 gols",
 2.1,
-0.482,
-0.0122
+0.4846,
+0.0176
 ],
 "matched": [
 "football-data: QPR x Bristol City",
@@ -313,8 +313,8 @@
 "best": [
 "Total mais de 10,5 escanteios",
 2.5,
-0.4241,
-0.0604
+0.4236,
+0.059
 ],
 "matched": [
 "football-data: Portsmouth x Watford",
@@ -333,8 +333,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.2,
-0.4797,
-0.0554
+0.4799,
+0.0557
 ],
 "matched": [
 "football-data: Lincoln x West Brom",
@@ -353,8 +353,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.73,
-0.5812,
-0.0054
+0.5821,
+0.007
 ],
 "matched": [
 "football-data: Charlton x Southampton",
@@ -373,8 +373,8 @@
 "best": [
 "Cardiff gols menos de 1,5",
 2.1,
-0.4903,
-0.0297
+0.4905,
+0.0301
 ],
 "matched": [
 "football-data: Cardiff x Millwall",
@@ -471,8 +471,8 @@
 "best": [
 "1º tempo mais de 4,5 escanteios",
 1.775,
-0.5672,
-0.0068
+0.5638,
+0.0007
 ],
 "matched": [
 "football-data: Hearts x Hibernian",
@@ -491,8 +491,8 @@
 "best": [
 "Mais de 3,5 gols",
 2.1,
-0.5123,
-0.0758
+0.5097,
+0.0705
 ],
 "matched": [
 "football-data: Kilmarnock x Rangers",
@@ -509,10 +509,10 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"Mais de 2,5 gols",
-1.73,
-0.5956,
-0.0305
+"Aberdeen com mais escanteios",
+2.2,
+0.4648,
+0.0226
 ],
 "matched": [
 "football-data: St Johnstone x Aberdeen",
@@ -529,10 +529,10 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"Falkirk mais de 1,5",
-2.0,
-0.5045,
-0.009
+"Falkirk (empate anula)",
+1.83,
+0.5559,
+0.0172
 ],
 "matched": [
 "football-data: Falkirk x Dundee United",
@@ -549,10 +549,10 @@
 ],
 "markets_with_odds": 154,
 "best": [
-"Mais de 2,5 gols",
-1.8,
-0.5804,
-0.0448
+"St. Mirren mais de 1,5",
+2.25,
+0.4846,
+0.0903
 ],
 "matched": [
 "football-data: Dundee x St Mirren",
@@ -691,8 +691,8 @@
 "best": [
 "RAAL La Louvière mais de 1,5",
 2.5,
-0.4184,
-0.0459
+0.4185,
+0.0463
 ],
 "matched": [
 "football-data: RAAL La Louviere x Beveren",
