@@ -1,6 +1,123 @@
 {
-"updated": "2026-12-27T19:18:41+00:00",
+"updated": "2026-12-27T19:49:14+00:00",
 "fixtures": {
+"900209714": {
+"league": "Premier League",
+"game": "Tottenham x Brighton",
+"ts": 1798572600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Vitória Brighton",
+2.45,
+0.4402,
+0.0785
+],
+"matched": [
+"oddspapi: Tottenham Hotspur x Brighton & Hove Albion"
+]
+},
+"900209710": {
+"league": "Premier League",
+"game": "Hull x Leeds",
+"ts": 1798572600,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 144,
+"best": [
+"Mais de 2,5 gols",
+2.1,
+0.5009,
+0.0518
+],
+"matched": [
+"oddspapi: Hull City x Leeds United"
+]
+},
+"900214260": {
+"league": "Championship",
+"game": "West Brom x Preston",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214259": {
+"league": "Championship",
+"game": "Watford x Wolves",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214258": {
+"league": "Championship",
+"game": "Swansea x QPR",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214256": {
+"league": "Championship",
+"game": "Norwich x Charlton",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214255": {
+"league": "Championship",
+"game": "Millwall x Portsmouth",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214254": {
+"league": "Championship",
+"game": "Middlesbrough x Bolton",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214253": {
+"league": "Championship",
+"game": "Derby x Sheff Utd",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214252": {
+"league": "Championship",
+"game": "Burnley x Lincoln",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214251": {
+"league": "Championship",
+"game": "Bristol City x Stoke",
+"ts": 1798573500,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
 "900214261": {
 "league": "Championship",
 "game": "Wrexham x Blackburn",
@@ -40,8 +157,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.925,
-0.5807,
-0.1178
+0.5805,
+0.1174
 ],
 "matched": [
 "football-data: Porto x Nacional",
