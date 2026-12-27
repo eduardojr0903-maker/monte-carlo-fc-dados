@@ -1,4 +1,4 @@
-2026-12-27T14:07:28+00:00
+2026-12-27T14:35:47+00:00
 Brasileirão Série A: histórico 1520 jogos (+0), mando 1.403, 380 jogos (0 novos), 800 jogadores, xG sim, 0 próximos jogos {}, 189 KB [FotMob: BSD / ?]
 Brasileirão Série B: histórico 1520 jogos (+0), mando 1.416, 384 jogos (0 novos), 803 jogadores, xG sim, 0 próximos jogos {}, 185 KB [FotMob: BSD / ?]
 Premier League: histórico 1520 jogos (+0), mando 1.212, 167 jogos (0 novos), 528 jogadores, xG sim, 22 próximos jogos {'fotmob_predicted': 22}, 181 KB [FotMob: BSD / ?]
@@ -8,12 +8,12 @@ Bundesliga: histórico 1224 jogos (+0), mando 1.273, 126 jogos (0 novos), 441 jo
 Ligue 1: histórico 1298 jogos (+0), mando 1.227, 126 jogos (0 novos), 494 jogadores, xG sim, 9 próximos jogos {'fotmob_predicted': 9}, 142 KB [FotMob: BSD / ?]
 Championship: histórico 2226 jogos (+0), mando 1.247, 276 jogos (0 novos), 686 jogadores, xG sim, 24 próximos jogos {'fotmob_predicted': 24}, 223 KB [FotMob: BSD / ?]
 Eredivisie: histórico 1239 jogos (+0), mando 1.159, 151 jogos (0 novos), 472 jogadores, xG sim, 0 próximos jogos {}, 134 KB [FotMob: BSD / ?]
-Liga Portugal: histórico 1224 jogos (+0), mando 1.148, 134 jogos (0 novos), 499 jogadores, xG sim, 10 próximos jogos {'fotmob_predicted': 10}, 147 KB [FotMob: BSD / ?]
-Pro League (Bélgica): histórico 1269 jogos (+0), mando 1.241, 140 jogos (0 novos), 477 jogadores, xG sim, 3 próximos jogos {'fotmob_predicted': 2, 'confirmed': 1}, 142 KB [FotMob: BSD / ?]
+Liga Portugal: histórico 1224 jogos (+0), mando 1.148, 134 jogos (0 novos), 500 jogadores, xG sim, 10 próximos jogos {'fotmob_predicted': 9, 'confirmed': 1}, 147 KB [FotMob: BSD / ?]
+Pro League (Bélgica): histórico 1269 jogos (+0), mando 1.239, 141 jogos (1 novos), 479 jogadores, xG sim, 3 próximos jogos {'fotmob_predicted': 2, 'confirmed': 1}, 142 KB [FotMob: BSD / ?]
 Süper Lig (Turquia): histórico 1370 jogos (+0), mando 1.271, 144 jogos (0 novos), 455 jogadores, xG sim, 0 próximos jogos {}, 134 KB [FotMob: BSD / ?]
-Premiership (Escócia): histórico 912 jogos (+0), mando 1.185, 117 jogos (1 novos), 338 jogadores, xG sim, 12 próximos jogos {'fotmob_predicted': 12}, 116 KB [FotMob: BSD / ?]
+Premiership (Escócia): histórico 912 jogos (+0), mando 1.185, 117 jogos (0 novos), 339 jogadores, xG sim, 12 próximos jogos {'fotmob_predicted': 12}, 116 KB [FotMob: BSD / ?]
 LaLiga 2: histórico 1872 jogos (+0), mando 1.316, 209 jogos (0 novos), 640 jogadores, xG sim, 9 próximos jogos {'fotmob_predicted': 9}, 182 KB [FotMob: BSD / ?]
-Serie B (Itália): histórico 1559 jogos (+0), mando 1.255, 193 jogos (1 novos), 566 jogadores, xG sim, 8 próximos jogos {'fotmob_predicted': 2, 'confirmed': 6}, 167 KB [FotMob: BSD / ?]
+Serie B (Itália): histórico 1559 jogos (+0), mando 1.255, 193 jogos (0 novos), 542 jogadores, xG sim, 2 próximos jogos {'fotmob_predicted': 2}, 159 KB [FotMob: BSD / ?]
 2. Bundesliga: histórico 1224 jogos (+0), mando 1.26, 144 jogos (0 novos), 441 jogadores, xG sim, 0 próximos jogos {}, 132 KB [FotMob: BSD / ?]
 Ligue 2: histórico 1371 jogos (+0), mando 1.147, 135 jogos (0 novos), 479 jogadores, xG sim, 6 próximos jogos {'fotmob_predicted': 6}, 134 KB [FotMob: BSD / ?]
 Bundesliga (Áustria): histórico 780 jogos (+0), mando 1.221, 96 jogos (0 novos), 302 jogadores, xG sim, 0 próximos jogos {}, 88 KB [FotMob: BSD / ?]

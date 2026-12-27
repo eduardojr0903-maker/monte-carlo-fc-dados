@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T14:08:13+00:00",
+"updated": "2026-12-27T14:36:26+00:00",
 "fixtures": {
 "900209697": {
 "league": "Premier League",
@@ -101,26 +101,6 @@
 "oddspapi: Maritimo Madeira x SC Braga"
 ]
 },
-"900215615": {
-"league": "Liga Portugal",
-"game": "Santa Clara x Estrela da Amadora",
-"ts": 1798385400,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 145,
-"best": [
-"Menos de 2,5 gols",
-1.75,
-0.5599,
--0.0201
-],
-"matched": [
-"football-data: Santa Clara x Estrela",
-"oddspapi: Santa Clara Azores x Estrela Amadora"
-]
-},
 "900212857": {
 "league": "Pro League (Bélgica)",
 "game": "KV Mechelen x Zulte Waregem",
@@ -131,10 +111,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Vitória Zulte Waregem",
-2.3,
-0.4187,
--0.0369
+"Ambas marcam: sim",
+1.7,
+0.5649,
+-0.0396
 ],
 "matched": [
 "football-data: Mechelen x Waregem",
@@ -153,8 +133,8 @@
 "best": [
 "Royal Antwerp mais de 3,5 escanteios",
 1.8,
-0.5749,
-0.0348
+0.5806,
+0.0452
 ],
 "matched": [
 "football-data: Gent x Antwerp",
