@@ -1,6 +1,24 @@
 {
-"updated": "2026-12-27T19:49:14+00:00",
+"updated": "2026-12-27T23:24:30+00:00",
 "fixtures": {
+"900209708": {
+"league": "Premier League",
+"game": "Everton x Man City",
+"ts": 1798575300,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"Total menos de 9,5 escanteios",
+2.5,
+0.4118,
+0.0296
+],
+"matched": [
+"oddspapi: Everton FC x Manchester City"
+]
+},
 "900209714": {
 "league": "Premier League",
 "game": "Tottenham x Brighton",
@@ -12,8 +30,8 @@
 "best": [
 "Vitória Brighton",
 2.45,
-0.4402,
-0.0785
+0.4386,
+0.0747
 ],
 "matched": [
 "oddspapi: Tottenham Hotspur x Brighton & Hove Albion"
@@ -30,12 +48,30 @@
 "best": [
 "Mais de 2,5 gols",
 2.1,
-0.5009,
-0.0518
+0.5027,
+0.0557
 ],
 "matched": [
 "oddspapi: Hull City x Leeds United"
 ]
+},
+"900214257": {
+"league": "Championship",
+"game": "Southampton x West Ham",
+"ts": 1798575300,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214250": {
+"league": "Championship",
+"game": "Birmingham x Cardiff",
+"ts": 1798574400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "900214260": {
 "league": "Championship",
@@ -127,6 +163,24 @@
 "best": null,
 "matched": []
 },
+"900213437": {
+"league": "Liga Portugal",
+"game": "Benfica x Sporting CP",
+"ts": 1798577100,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 153,
+"best": [
+"Benfica gols menos de 1,5",
+2.5,
+0.4246,
+0.0615
+],
+"matched": [
+"oddspapi: SL Benfica x Sporting CP"
+]
+},
 "900215610": {
 "league": "Liga Portugal",
 "game": "Casa Pia AC x Famalicão",
@@ -157,8 +211,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.925,
-0.5805,
-0.1174
+0.5813,
+0.119
 ],
 "matched": [
 "football-data: Porto x Nacional",
@@ -177,8 +231,8 @@
 "best": [
 "Gil Vicente mais de 5,5 escanteios",
 2.2,
-0.4798,
-0.0555
+0.4801,
+0.0562
 ],
 "matched": [
 "football-data: Gil Vicente x Arouca",
