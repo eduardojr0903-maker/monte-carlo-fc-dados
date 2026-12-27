@@ -1,44 +1,31 @@
 {
-"updated": "2026-12-27T14:36:26+00:00",
+"updated": "2026-12-27T19:18:41+00:00",
 "fixtures": {
-"900209697": {
-"league": "Premier League",
-"game": "Crystal Palace x Arsenal",
-"ts": 1798398000,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 149,
-"best": [
-"Arsenal menos de 5,5 escanteios",
-2.2,
-0.4656,
-0.0243
-],
-"matched": [
-"football-data: Crystal Palace x Arsenal",
-"oddspapi: Crystal Palace x Arsenal FC"
-]
+"900214261": {
+"league": "Championship",
+"game": "Wrexham x Blackburn",
+"ts": 1798567200,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
-"900209702": {
-"league": "Premier League",
-"game": "Man United x Nottm Forest",
-"ts": 1798389000,
+"900215610": {
+"league": "Liga Portugal",
+"game": "Casa Pia AC x Famalicão",
+"ts": 1798569900,
 "sources": [
-"football-data",
 "oddspapi"
 ],
-"markets_with_odds": 152,
+"markets_with_odds": 144,
 "best": [
-"Mais de 2,5 gols",
-1.62,
-0.6411,
-0.0385
+"Ambas marcam: sim",
+1.9,
+0.5271,
+0.0015
 ],
 "matched": [
-"football-data: Man United x Nott'm Forest",
-"oddspapi: Manchester United x Nottingham Forest"
+"oddspapi: Casa Pia Lisbon x FC Famalicao"
 ]
 },
 "900215612": {
@@ -53,8 +40,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.925,
-0.582,
-0.1203
+0.5807,
+0.1178
 ],
 "matched": [
 "football-data: Porto x Nacional",
@@ -73,8 +60,8 @@
 "best": [
 "Gil Vicente mais de 5,5 escanteios",
 2.2,
-0.4754,
-0.046
+0.4798,
+0.0555
 ],
 "matched": [
 "football-data: Gil Vicente x Arouca",
@@ -93,52 +80,12 @@
 "best": [
 "Marítimo mais de 3,5 escanteios",
 2.25,
-0.4744,
-0.0674
+0.473,
+0.0643
 ],
 "matched": [
 "football-data: Maritimo x Sp Braga",
 "oddspapi: Maritimo Madeira x SC Braga"
-]
-},
-"900212857": {
-"league": "Pro League (Bélgica)",
-"game": "KV Mechelen x Zulte Waregem",
-"ts": 1798395300,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 150,
-"best": [
-"Ambas marcam: sim",
-1.7,
-0.5649,
--0.0396
-],
-"matched": [
-"football-data: Mechelen x Waregem",
-"oddspapi: Yellow-Red KV Mechelen x SV Zulte Waregem"
-]
-},
-"900212854": {
-"league": "Pro League (Bélgica)",
-"game": "Gent x Royal Antwerp",
-"ts": 1798392600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 151,
-"best": [
-"Royal Antwerp mais de 3,5 escanteios",
-1.8,
-0.5806,
-0.0452
-],
-"matched": [
-"football-data: Gent x Antwerp",
-"oddspapi: KAA Gent x Royal Antwerp FC"
 ]
 }
 }
