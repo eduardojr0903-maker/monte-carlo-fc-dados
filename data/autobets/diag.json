@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T06:47:30+00:00",
+"updated": "2026-12-27T07:16:25+00:00",
 "fixtures": {
 "900209697": {
 "league": "Premier League",
@@ -31,10 +31,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Mais de 3,5 gols",
-2.5,
-0.4332,
-0.083
+"Mais de 2,5 gols",
+1.62,
+0.6413,
+0.0388
 ],
 "matched": [
 "football-data: Man United x Nott'm Forest",
