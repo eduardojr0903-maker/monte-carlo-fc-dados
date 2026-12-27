@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T07:16:25+00:00",
+"updated": "2026-12-27T14:08:13+00:00",
 "fixtures": {
 "900209697": {
 "league": "Premier League",
@@ -13,8 +13,8 @@
 "best": [
 "Arsenal menos de 5,5 escanteios",
 2.2,
-0.4657,
-0.0245
+0.4656,
+0.0243
 ],
 "matched": [
 "football-data: Crystal Palace x Arsenal",
@@ -29,36 +29,16 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 150,
+"markets_with_odds": 152,
 "best": [
 "Mais de 2,5 gols",
 1.62,
-0.6413,
-0.0388
+0.6411,
+0.0385
 ],
 "matched": [
 "football-data: Man United x Nott'm Forest",
 "oddspapi: Manchester United x Nottingham Forest"
-]
-},
-"900209696": {
-"league": "Premier League",
-"game": "Coventry x Chelsea",
-"ts": 1798380000,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 150,
-"best": [
-"Menos de 2,5 gols",
-2.5,
-0.4068,
-0.017
-],
-"matched": [
-"football-data: Coventry x Chelsea",
-"oddspapi: Coventry City x Chelsea FC"
 ]
 },
 "900215612": {
@@ -72,9 +52,9 @@
 "markets_with_odds": 150,
 "best": [
 "Menos de 3,5 gols",
-1.975,
-0.5768,
-0.1391
+1.925,
+0.582,
+0.1203
 ],
 "matched": [
 "football-data: Porto x Nacional",
@@ -109,7 +89,7 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 145,
+"markets_with_odds": 147,
 "best": [
 "Marítimo mais de 3,5 escanteios",
 2.25,
@@ -131,34 +111,14 @@
 ],
 "markets_with_odds": 145,
 "best": [
-"Estrela da Amadora gols menos de 0,5",
-2.5,
-0.4046,
-0.0116
+"Menos de 2,5 gols",
+1.75,
+0.5599,
+-0.0201
 ],
 "matched": [
 "football-data: Santa Clara x Estrela",
 "oddspapi: Santa Clara Azores x Estrela Amadora"
-]
-},
-"900211222": {
-"league": "Premiership (Escócia)",
-"game": "Hearts x Hibernian",
-"ts": 1798372800,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 151,
-"best": [
-"1º tempo mais de 4,5 escanteios",
-1.775,
-0.5611,
--0.0041
-],
-"matched": [
-"football-data: Hearts x Hibernian",
-"oddspapi: Heart of Midlothian FC x Hibernian FC"
 ]
 },
 "900212857": {
@@ -169,12 +129,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 154,
+"markets_with_odds": 150,
 "best": [
-"Total menos de 9,5 escanteios",
-2.25,
-0.457,
-0.0283
+"Vitória Zulte Waregem",
+2.3,
+0.4187,
+-0.0369
 ],
 "matched": [
 "football-data: Mechelen x Waregem",
@@ -191,54 +151,14 @@
 ],
 "markets_with_odds": 151,
 "best": [
-"Ambas marcam: sim",
+"Royal Antwerp mais de 3,5 escanteios",
 1.8,
-0.583,
-0.0494
+0.5749,
+0.0348
 ],
 "matched": [
 "football-data: Gent x Antwerp",
 "oddspapi: KAA Gent x Royal Antwerp FC"
-]
-},
-"900212855": {
-"league": "Pro League (Bélgica)",
-"game": "Genk x Lommel",
-"ts": 1798383600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 157,
-"best": [
-"Ambas marcam: não",
-2.2,
-0.4717,
-0.0378
-],
-"matched": [
-"football-data: Genk x Lommel SK",
-"oddspapi: KRC Genk x Lommel SK"
-]
-},
-"900212860": {
-"league": "Pro League (Bélgica)",
-"game": "Anderlecht x St.Truiden",
-"ts": 1798374600,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 158,
-"best": [
-"1º tempo mais de 4,5 escanteios",
-1.825,
-0.5366,
--0.0208
-],
-"matched": [
-"football-data: Anderlecht x St Truiden",
-"oddspapi: RSC Anderlecht x St. Truidense VV"
 ]
 }
 }
