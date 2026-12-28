@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:54:43+00:00",
+"updated": "2026-12-28T03:30:14+00:00",
 "fixtures": {
 "900209708": {
 "league": "Premier League",
@@ -12,8 +12,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.5,
-0.4118,
-0.0296
+0.4136,
+0.0339
 ],
 "matched": [
 "oddspapi: Everton FC x Manchester City"
@@ -30,8 +30,8 @@
 "best": [
 "Vitória Brighton",
 2.45,
-0.4386,
-0.0747
+0.428,
+0.0485
 ],
 "matched": [
 "oddspapi: Tottenham Hotspur x Brighton & Hove Albion"
@@ -48,8 +48,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.1,
-0.5027,
-0.0557
+0.515,
+0.0814
 ],
 "matched": [
 "oddspapi: Hull City x Leeds United"
