@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T03:30:14+00:00",
+"updated": "2026-12-28T06:26:29+00:00",
 "fixtures": {
 "900209708": {
 "league": "Premier League",
@@ -46,10 +46,10 @@
 ],
 "markets_with_odds": 144,
 "best": [
-"Mais de 2,5 gols",
-2.1,
-0.515,
-0.0814
+"Ambas marcam: sim",
+1.95,
+0.5412,
+0.0553
 ],
 "matched": [
 "oddspapi: Hull City x Leeds United"
@@ -174,8 +174,8 @@
 "best": [
 "Benfica gols menos de 1,5",
 2.5,
-0.4246,
-0.0615
+0.425,
+0.0625
 ],
 "matched": [
 "oddspapi: SL Benfica x Sporting CP"
@@ -231,8 +231,8 @@
 "best": [
 "Gil Vicente mais de 5,5 escanteios",
 2.2,
-0.4801,
-0.0562
+0.4796,
+0.0552
 ],
 "matched": [
 "football-data: Gil Vicente x Arouca",
