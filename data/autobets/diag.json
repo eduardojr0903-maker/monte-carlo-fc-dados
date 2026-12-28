@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T06:26:29+00:00",
+"updated": "2026-12-28T12:38:25+00:00",
 "fixtures": {
 "900209708": {
 "league": "Premier League",
@@ -12,8 +12,8 @@
 "best": [
 "Total menos de 9,5 escanteios",
 2.5,
-0.4136,
-0.0339
+0.4133,
+0.0332
 ],
 "matched": [
 "oddspapi: Everton FC x Manchester City"
@@ -30,8 +30,8 @@
 "best": [
 "Vitória Brighton",
 2.45,
-0.428,
-0.0485
+0.4292,
+0.0515
 ],
 "matched": [
 "oddspapi: Tottenham Hotspur x Brighton & Hove Albion"
@@ -47,9 +47,9 @@
 "markets_with_odds": 144,
 "best": [
 "Ambas marcam: sim",
-1.95,
-0.5412,
-0.0553
+1.9,
+0.5495,
+0.044
 ],
 "matched": [
 "oddspapi: Hull City x Leeds United"
@@ -59,109 +59,217 @@
 "league": "Championship",
 "game": "Southampton x West Ham",
 "ts": 1798575300,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 154,
+"best": [
+"Southampton mais de 1,5",
+2.0,
+0.4795,
+-0.0409
+],
+"matched": [
+"oddspapi: Southampton FC x West Ham United"
+]
 },
 "900214250": {
 "league": "Championship",
 "game": "Birmingham x Cardiff",
 "ts": 1798574400,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 156,
+"best": [
+"1º tempo menos de 4,5 escanteios",
+2.2,
+0.4459,
+-0.0191
+],
+"matched": [
+"oddspapi: Birmingham City x Cardiff City"
+]
 },
 "900214260": {
 "league": "Championship",
 "game": "West Brom x Preston",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 149,
+"best": [
+"Mais de 2,5 gols",
+1.8,
+0.5894,
+0.0609
+],
+"matched": [
+"oddspapi: West Bromwich Albion x Preston North End"
+]
 },
 "900214259": {
 "league": "Championship",
 "game": "Watford x Wolves",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 146,
+"best": [
+"Watford mais de 4,5 escanteios",
+2.5,
+0.4098,
+0.0245
+],
+"matched": [
+"oddspapi: Watford FC x Wolverhampton Wanderers"
+]
 },
 "900214258": {
 "league": "Championship",
 "game": "Swansea x QPR",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"Swansea gols menos de 1,5",
+1.8,
+0.5637,
+0.0146
+],
+"matched": [
+"oddspapi: Swansea City x Queens Park Rangers"
+]
 },
 "900214256": {
 "league": "Championship",
 "game": "Norwich x Charlton",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"Norwich gols menos de 1,5",
+2.5,
+0.4367,
+0.0917
+],
+"matched": [
+"oddspapi: Norwich City x Charlton Athletic"
+]
 },
 "900214255": {
 "league": "Championship",
 "game": "Millwall x Portsmouth",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Millwall mais de 1,5",
+2.2,
+0.4908,
+0.0798
+],
+"matched": [
+"oddspapi: Millwall FC x Portsmouth FC"
+]
 },
 "900214254": {
 "league": "Championship",
 "game": "Middlesbrough x Bolton",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 155,
+"best": [
+"Bolton gols menos de 0,5",
+2.5,
+0.4206,
+0.0515
+],
+"matched": [
+"oddspapi: Middlesbrough FC x Bolton Wanderers"
+]
 },
 "900214253": {
 "league": "Championship",
 "game": "Derby x Sheff Utd",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 148,
+"best": [
+"Vitória Sheff Utd",
+2.2,
+0.4775,
+0.0505
+],
+"matched": [
+"oddspapi: Derby County x Sheffield United"
+]
 },
 "900214252": {
 "league": "Championship",
 "game": "Burnley x Lincoln",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"Burnley mais de 6,5 escanteios",
+2.5,
+0.4385,
+0.0962
+],
+"matched": [
+"oddspapi: Burnley FC x Lincoln City"
+]
 },
 "900214251": {
 "league": "Championship",
 "game": "Bristol City x Stoke",
 "ts": 1798573500,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 150,
+"best": [
+"Bristol City (empate anula)",
+2.2,
+0.4998,
+0.0996
+],
+"matched": [
+"oddspapi: Bristol City x Stoke City"
+]
 },
 "900214261": {
 "league": "Championship",
 "game": "Wrexham x Blackburn",
 "ts": 1798567200,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 149,
+"best": [
+"Blackburn mais de 4,5 escanteios",
+2.5,
+0.4225,
+0.0563
+],
+"matched": [
+"oddspapi: Wrexham AFC x Blackburn Rovers"
+]
 },
 "900213437": {
 "league": "Liga Portugal",
@@ -172,10 +280,10 @@
 ],
 "markets_with_odds": 153,
 "best": [
-"Benfica gols menos de 1,5",
-2.5,
-0.425,
-0.0625
+"Menos de 2,5 gols",
+2.4,
+0.4269,
+0.0246
 ],
 "matched": [
 "oddspapi: SL Benfica x Sporting CP"
@@ -191,9 +299,9 @@
 "markets_with_odds": 144,
 "best": [
 "Ambas marcam: sim",
-1.9,
-0.5271,
-0.0015
+1.8,
+0.5344,
+-0.0381
 ],
 "matched": [
 "oddspapi: Casa Pia Lisbon x FC Famalicao"
@@ -210,9 +318,9 @@
 "markets_with_odds": 150,
 "best": [
 "Menos de 3,5 gols",
-1.925,
-0.5813,
-0.119
+1.975,
+0.5761,
+0.1378
 ],
 "matched": [
 "football-data: Porto x Nacional",
@@ -231,8 +339,8 @@
 "best": [
 "Gil Vicente mais de 5,5 escanteios",
 2.2,
-0.4796,
-0.0552
+0.4802,
+0.0565
 ],
 "matched": [
 "football-data: Gil Vicente x Arouca",
@@ -247,12 +355,12 @@
 "football-data",
 "oddspapi"
 ],
-"markets_with_odds": 147,
+"markets_with_odds": 149,
 "best": [
 "Marítimo mais de 3,5 escanteios",
-2.25,
-0.473,
-0.0643
+2.2,
+0.4777,
+0.0509
 ],
 "matched": [
 "football-data: Maritimo x Sp Braga",
