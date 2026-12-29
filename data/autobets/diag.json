@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T05:05:55+00:00",
+"updated": "2026-12-29T09:35:18+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -8,13 +8,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 151,
-"best": [
-"Ipswich menos de 3,5 escanteios",
-2.1,
-0.4748,
--0.0029
-],
+"markets_with_odds": 4,
+"best": null,
 "matched": [
 "oddspapi: Ipswich Town x Chelsea FC"
 ]
@@ -26,13 +21,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 160,
-"best": [
-"Aston Villa menos de 4,5 escanteios",
-2.1,
-0.4744,
--0.0038
-],
+"markets_with_odds": 0,
+"best": null,
 "matched": [
 "oddspapi: Aston Villa x Liverpool FC"
 ]
@@ -44,13 +34,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 148,
-"best": [
-"Nottm Forest ou empate",
-1.7,
-0.618,
-0.0505
-],
+"markets_with_odds": 0,
+"best": null,
 "matched": [
 "oddspapi: Newcastle United x Nottingham Forest"
 ]
@@ -62,13 +47,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 149,
-"best": [
-"Man United mais de 6,5 escanteios",
-2.25,
-0.4592,
-0.0331
-],
+"markets_with_odds": 0,
+"best": null,
 "matched": [
 "oddspapi: Manchester United x Sunderland AFC"
 ]
@@ -80,12 +60,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 149,
+"markets_with_odds": 10,
 "best": [
-"Fulham mais de 4,5 escanteios",
-2.5,
-0.4072,
-0.0179
+"Fulham gols menos de 0,5",
+2.1,
+0.4416,
+-0.0727
 ],
 "matched": [
 "oddspapi: Fulham FC x Arsenal FC"
@@ -98,13 +78,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 152,
-"best": [
-"Mais de 2,5 gols",
-1.66,
-0.6099,
-0.0124
-],
+"markets_with_odds": 2,
+"best": null,
 "matched": [
 "oddspapi: Crystal Palace x AFC Bournemouth"
 ]
@@ -116,13 +91,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 150,
-"best": [
-"Brentford menos de 4,5 escanteios",
-2.37,
-0.4549,
-0.0781
-],
+"markets_with_odds": 0,
+"best": null,
 "matched": [
 "oddspapi: Coventry City x Brentford FC"
 ]
@@ -134,13 +104,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 152,
-"best": [
-"Total menos de 9,5 escanteios",
-2.5,
-0.4133,
-0.0332
-],
+"markets_with_odds": 4,
+"best": null,
 "matched": [
 "oddspapi: Everton FC x Manchester City"
 ]
@@ -152,12 +117,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 150,
+"markets_with_odds": 64,
 "best": [
 "Vitória Brighton",
-2.45,
-0.4289,
-0.0509
+2.25,
+0.4417,
+-0.0062
 ],
 "matched": [
 "oddspapi: Tottenham Hotspur x Brighton & Hove Albion"
@@ -170,12 +135,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 144,
+"markets_with_odds": 34,
 "best": [
-"Ambas marcam: sim",
-1.9,
-0.5496,
-0.0443
+"Leeds mais de 1,5",
+2.0,
+0.4936,
+-0.0127
 ],
 "matched": [
 "oddspapi: Hull City x Leeds United"
@@ -188,7 +153,7 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 154,
+"markets_with_odds": 4,
 "best": [
 "West Ham gols menos de 1,5",
 1.8,
@@ -206,12 +171,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 156,
+"markets_with_odds": 24,
 "best": [
-"1º tempo menos de 4,5 escanteios",
-2.2,
-0.4452,
--0.0206
+"Menos de 3,5 gols",
+1.975,
+0.5329,
+0.0525
 ],
 "matched": [
 "oddspapi: Birmingham City x Cardiff City"
@@ -224,12 +189,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 149,
+"markets_with_odds": 12,
 "best": [
-"Mais de 2,5 gols",
-1.8,
-0.5876,
-0.0576
+"West Brom −1,5",
+2.1,
+0.4918,
+0.0329
 ],
 "matched": [
 "oddspapi: West Bromwich Albion x Preston North End"
@@ -242,12 +207,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 146,
+"markets_with_odds": 29,
 "best": [
-"Watford mais de 4,5 escanteios",
-2.5,
-0.4084,
-0.0211
+"Vitória Wolves",
+1.65,
+0.6086,
+0.0041
 ],
 "matched": [
 "oddspapi: Watford FC x Wolverhampton Wanderers"
@@ -260,12 +225,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 152,
+"markets_with_odds": 21,
 "best": [
-"Swansea gols menos de 1,5",
-1.8,
-0.5637,
-0.0146
+"QPR (empate anula)",
+2.5,
+0.4354,
+0.0886
 ],
 "matched": [
 "oddspapi: Swansea City x Queens Park Rangers"
@@ -278,12 +243,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 151,
+"markets_with_odds": 14,
 "best": [
 "Charlton ou empate",
-2.5,
-0.4268,
-0.0671
+2.37,
+0.4376,
+0.0371
 ],
 "matched": [
 "oddspapi: Norwich City x Charlton Athletic"
@@ -296,12 +261,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 150,
+"markets_with_odds": 16,
 "best": [
-"Vitória Millwall",
-2.05,
-0.5256,
-0.0774
+"Portsmouth ou empate",
+1.83,
+0.4653,
+-0.1486
 ],
 "matched": [
 "oddspapi: Millwall FC x Portsmouth FC"
@@ -314,12 +279,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 155,
+"markets_with_odds": 33,
 "best": [
 "Bolton gols menos de 0,5",
-2.5,
-0.4204,
-0.0509
+2.37,
+0.4273,
+0.0127
 ],
 "matched": [
 "oddspapi: Middlesbrough FC x Bolton Wanderers"
@@ -332,12 +297,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 148,
+"markets_with_odds": 15,
 "best": [
 "Vitória Sheff Utd",
 2.2,
-0.4775,
-0.0505
+0.4793,
+0.0545
 ],
 "matched": [
 "oddspapi: Derby County x Sheffield United"
@@ -350,13 +315,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 152,
-"best": [
-"Lincoln menos de 3,5 escanteios",
-2.37,
-0.4446,
-0.0538
-],
+"markets_with_odds": 2,
+"best": null,
 "matched": [
 "oddspapi: Burnley FC x Lincoln City"
 ]
@@ -368,13 +328,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 150,
-"best": [
-"Mais de 2,5 gols",
-2.1,
-0.5051,
-0.0608
-],
+"markets_with_odds": 6,
+"best": null,
 "matched": [
 "oddspapi: Bristol City x Stoke City"
 ]
@@ -386,13 +341,8 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 149,
-"best": [
-"Blackburn mais de 4,5 escanteios",
-2.5,
-0.4225,
-0.0563
-],
+"markets_with_odds": 0,
+"best": null,
 "matched": [
 "oddspapi: Wrexham AFC x Blackburn Rovers"
 ]
@@ -401,19 +351,10 @@
 "league": "Liga Portugal",
 "game": "Estoril x Alverca",
 "ts": 1798661700,
-"sources": [
-"oddspapi"
-],
-"markets_with_odds": 148,
-"best": [
-"Estoril com mais escanteios",
-2.2,
-0.4752,
-0.0453
-],
-"matched": [
-"oddspapi: Estoril Praia x FC Alverca SAD"
-]
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "900213437": {
 "league": "Liga Portugal",
@@ -422,12 +363,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 153,
+"markets_with_odds": 46,
 "best": [
 "Menos de 2,5 gols",
-2.4,
-0.4257,
-0.0217
+2.35,
+0.4302,
+0.011
 ],
 "matched": [
 "oddspapi: SL Benfica x Sporting CP"
@@ -440,12 +381,12 @@
 "sources": [
 "oddspapi"
 ],
-"markets_with_odds": 144,
+"markets_with_odds": 6,
 "best": [
-"Ambas marcam: sim",
-1.8,
-0.5358,
--0.0355
+"Mais de 2,5 gols",
+2.1,
+0.4611,
+-0.0316
 ],
 "matched": [
 "oddspapi: Casa Pia Lisbon x FC Famalicao"
@@ -455,55 +396,94 @@
 "league": "Premiership (Escócia)",
 "game": "St. Johnstone x Hearts",
 "ts": 1798659900,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 15,
+"best": [
+"Ambas marcam: sim",
+1.61,
+0.5845,
+-0.059
+],
+"matched": [
+"oddspapi: St. Johnstone FC x Heart of Midlothian FC"
+]
 },
 "900211229": {
 "league": "Premiership (Escócia)",
 "game": "Rangers x Dundee FC",
 "ts": 1798659900,
-"sources": [],
+"sources": [
+"oddspapi"
+],
 "markets_with_odds": 0,
 "best": null,
-"matched": []
+"matched": [
+"oddspapi: Glasgow Rangers x Dundee FC"
+]
 },
 "900211228": {
 "league": "Premiership (Escócia)",
 "game": "Kilmarnock x Falkirk",
 "ts": 1798659900,
-"sources": [],
+"sources": [
+"oddspapi"
+],
 "markets_with_odds": 0,
 "best": null,
-"matched": []
+"matched": [
+"oddspapi: Kilmarnock FC x Falkirk FC"
+]
 },
 "900211227": {
 "league": "Premiership (Escócia)",
 "game": "Hibernian x St. Mirren",
 "ts": 1798659900,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 6,
+"best": [
+"Hibernian menos de 5,5 escanteios",
+2.2,
+0.4631,
+0.0188
+],
+"matched": [
+"oddspapi: Hibernian FC x St Mirren FC"
+]
 },
 "900211226": {
 "league": "Premiership (Escócia)",
 "game": "Dundee United x Celtic",
 "ts": 1798659900,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 2,
+"best": [
+"Mais de 3,5 gols",
+1.925,
+0.5087,
+-0.0208
+],
+"matched": [
+"oddspapi: Dundee United x Celtic Glasgow"
+]
 },
 "900211225": {
 "league": "Premiership (Escócia)",
 "game": "Aberdeen x Motherwell",
 "ts": 1798659900,
-"sources": [],
+"sources": [
+"oddspapi"
+],
 "markets_with_odds": 0,
 "best": null,
-"matched": []
+"matched": [
+"oddspapi: Aberdeen FC x Motherwell FC"
+]
 }
 }
 }
