@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T14:07:27+00:00",
+"updated": "2026-12-29T18:03:18+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -53,8 +53,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5328,
--0.041
+0.5294,
+-0.0471
 ],
 "matched": [
 "football-data: Newcastle x Nott'm Forest",
@@ -133,8 +133,8 @@
 "best": [
 "Vitória Brentford",
 1.75,
-0.5548,
--0.0291
+0.5553,
+-0.0282
 ],
 "matched": [
 "football-data: Coventry x Brentford",
@@ -173,8 +173,8 @@
 "best": [
 "Vitória Brighton",
 2.25,
-0.444,
--0.001
+0.4438,
+-0.0015
 ],
 "matched": [
 "football-data: Tottenham x Brighton",
@@ -193,8 +193,8 @@
 "best": [
 "Leeds mais de 1,5",
 2.0,
-0.4936,
--0.0128
+0.4957,
+-0.0085
 ],
 "matched": [
 "football-data: Hull x Leeds",
@@ -253,8 +253,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.73,
-0.5969,
-0.0326
+0.5967,
+0.0323
 ],
 "matched": [
 "football-data: West Brom x Preston",
@@ -393,8 +393,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5437,
-0.0385
+0.5438,
+0.0387
 ],
 "matched": [
 "football-data: Burnley x Lincoln",
@@ -413,32 +413,12 @@
 "best": [
 "Mais de 2,5 gols",
 2.1,
-0.5057,
-0.062
+0.5061,
+0.0628
 ],
 "matched": [
 "football-data: Bristol City x Stoke",
 "oddspapi: Bristol City x Stoke City"
-]
-},
-"900214261": {
-"league": "Championship",
-"game": "Wrexham x Blackburn",
-"ts": 1798567200,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-2.1,
-0.4739,
--0.0048
-],
-"matched": [
-"football-data: Wrexham x Blackburn",
-"oddspapi: Wrexham AFC x Blackburn Rovers"
 ]
 },
 "900215611": {
@@ -452,8 +432,8 @@
 "best": [
 "Menos de 2,5 gols",
 1.95,
-0.4947,
--0.0353
+0.4946,
+-0.0355
 ],
 "matched": [
 "football-data: Estoril x Alverca"
@@ -471,32 +451,12 @@
 "best": [
 "Menos de 2,5 gols",
 2.35,
-0.4302,
-0.011
+0.4306,
+0.012
 ],
 "matched": [
 "football-data: Benfica x Sp Lisbon",
 "oddspapi: SL Benfica x Sporting CP"
-]
-},
-"900215610": {
-"league": "Liga Portugal",
-"game": "Casa Pia AC x Famalicão",
-"ts": 1798569900,
-"sources": [
-"football-data",
-"oddspapi"
-],
-"markets_with_odds": 9,
-"best": [
-"Mais de 2,5 gols",
-2.15,
-0.457,
--0.0173
-],
-"matched": [
-"football-data: Casa Pia x Famalicao",
-"oddspapi: Casa Pia Lisbon x FC Famalicao"
 ]
 },
 "900211230": {
