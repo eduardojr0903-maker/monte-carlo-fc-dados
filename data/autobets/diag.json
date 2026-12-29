@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T23:08:08+00:00",
+"updated": "2026-12-29T01:56:46+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -30,8 +30,8 @@
 "best": [
 "Aston Villa menos de 4,5 escanteios",
 2.1,
-0.474,
--0.0046
+0.4744,
+-0.0038
 ],
 "matched": [
 "oddspapi: Aston Villa x Liverpool FC"
@@ -46,10 +46,10 @@
 ],
 "markets_with_odds": 148,
 "best": [
-"Nottm Forest (empate anula)",
-2.5,
-0.481,
-0.2026
+"Nottm Forest ou empate",
+1.7,
+0.618,
+0.0505
 ],
 "matched": [
 "oddspapi: Newcastle United x Nottingham Forest"
@@ -174,8 +174,8 @@
 "best": [
 "Ambas marcam: sim",
 1.9,
-0.5495,
-0.044
+0.5493,
+0.0437
 ],
 "matched": [
 "oddspapi: Hull City x Leeds United"
@@ -246,8 +246,8 @@
 "best": [
 "Watford mais de 4,5 escanteios",
 2.5,
-0.4087,
-0.0218
+0.4084,
+0.0211
 ],
 "matched": [
 "oddspapi: Watford FC x Wolverhampton Wanderers"
@@ -298,10 +298,10 @@
 ],
 "markets_with_odds": 150,
 "best": [
-"Millwall mais de 1,5",
-2.2,
-0.491,
-0.0802
+"Vitória Millwall",
+2.05,
+0.5256,
+0.0774
 ],
 "matched": [
 "oddspapi: Millwall FC x Portsmouth FC"
@@ -318,8 +318,8 @@
 "best": [
 "Bolton gols menos de 0,5",
 2.5,
-0.4208,
-0.0521
+0.4204,
+0.0509
 ],
 "matched": [
 "oddspapi: Middlesbrough FC x Bolton Wanderers"
