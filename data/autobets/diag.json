@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T01:56:46+00:00",
+"updated": "2026-12-29T05:05:55+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -12,8 +12,8 @@
 "best": [
 "Ipswich menos de 3,5 escanteios",
 2.1,
-0.4763,
-0.0002
+0.4748,
+-0.0029
 ],
 "matched": [
 "oddspapi: Ipswich Town x Chelsea FC"
@@ -174,8 +174,8 @@
 "best": [
 "Ambas marcam: sim",
 1.9,
-0.5493,
-0.0437
+0.5496,
+0.0443
 ],
 "matched": [
 "oddspapi: Hull City x Leeds United"
@@ -192,8 +192,8 @@
 "best": [
 "West Ham gols menos de 1,5",
 1.8,
-0.5393,
--0.0293
+0.5401,
+-0.0277
 ],
 "matched": [
 "oddspapi: Southampton FC x West Ham United"
@@ -210,8 +210,8 @@
 "best": [
 "1º tempo menos de 4,5 escanteios",
 2.2,
-0.4459,
--0.0191
+0.4452,
+-0.0206
 ],
 "matched": [
 "oddspapi: Birmingham City x Cardiff City"
@@ -228,8 +228,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5878,
-0.0581
+0.5876,
+0.0576
 ],
 "matched": [
 "oddspapi: West Bromwich Albion x Preston North End"
