@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:27:34+00:00",
+"updated": "2026-12-30T18:14:02+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -34,7 +34,7 @@
 "Menos de 3,5 gols",
 1.9,
 0.5507,
-0.0464
+0.0462
 ],
 "matched": [
 "football-data: Aston Villa x Liverpool",
@@ -74,7 +74,7 @@
 "Mais de 2,5 gols",
 1.67,
 0.6061,
-0.0121
+0.0122
 ],
 "matched": [
 "football-data: Man United x Sunderland",
@@ -141,6 +141,105 @@
 "oddspapi: Coventry City x Brentford FC"
 ]
 },
+"900214264": {
+"league": "Championship",
+"game": "Burnley x Sheff Utd",
+"ts": 1798824600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214273": {
+"league": "Championship",
+"game": "Wrexham x Bolton",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214272": {
+"league": "Championship",
+"game": "West Brom x Stoke",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214271": {
+"league": "Championship",
+"game": "Watford x QPR",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214270": {
+"league": "Championship",
+"game": "Swansea x Charlton",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214269": {
+"league": "Championship",
+"game": "Southampton x Cardiff",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214268": {
+"league": "Championship",
+"game": "Norwich x Lincoln",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214266": {
+"league": "Championship",
+"game": "Middlesbrough x Preston",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214265": {
+"league": "Championship",
+"game": "Derby x Blackburn",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214263": {
+"league": "Championship",
+"game": "Bristol City x West Ham",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900214262": {
+"league": "Championship",
+"game": "Birmingham x Portsmouth",
+"ts": 1798815600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
 "900214267": {
 "league": "Championship",
 "game": "Millwall x Wolves",
@@ -182,8 +281,8 @@
 "best": [
 "St. Johnstone menos de 3,5 escanteios",
 2.37,
-0.4455,
-0.0557
+0.4454,
+0.0556
 ],
 "matched": [
 "football-data: St Johnstone x Hearts",
