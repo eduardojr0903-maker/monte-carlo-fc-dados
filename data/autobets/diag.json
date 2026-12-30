@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T23:39:30+00:00",
+"updated": "2026-12-30T02:22:46+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -114,7 +114,7 @@
 "Mais de 2,5 gols",
 1.67,
 0.6101,
-0.0189
+0.0188
 ],
 "matched": [
 "football-data: Crystal Palace x Bournemouth",
@@ -133,8 +133,8 @@
 "best": [
 "Vitória Brentford",
 1.75,
-0.5572,
--0.0249
+0.5571,
+-0.025
 ],
 "matched": [
 "football-data: Coventry x Brentford",
