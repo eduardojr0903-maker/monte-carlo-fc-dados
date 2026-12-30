@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:02:57+00:00",
+"updated": "2026-12-30T14:27:34+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -13,8 +13,8 @@
 "best": [
 "Ipswich menos de 3,5 escanteios",
 2.1,
-0.4842,
-0.0167
+0.4851,
+0.0187
 ],
 "matched": [
 "football-data: Ipswich x Chelsea",
@@ -33,8 +33,8 @@
 "best": [
 "Menos de 3,5 gols",
 1.9,
-0.551,
-0.0468
+0.5507,
+0.0464
 ],
 "matched": [
 "football-data: Aston Villa x Liverpool",
@@ -131,15 +131,24 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"Brentford menos de 4,5 escanteios",
-2.5,
-0.4415,
-0.1038
+"Brentford menos de 5,5 escanteios",
+1.83,
+0.5764,
+0.0548
 ],
 "matched": [
 "football-data: Coventry x Brentford",
 "oddspapi: Coventry City x Brentford FC"
 ]
+},
+"900214267": {
+"league": "Championship",
+"game": "Millwall x Wolves",
+"ts": 1798806600,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "900215611": {
 "league": "Liga Portugal",
@@ -171,10 +180,10 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"Hearts −1,5",
-2.5,
-0.452,
-0.1301
+"St. Johnstone menos de 3,5 escanteios",
+2.37,
+0.4455,
+0.0557
 ],
 "matched": [
 "football-data: St Johnstone x Hearts",
@@ -191,10 +200,10 @@
 ],
 "markets_with_odds": 152,
 "best": [
-"Dundee FC mais de 2,5 escanteios",
-2.1,
-0.5172,
-0.086
+"Rangers gols mais de 3,5",
+2.5,
+0.425,
+0.0626
 ],
 "matched": [
 "football-data: Rangers x Dundee",
@@ -251,10 +260,10 @@
 ],
 "markets_with_odds": 158,
 "best": [
-"Celtic −1,5",
+"Celtic mais de 2,5",
 2.2,
-0.5414,
-0.1912
+0.5075,
+0.1165
 ],
 "matched": [
 "football-data: Dundee United x Celtic",
@@ -271,10 +280,10 @@
 ],
 "markets_with_odds": 156,
 "best": [
-"Motherwell (empate anula)",
-2.2,
-0.5076,
-0.1167
+"Motherwell mais de 1,5",
+2.5,
+0.4274,
+0.0684
 ],
 "matched": [
 "football-data: Aberdeen x Motherwell",
