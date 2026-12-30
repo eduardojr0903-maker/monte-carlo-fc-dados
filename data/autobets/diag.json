@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T02:22:46+00:00",
+"updated": "2026-12-30T06:21:56+00:00",
 "fixtures": {
 "900209711": {
 "league": "Premier League",
@@ -13,8 +13,8 @@
 "best": [
 "Vitória Chelsea",
 1.6,
-0.6114,
--0.0218
+0.6157,
+-0.0149
 ],
 "matched": [
 "football-data: Ipswich x Chelsea",
@@ -53,8 +53,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5292,
--0.0474
+0.5331,
+-0.0404
 ],
 "matched": [
 "football-data: Newcastle x Nott'm Forest",
@@ -91,10 +91,10 @@
 ],
 "markets_with_odds": 14,
 "best": [
-"Menos de 2,5 gols",
-2.1,
-0.4648,
--0.0238
+"Mais de 2,5 gols",
+1.73,
+0.5694,
+-0.015
 ],
 "matched": [
 "football-data: Fulham x Arsenal",
@@ -171,8 +171,8 @@
 "best": [
 "Ambas marcam: sim",
 1.61,
-0.5846,
--0.0588
+0.5838,
+-0.0601
 ],
 "matched": [
 "football-data: St Johnstone x Hearts",
