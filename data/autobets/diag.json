@@ -1,21 +1,23 @@
 {
-"updated": "2026-12-31T18:46:59+00:00",
+"updated": "2026-12-31T22:23:29+00:00",
 "fixtures": {
 "900209716": {
 "league": "Premier League",
 "game": "Bournemouth x Aston Villa",
 "ts": 1798911000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 152,
 "best": [
-"Vitória Bournemouth",
-2.31,
-0.4746,
-0.0963
+"Bournemouth (empate anula)",
+1.66,
+0.612,
+0.0159
 ],
 "matched": [
+"football-data: Bournemouth x Aston Villa",
 "oddspapi: AFC Bournemouth x Aston Villa"
 ]
 },
@@ -24,16 +26,18 @@
 "game": "Sunderland x Hull",
 "ts": 1798902000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 145,
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5354,
-0.044
+0.5355,
+0.0442
 ],
 "matched": [
+"football-data: Sunderland x Hull",
 "oddspapi: Sunderland AFC x Hull City"
 ]
 },
@@ -42,6 +46,7 @@
 "game": "Nottm Forest x Fulham",
 "ts": 1798902000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 147,
@@ -52,6 +57,7 @@
 0.0758
 ],
 "matched": [
+"football-data: Nott'm Forest x Fulham",
 "oddspapi: Nottingham Forest x Fulham FC"
 ]
 },
@@ -60,16 +66,18 @@
 "game": "Liverpool x Coventry",
 "ts": 1798902000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 155,
 "best": [
 "Total mais de 11,5 escanteios",
 2.5,
-0.4221,
-0.0553
+0.4214,
+0.0536
 ],
 "matched": [
+"football-data: Liverpool x Coventry",
 "oddspapi: Liverpool FC x Coventry City"
 ]
 },
@@ -78,16 +86,18 @@
 "game": "Brentford x Crystal Palace",
 "ts": 1798902000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 151,
 "best": [
 "Brentford menos de 5,5 escanteios",
 2.37,
-0.4503,
-0.0673
+0.449,
+0.0641
 ],
 "matched": [
+"football-data: Brentford x Crystal Palace",
 "oddspapi: Brentford FC x Crystal Palace"
 ]
 },
@@ -96,6 +106,7 @@
 "game": "Arsenal x Ipswich",
 "ts": 1798902000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 153,
@@ -106,6 +117,7 @@
 -0.004
 ],
 "matched": [
+"football-data: Arsenal x Ipswich",
 "oddspapi: Arsenal FC x Ipswich Town"
 ]
 },
@@ -114,6 +126,7 @@
 "game": "Brighton x Man United",
 "ts": 1798893000,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 152,
@@ -124,6 +137,7 @@
 -0.0024
 ],
 "matched": [
+"football-data: Brighton x Man United",
 "oddspapi: Brighton & Hove Albion x Manchester United"
 ]
 },
@@ -132,16 +146,18 @@
 "game": "Leeds x Everton",
 "ts": 1798833600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 146,
 "best": [
 "Mais de 2,5 gols",
-2.1,
-0.5088,
-0.0684
+2.0,
+0.5184,
+0.0368
 ],
 "matched": [
+"football-data: Leeds x Everton",
 "oddspapi: Leeds United x Everton FC"
 ]
 },
@@ -150,16 +166,18 @@
 "game": "Burnley x Sheff Utd",
 "ts": 1798824600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 150,
 "best": [
 "Sheff Utd menos de 4,5 escanteios",
 2.1,
-0.5022,
-0.0545
+0.5006,
+0.0513
 ],
 "matched": [
+"football-data: Burnley x Sheffield United",
 "oddspapi: Burnley FC x Sheffield United"
 ]
 },
@@ -168,16 +186,18 @@
 "game": "Wrexham x Bolton",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 144,
 "best": [
 "Mais de 2,5 gols",
 2.0,
-0.5117,
-0.0235
+0.5254,
+0.0508
 ],
 "matched": [
+"football-data: Wrexham x Bolton",
 "oddspapi: Wrexham AFC x Bolton Wanderers"
 ]
 },
@@ -186,16 +206,18 @@
 "game": "West Brom x Stoke",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 144,
 "best": [
-"Vitória West Brom",
-2.27,
-0.5772,
-0.3103
+"West Brom mais de 1,5",
+2.37,
+0.5416,
+0.2837
 ],
 "matched": [
+"football-data: West Brom x Stoke",
 "oddspapi: West Bromwich Albion x Stoke City"
 ]
 },
@@ -204,16 +226,18 @@
 "game": "Watford x QPR",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 150,
 "best": [
-"Vitória QPR",
-2.41,
-0.4394,
-0.0589
+"Watford com mais escanteios",
+2.37,
+0.444,
+0.0523
 ],
 "matched": [
+"football-data: Watford x QPR",
 "oddspapi: Watford FC x Queens Park Rangers"
 ]
 },
@@ -222,16 +246,18 @@
 "game": "Swansea x Charlton",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 149,
 "best": [
 "Charlton ou empate",
 2.5,
-0.4302,
-0.0756
+0.4278,
+0.0695
 ],
 "matched": [
+"football-data: Swansea x Charlton",
 "oddspapi: Swansea City x Charlton Athletic"
 ]
 },
@@ -240,16 +266,18 @@
 "game": "Southampton x Cardiff",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 162,
 "best": [
 "Vitória Southampton",
-1.95,
-0.5372,
-0.0476
+1.91,
+0.5366,
+0.0249
 ],
 "matched": [
+"football-data: Southampton x Cardiff",
 "oddspapi: Southampton FC x Cardiff City"
 ]
 },
@@ -258,16 +286,18 @@
 "game": "Norwich x Lincoln",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 147,
 "best": [
 "Norwich gols menos de 1,5",
 2.1,
-0.4935,
-0.0364
+0.4936,
+0.0366
 ],
 "matched": [
+"football-data: Norwich x Lincoln",
 "oddspapi: Norwich City x Lincoln City"
 ]
 },
@@ -276,6 +306,7 @@
 "game": "Middlesbrough x Preston",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 151,
@@ -286,6 +317,7 @@
 0.0378
 ],
 "matched": [
+"football-data: Middlesbrough x Preston",
 "oddspapi: Middlesbrough FC x Preston North End"
 ]
 },
@@ -294,16 +326,18 @@
 "game": "Derby x Blackburn",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 152,
 "best": [
 "Mais de 2,5 gols",
-1.9,
+1.91,
 0.5403,
-0.0266
+0.032
 ],
 "matched": [
+"football-data: Derby x Blackburn",
 "oddspapi: Derby County x Blackburn Rovers"
 ]
 },
@@ -312,16 +346,18 @@
 "game": "Bristol City x West Ham",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 151,
 "best": [
 "Bristol City mais de 4,5 escanteios",
 2.37,
-0.4407,
-0.0444
+0.4422,
+0.0479
 ],
 "matched": [
+"football-data: Bristol City x West Ham",
 "oddspapi: Bristol City x West Ham United"
 ]
 },
@@ -330,6 +366,7 @@
 "game": "Birmingham x Portsmouth",
 "ts": 1798815600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 150,
@@ -340,6 +377,7 @@
 0.0206
 ],
 "matched": [
+"football-data: Birmingham x Portsmouth",
 "oddspapi: Birmingham City x Portsmouth FC"
 ]
 },
@@ -348,126 +386,347 @@
 "game": "Millwall x Wolves",
 "ts": 1798806600,
 "sources": [
+"football-data",
 "oddspapi"
 ],
 "markets_with_odds": 152,
 "best": [
 "Millwall (empate anula)",
 2.5,
-0.4027,
-0.0067
+0.4093,
+0.0233
 ],
 "matched": [
+"football-data: Millwall x Wolves",
 "oddspapi: Millwall FC x Wolverhampton Wanderers"
+]
+},
+"900210223": {
+"league": "Serie A (Itália)",
+"game": "Monza x Milan",
+"ts": 1798919100,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Vitória Milan",
+1.75,
+0.5808,
+0.0163
+],
+"matched": [
+"football-data: Monza x Milan"
 ]
 },
 "900210217": {
 "league": "Serie A (Itália)",
 "game": "Roma x Frosinone",
 "ts": 1798909200,
-"sources": [],
-"markets_with_odds": 0,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
 "best": null,
-"matched": []
+"matched": [
+"football-data: Roma x Frosinone"
+]
 },
 "900210225": {
 "league": "Serie A (Itália)",
 "game": "Torino x Venezia",
 "ts": 1798898400,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+2.0,
+0.5341,
+0.0681
+],
+"matched": [
+"football-data: Torino x Venezia"
+]
 },
 "900210221": {
 "league": "Serie A (Itália)",
 "game": "Fiorentina x Lazio",
 "ts": 1798898400,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.62,
+0.5924,
+-0.0403
+],
+"matched": [
+"football-data: Fiorentina x Lazio"
+]
 },
 "900210219": {
 "league": "Serie A (Itália)",
 "game": "Cagliari x Genoa",
 "ts": 1798889400,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+2.5,
+0.4407,
+0.1018
+],
+"matched": [
+"football-data: Cagliari x Genoa"
+]
+},
+"900213441": {
+"league": "Liga Portugal",
+"game": "Sporting CP x Santa Clara",
+"ts": 1798921800,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Menos de 2,5 gols",
+2.15,
+0.4617,
+-0.0074
+],
+"matched": [
+"football-data: Sp Lisbon x Santa Clara"
+]
+},
+"900210571": {
+"league": "Ligue 1",
+"game": "Troyes x Rennes",
+"ts": 1798920000,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.62,
+0.6296,
+0.02
+],
+"matched": [
+"football-data: Troyes x Rennes"
+]
+},
+"900210570": {
+"league": "Ligue 1",
+"game": "Toulouse x Angers",
+"ts": 1798920000,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.62,
+0.5898,
+-0.0445
+],
+"matched": [
+"football-data: Toulouse x Angers"
+]
+},
+"900210566": {
+"league": "Ligue 1",
+"game": "Lorient x Auxerre",
+"ts": 1798920000,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+2.1,
+0.5193,
+0.0906
+],
+"matched": [
+"football-data: Lorient x Auxerre"
+]
+},
+"900210563": {
+"league": "Ligue 1",
+"game": "Monaco x Nice",
+"ts": 1798920000,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Vitória Monaco",
+1.91,
+0.5223,
+-0.0025
+],
+"matched": [
+"football-data: Monaco x Nice"
+]
 },
 "900210569": {
 "league": "Ligue 1",
 "game": "Brest x Marseille",
 "ts": 1798905600,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.67,
+0.6146,
+0.0263
+],
+"matched": [
+"football-data: Brest x Marseille"
+]
 },
 "900211234": {
 "league": "Premiership (Escócia)",
 "game": "Motherwell x St. Johnstone",
 "ts": 1798902000,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.8,
+0.5894,
+0.0609
+],
+"matched": [
+"football-data: Motherwell x St Johnstone"
+]
 },
 "900211233": {
 "league": "Premiership (Escócia)",
 "game": "Hearts x Kilmarnock",
 "ts": 1798902000,
-"sources": [],
-"markets_with_odds": 0,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
 "best": null,
-"matched": []
+"matched": [
+"football-data: Hearts x Kilmarnock"
+]
 },
 "900211232": {
 "league": "Premiership (Escócia)",
 "game": "Falkirk x Hibernian",
 "ts": 1798902000,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.8,
+0.5819,
+0.0475
+],
+"matched": [
+"football-data: Falkirk x Hibernian"
+]
 },
 "900211231": {
 "league": "Premiership (Escócia)",
 "game": "Dundee FC x Dundee United",
 "ts": 1798893000,
-"sources": [],
-"markets_with_odds": 0,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Vitória Dundee United",
+2.25,
+0.4578,
+0.03
+],
+"matched": [
+"football-data: Dundee x Dundee United"
+]
+},
+"900215691": {
+"league": "La Liga",
+"game": "Espanyol x Barcelona",
+"ts": 1798920000,
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
 "best": null,
-"matched": []
+"matched": [
+"football-data: Espanol x Barcelona"
+]
 },
 "900215698": {
 "league": "La Liga",
 "game": "Real Sociedad x Osasuna",
 "ts": 1798911000,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.62,
+0.5897,
+-0.0448
+],
+"matched": [
+"football-data: Sociedad x Osasuna"
+]
 },
 "900215692": {
 "league": "La Liga",
 "game": "Levante x Valencia",
 "ts": 1798902900,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+2.0,
+0.4979,
+-0.0041
+],
+"matched": [
+"football-data: Levante x Valencia"
+]
 },
 "900215694": {
 "league": "La Liga",
 "game": "Rayo Vallecano x Atlético Madrid",
 "ts": 1798894800,
-"sources": [],
-"markets_with_odds": 0,
-"best": null,
-"matched": []
+"sources": [
+"football-data"
+],
+"markets_with_odds": 5,
+"best": [
+"Mais de 2,5 gols",
+1.73,
+0.558,
+-0.0347
+],
+"matched": [
+"football-data: Vallecano x Ath Madrid"
+]
 }
 }
 }
