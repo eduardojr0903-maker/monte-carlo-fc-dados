@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:24:26+00:00",
+"updated": "2026-12-31T00:15:19+00:00",
 "fixtures": {
 "900209720": {
 "league": "Premier League",
@@ -12,8 +12,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.1,
-0.4989,
-0.0478
+0.4953,
+0.0401
 ],
 "matched": [
 "oddspapi: Leeds United x Everton FC"
