@@ -1,6 +1,24 @@
 {
-"updated": "2026-12-31T15:53:23+00:00",
+"updated": "2026-12-31T18:46:59+00:00",
 "fixtures": {
+"900209716": {
+"league": "Premier League",
+"game": "Bournemouth x Aston Villa",
+"ts": 1798911000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"Vitória Bournemouth",
+2.31,
+0.4746,
+0.0963
+],
+"matched": [
+"oddspapi: AFC Bournemouth x Aston Villa"
+]
+},
 "900209724": {
 "league": "Premier League",
 "game": "Sunderland x Hull",
@@ -10,10 +28,10 @@
 ],
 "markets_with_odds": 145,
 "best": [
-"Mais de 2,5 gols",
-2.2,
-0.4922,
-0.0829
+"Ambas marcam: sim",
+1.95,
+0.5354,
+0.044
 ],
 "matched": [
 "oddspapi: Sunderland AFC x Hull City"
@@ -28,10 +46,10 @@
 ],
 "markets_with_odds": 147,
 "best": [
-"Mais de 2,5 gols",
-2.0,
-0.5408,
-0.0817
+"Fulham mais de 4,5 escanteios",
+2.5,
+0.4303,
+0.0758
 ],
 "matched": [
 "oddspapi: Nottingham Forest x Fulham FC"
@@ -102,8 +120,8 @@
 "best": [
 "1º tempo mais de 4,5 escanteios",
 1.975,
-0.5047,
--0.0032
+0.5051,
+-0.0024
 ],
 "matched": [
 "oddspapi: Brighton & Hove Albion x Manchester United"
@@ -300,8 +318,8 @@
 "best": [
 "Bristol City mais de 4,5 escanteios",
 2.37,
-0.4404,
-0.0438
+0.4407,
+0.0444
 ],
 "matched": [
 "oddspapi: Bristol City x West Ham United"
@@ -318,8 +336,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.0,
-0.5096,
-0.0191
+0.5103,
+0.0206
 ],
 "matched": [
 "oddspapi: Birmingham City x Portsmouth FC"
@@ -336,12 +354,21 @@
 "best": [
 "Millwall (empate anula)",
 2.5,
-0.402,
-0.005
+0.4027,
+0.0067
 ],
 "matched": [
 "oddspapi: Millwall FC x Wolverhampton Wanderers"
 ]
+},
+"900210217": {
+"league": "Serie A (Itália)",
+"game": "Roma x Frosinone",
+"ts": 1798909200,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 },
 "900210225": {
 "league": "Serie A (Itália)",
@@ -365,6 +392,15 @@
 "league": "Serie A (Itália)",
 "game": "Cagliari x Genoa",
 "ts": 1798889400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900210569": {
+"league": "Ligue 1",
+"game": "Brest x Marseille",
+"ts": 1798905600,
 "sources": [],
 "markets_with_odds": 0,
 "best": null,
@@ -401,6 +437,15 @@
 "league": "Premiership (Escócia)",
 "game": "Dundee FC x Dundee United",
 "ts": 1798893000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900215698": {
+"league": "La Liga",
+"game": "Real Sociedad x Osasuna",
+"ts": 1798911000,
 "sources": [],
 "markets_with_odds": 0,
 "best": null,
