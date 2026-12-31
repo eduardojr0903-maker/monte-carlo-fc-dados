@@ -1,6 +1,114 @@
 {
-"updated": "2026-12-31T10:52:52+00:00",
+"updated": "2026-12-31T15:53:23+00:00",
 "fixtures": {
+"900209724": {
+"league": "Premier League",
+"game": "Sunderland x Hull",
+"ts": 1798902000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 145,
+"best": [
+"Mais de 2,5 gols",
+2.2,
+0.4922,
+0.0829
+],
+"matched": [
+"oddspapi: Sunderland AFC x Hull City"
+]
+},
+"900209723": {
+"league": "Premier League",
+"game": "Nottm Forest x Fulham",
+"ts": 1798902000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 147,
+"best": [
+"Mais de 2,5 gols",
+2.0,
+0.5408,
+0.0817
+],
+"matched": [
+"oddspapi: Nottingham Forest x Fulham FC"
+]
+},
+"900209721": {
+"league": "Premier League",
+"game": "Liverpool x Coventry",
+"ts": 1798902000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 155,
+"best": [
+"Total mais de 11,5 escanteios",
+2.5,
+0.4221,
+0.0553
+],
+"matched": [
+"oddspapi: Liverpool FC x Coventry City"
+]
+},
+"900209717": {
+"league": "Premier League",
+"game": "Brentford x Crystal Palace",
+"ts": 1798902000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 151,
+"best": [
+"Brentford menos de 5,5 escanteios",
+2.37,
+0.4503,
+0.0673
+],
+"matched": [
+"oddspapi: Brentford FC x Crystal Palace"
+]
+},
+"900209715": {
+"league": "Premier League",
+"game": "Arsenal x Ipswich",
+"ts": 1798902000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 153,
+"best": [
+"Arsenal mais de 7,5 escanteios",
+2.25,
+0.4427,
+-0.004
+],
+"matched": [
+"oddspapi: Arsenal FC x Ipswich Town"
+]
+},
+"900209718": {
+"league": "Premier League",
+"game": "Brighton x Man United",
+"ts": 1798893000,
+"sources": [
+"oddspapi"
+],
+"markets_with_odds": 152,
+"best": [
+"1º tempo mais de 4,5 escanteios",
+1.975,
+0.5047,
+-0.0032
+],
+"matched": [
+"oddspapi: Brighton & Hove Albion x Manchester United"
+]
+},
 "900209720": {
 "league": "Premier League",
 "game": "Leeds x Everton",
@@ -30,8 +138,8 @@
 "best": [
 "Sheff Utd menos de 4,5 escanteios",
 2.1,
-0.5011,
-0.0524
+0.5022,
+0.0545
 ],
 "matched": [
 "oddspapi: Burnley FC x Sheffield United"
@@ -136,10 +244,10 @@
 ],
 "markets_with_odds": 147,
 "best": [
-"Lincoln ou empate",
-2.2,
-0.4964,
-0.092
+"Norwich gols menos de 1,5",
+2.1,
+0.4935,
+0.0364
 ],
 "matched": [
 "oddspapi: Norwich City x Lincoln City"
@@ -174,8 +282,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.9,
-0.5397,
-0.0255
+0.5403,
+0.0266
 ],
 "matched": [
 "oddspapi: Derby County x Blackburn Rovers"
@@ -192,8 +300,8 @@
 "best": [
 "Bristol City mais de 4,5 escanteios",
 2.37,
-0.4393,
-0.0411
+0.4404,
+0.0438
 ],
 "matched": [
 "oddspapi: Bristol City x West Ham United"
@@ -228,12 +336,93 @@
 "best": [
 "Millwall (empate anula)",
 2.5,
-0.4019,
-0.0049
+0.402,
+0.005
 ],
 "matched": [
 "oddspapi: Millwall FC x Wolverhampton Wanderers"
 ]
+},
+"900210225": {
+"league": "Serie A (Itália)",
+"game": "Torino x Venezia",
+"ts": 1798898400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900210221": {
+"league": "Serie A (Itália)",
+"game": "Fiorentina x Lazio",
+"ts": 1798898400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900210219": {
+"league": "Serie A (Itália)",
+"game": "Cagliari x Genoa",
+"ts": 1798889400,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900211234": {
+"league": "Premiership (Escócia)",
+"game": "Motherwell x St. Johnstone",
+"ts": 1798902000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900211233": {
+"league": "Premiership (Escócia)",
+"game": "Hearts x Kilmarnock",
+"ts": 1798902000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900211232": {
+"league": "Premiership (Escócia)",
+"game": "Falkirk x Hibernian",
+"ts": 1798902000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900211231": {
+"league": "Premiership (Escócia)",
+"game": "Dundee FC x Dundee United",
+"ts": 1798893000,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900215692": {
+"league": "La Liga",
+"game": "Levante x Valencia",
+"ts": 1798902900,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
+},
+"900215694": {
+"league": "La Liga",
+"game": "Rayo Vallecano x Atlético Madrid",
+"ts": 1798894800,
+"sources": [],
+"markets_with_odds": 0,
+"best": null,
+"matched": []
 }
 }
 }
