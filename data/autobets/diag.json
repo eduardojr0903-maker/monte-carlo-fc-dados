@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T00:35:57+00:00",
+"updated": "2027-01-01T03:23:46+00:00",
 "fixtures": {
 "900209716": {
 "league": "Premier League",
@@ -13,8 +13,8 @@
 "best": [
 "Bournemouth (empate anula)",
 1.66,
-0.612,
-0.0159
+0.6295,
+0.045
 ],
 "matched": [
 "football-data: Bournemouth x Aston Villa",
@@ -33,8 +33,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5342,
-0.0418
+0.5221,
+0.018
 ],
 "matched": [
 "football-data: Sunderland x Hull",
@@ -53,8 +53,8 @@
 "best": [
 "Fulham mais de 4,5 escanteios",
 2.5,
-0.4303,
-0.0758
+0.4298,
+0.0744
 ],
 "matched": [
 "football-data: Nott'm Forest x Fulham",
@@ -73,8 +73,8 @@
 "best": [
 "Total mais de 11,5 escanteios",
 2.5,
-0.4214,
-0.0536
+0.4169,
+0.0424
 ],
 "matched": [
 "football-data: Liverpool x Coventry",
@@ -93,8 +93,8 @@
 "best": [
 "Brentford menos de 5,5 escanteios",
 2.37,
-0.449,
-0.0641
+0.4517,
+0.0705
 ],
 "matched": [
 "football-data: Brentford x Crystal Palace",
@@ -113,8 +113,8 @@
 "best": [
 "Arsenal mais de 7,5 escanteios",
 2.25,
-0.4427,
--0.004
+0.4436,
+-0.002
 ],
 "matched": [
 "football-data: Arsenal x Ipswich",
@@ -133,8 +133,8 @@
 "best": [
 "1º tempo mais de 4,5 escanteios",
 1.975,
-0.5051,
--0.0024
+0.5081,
+0.0034
 ],
 "matched": [
 "football-data: Brighton x Man United",
@@ -151,10 +151,10 @@
 ],
 "markets_with_odds": 146,
 "best": [
-"Mais de 2,5 gols",
-2.0,
-0.5184,
-0.0368
+"Ambas marcam: sim",
+1.95,
+0.5221,
+0.018
 ],
 "matched": [
 "football-data: Leeds x Everton",
@@ -173,8 +173,8 @@
 "best": [
 "Sheff Utd menos de 4,5 escanteios",
 2.1,
-0.5006,
-0.0513
+0.5004,
+0.0509
 ],
 "matched": [
 "football-data: Burnley x Sheffield United",
@@ -233,8 +233,8 @@
 "best": [
 "Watford com mais escanteios",
 2.37,
-0.444,
-0.0523
+0.445,
+0.0547
 ],
 "matched": [
 "football-data: Watford x QPR",
@@ -291,10 +291,10 @@
 ],
 "markets_with_odds": 147,
 "best": [
-"Norwich gols menos de 1,5",
-2.1,
-0.4936,
-0.0366
+"Total mais de 10,5 escanteios",
+2.25,
+0.4601,
+0.0352
 ],
 "matched": [
 "football-data: Norwich x Lincoln",
@@ -313,8 +313,8 @@
 "best": [
 "Total mais de 11,5 escanteios",
 2.37,
-0.4382,
-0.0385
+0.4436,
+0.0513
 ],
 "matched": [
 "football-data: Middlesbrough x Preston",
@@ -333,8 +333,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5404,
-0.0321
+0.5241,
+0.001
 ],
 "matched": [
 "football-data: Derby x Blackburn",
@@ -373,8 +373,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.0,
-0.5103,
-0.0206
+0.5186,
+0.0373
 ],
 "matched": [
 "football-data: Birmingham x Portsmouth",
@@ -391,10 +391,10 @@
 ],
 "markets_with_odds": 152,
 "best": [
-"Millwall (empate anula)",
-2.5,
-0.4093,
-0.0233
+"Mais de 2,5 gols",
+1.91,
+0.5245,
+0.0019
 ],
 "matched": [
 "football-data: Millwall x Wolves",
@@ -510,8 +510,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.62,
-0.6296,
-0.02
+0.6278,
+0.017
 ],
 "matched": [
 "football-data: Troyes x Rennes"
@@ -526,10 +526,10 @@
 ],
 "markets_with_odds": 5,
 "best": [
-"Mais de 2,5 gols",
-1.62,
-0.5898,
--0.0445
+"Menos de 2,5 gols",
+2.3,
+0.4191,
+-0.0361
 ],
 "matched": [
 "football-data: Toulouse x Angers"
@@ -582,8 +582,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.67,
-0.6146,
-0.0263
+0.6135,
+0.0245
 ],
 "matched": [
 "football-data: Brest x Marseille"
@@ -600,8 +600,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5893,
-0.0608
+0.5926,
+0.0667
 ],
 "matched": [
 "football-data: Motherwell x St Johnstone"
@@ -631,8 +631,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5819,
-0.0475
+0.5406,
+-0.0268
 ],
 "matched": [
 "football-data: Falkirk x Hibernian"
@@ -649,8 +649,8 @@
 "best": [
 "Vitória Dundee United",
 2.25,
-0.4578,
-0.03
+0.4581,
+0.0307
 ],
 "matched": [
 "football-data: Dundee x Dundee United"
@@ -698,8 +698,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.0,
-0.4979,
--0.0041
+0.4978,
+-0.0045
 ],
 "matched": [
 "football-data: Levante x Valencia"
@@ -716,8 +716,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.73,
-0.558,
--0.0347
+0.559,
+-0.033
 ],
 "matched": [
 "football-data: Vallecano x Ath Madrid"
