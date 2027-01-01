@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:23:29+00:00",
+"updated": "2027-01-01T00:35:57+00:00",
 "fixtures": {
 "900209716": {
 "league": "Premier League",
@@ -33,8 +33,8 @@
 "best": [
 "Ambas marcam: sim",
 1.95,
-0.5355,
-0.0442
+0.5342,
+0.0418
 ],
 "matched": [
 "football-data: Sunderland x Hull",
@@ -273,8 +273,8 @@
 "best": [
 "Vitória Southampton",
 1.91,
-0.5366,
-0.0249
+0.5354,
+0.0227
 ],
 "matched": [
 "football-data: Southampton x Cardiff",
@@ -313,8 +313,8 @@
 "best": [
 "Total mais de 11,5 escanteios",
 2.37,
-0.4379,
-0.0378
+0.4382,
+0.0385
 ],
 "matched": [
 "football-data: Middlesbrough x Preston",
@@ -333,8 +333,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5403,
-0.032
+0.5404,
+0.0321
 ],
 "matched": [
 "football-data: Derby x Blackburn",
@@ -461,8 +461,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.62,
-0.5924,
--0.0403
+0.5927,
+-0.0399
 ],
 "matched": [
 "football-data: Fiorentina x Lazio"
@@ -476,12 +476,7 @@
 "football-data"
 ],
 "markets_with_odds": 5,
-"best": [
-"Mais de 2,5 gols",
-2.5,
-0.4407,
-0.1018
-],
+"best": null,
 "matched": [
 "football-data: Cagliari x Genoa"
 ]
@@ -549,10 +544,10 @@
 ],
 "markets_with_odds": 5,
 "best": [
-"Mais de 2,5 gols",
-2.1,
-0.5193,
-0.0906
+"Vitória Lorient",
+1.7,
+0.6116,
+0.0397
 ],
 "matched": [
 "football-data: Lorient x Auxerre"
@@ -605,8 +600,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.8,
-0.5894,
-0.0609
+0.5893,
+0.0608
 ],
 "matched": [
 "football-data: Motherwell x St Johnstone"
