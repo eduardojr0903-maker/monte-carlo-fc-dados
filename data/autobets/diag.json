@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T22:49:29+00:00",
+"updated": "2027-01-02T01:49:13+00:00",
 "fixtures": {
 "900209722": {
 "league": "Premier League",
@@ -13,8 +13,8 @@
 "best": [
 "Vitória Man City",
 1.65,
-0.6287,
-0.0374
+0.6284,
+0.0369
 ],
 "matched": [
 "football-data: Man City x Tottenham",
@@ -91,10 +91,10 @@
 ],
 "markets_with_odds": 147,
 "best": [
-"Fulham mais de 4,5 escanteios",
-2.5,
-0.4311,
-0.0777
+"Nottm Forest mais de 1,5",
+2.0,
+0.5395,
+0.079
 ],
 "matched": [
 "football-data: Nott'm Forest x Fulham",
@@ -114,7 +114,7 @@
 "Total mais de 11,5 escanteios",
 2.5,
 0.4204,
-0.0511
+0.0509
 ],
 "matched": [
 "football-data: Liverpool x Coventry",
@@ -153,8 +153,8 @@
 "best": [
 "Arsenal mais de 7,5 escanteios",
 2.25,
-0.444,
--0.0009
+0.4437,
+-0.0016
 ],
 "matched": [
 "football-data: Arsenal x Ipswich",
@@ -453,8 +453,8 @@
 "best": [
 "PSG menos de 5,5 escanteios",
 1.8,
-0.5757,
-0.0363
+0.5763,
+0.0373
 ],
 "matched": [
 "football-data: Lens x Paris SG",
@@ -473,8 +473,8 @@
 "best": [
 "Le Havre mais de 2,5 escanteios",
 1.72,
-0.6151,
-0.0579
+0.615,
+0.0578
 ],
 "matched": [
 "football-data: Paris FC x Le Havre",
@@ -493,8 +493,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5401,
-0.0316
+0.5397,
+0.0308
 ],
 "matched": [
 "football-data: Lille x Strasbourg",
@@ -733,8 +733,8 @@
 "best": [
 "Vitória Dundee United",
 2.25,
-0.4581,
-0.0307
+0.4578,
+0.0302
 ],
 "matched": [
 "football-data: Dundee x Dundee United",
@@ -832,7 +832,7 @@
 "Vitória Villarreal",
 1.9,
 0.5673,
-0.0778
+0.0779
 ],
 "matched": [
 "football-data: Villarreal x Sevilla",
@@ -851,8 +851,8 @@
 "best": [
 "Menos de 3,5 gols",
 2.1,
-0.5202,
-0.0924
+0.5203,
+0.0926
 ],
 "matched": [
 "football-data: Espanol x Barcelona",
