@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:49:13+00:00",
+"updated": "2027-01-02T03:33:51+00:00",
 "fixtures": {
 "900209722": {
 "league": "Premier League",
@@ -113,8 +113,8 @@
 "best": [
 "Total mais de 11,5 escanteios",
 2.5,
-0.4204,
-0.0509
+0.4195,
+0.0488
 ],
 "matched": [
 "football-data: Liverpool x Coventry",
@@ -193,8 +193,8 @@
 "best": [
 "Juventus menos de 4,5 escanteios",
 2.25,
-0.4689,
-0.055
+0.4686,
+0.0543
 ],
 "matched": [
 "football-data: Bologna x Juventus",
@@ -413,8 +413,8 @@
 "best": [
 "Mais de 2,5 gols",
 2.05,
-0.4934,
-0.0115
+0.4939,
+0.0124
 ],
 "matched": [
 "football-data: Moreirense x Academico Viseu",
@@ -453,8 +453,8 @@
 "best": [
 "PSG menos de 5,5 escanteios",
 1.8,
-0.5763,
-0.0373
+0.5757,
+0.0363
 ],
 "matched": [
 "football-data: Lens x Paris SG",
@@ -493,8 +493,8 @@
 "best": [
 "Mais de 2,5 gols",
 1.91,
-0.5397,
-0.0308
+0.5395,
+0.0304
 ],
 "matched": [
 "football-data: Lille x Strasbourg",
@@ -513,8 +513,8 @@
 "best": [
 "Le Mans com mais escanteios",
 2.37,
-0.4383,
-0.0387
+0.4379,
+0.0378
 ],
 "matched": [
 "football-data: Le Mans x Lyon",
@@ -533,8 +533,8 @@
 "best": [
 "Troyes mais de 4,5 escanteios",
 2.1,
-0.5466,
-0.1478
+0.5462,
+0.147
 ],
 "matched": [
 "football-data: Troyes x Rennes",
@@ -613,8 +613,8 @@
 "best": [
 "Brest (empate anula)",
 1.9,
-0.5563,
-0.057
+0.5568,
+0.0579
 ],
 "matched": [
 "football-data: Brest x Marseille",
@@ -772,8 +772,8 @@
 "best": [
 "Athletic Club mais de 2,5",
 2.5,
-0.4153,
-0.0383
+0.4154,
+0.0386
 ],
 "matched": [
 "oddspapi: Racing Santander x Athletic Bilbao"
